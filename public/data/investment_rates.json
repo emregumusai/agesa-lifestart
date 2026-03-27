@@ -1,0 +1,18 @@
+{
+  "low_risk": {
+    "multiplier": 1.4385,
+    "annual_return_avg_pct": 43.85,
+    "description": "Düşük riskli fonların Son 1 Yıl getirilerinden otomatik türetilmiş senaryo. Görece daha istikrarlı birikim yaklaşımı."
+  },
+  "medium_risk": {
+    "multiplier": 1.4172,
+    "annual_return_avg_pct": 41.72,
+    "description": "Orta riskli fonların Son 1 Yıl getirilerinden otomatik türetilmiş senaryo. Risk ve getiri arasında denge arayan yaklaşım."
+  },
+  "high_risk": {
+    "multiplier": 1.3518,
+    "annual_return_avg_pct": 35.18,
+    "description": "Yüksek riskli fonların Son 1 Yıl getirilerinden otomatik türetilmiş senaryo. Dalgalı fakat yüksek getiri potansiyeli olan yaklaşım."
+  },
+  "state_contribution": 1.2
+}

@@ -1,0 +1,1487 @@
+[
+  {
+    "module_id": "M1",
+    "module_title": "Bütçe Temelleri",
+    "contents": [
+      {
+        "content_id": "L0001",
+        "content_type": "text",
+        "title": "Para Nereye Gidiyor?",
+        "body_text": "Ay sonunda paran bitiyorsa sorun her zaman az kazanmak değildir. Küçük ama sık harcamalar bütçeyi fark edilmeden eritir. İlk adım, harcamalarını kategorilere ayırmak ve ‘ihtiyaç’ ile ‘keyfi’ ayrımını yapmaktır. Basit bir kural: Önce zorunluları öde, sonra hedefin kadar birikim ayır, kalanla keyfi harcamayı yönet.",
+        "video_url": null,
+        "estimated_time_min": 2,
+        "order_in_module": 1,
+        "quiz": [
+          {
+            "question_id": "Q0001",
+            "question_type": "multiple_choice",
+            "difficulty": 1,
+            "question_text": "Aşağıdakilerden hangisi ‘keyfi harcama’ya örnektir?",
+            "correct_option_id": "O00003",
+            "xp": 10,
+            "feedback_correct": "Doğru! Keyfi harcamalar ertelenebilir.",
+            "feedback_wrong": "Maalesef yanlış cevap.",
+            "explanation": "Keyfi harcamalar zorunlu olmayan, ertelenebilir harcamalardır.",
+            "options": [
+              {
+                "option_id": "O00001",
+                "option_text": "Market alışverişi",
+                "option_order": 1
+              },
+              {
+                "option_id": "O00002",
+                "option_text": "Toplu taşıma",
+                "option_order": 2
+              },
+              {
+                "option_id": "O00003",
+                "option_text": "Yeni bir dijital abonelik",
+                "option_order": 3
+              },
+              {
+                "option_id": "O00004",
+                "option_text": "Ev kirası",
+                "option_order": 4
+              }
+            ]
+          },
+          {
+            "question_id": "Q0002",
+            "question_type": "true_false",
+            "difficulty": 1,
+            "question_text": "Bütçe yapmak, gelirin tamamını harcamak anlamına gelir.",
+            "correct_option_id": "O00006",
+            "xp": 10,
+            "feedback_correct": "Doğru! Bütçe; planlama ve kontrol demektir.",
+            "feedback_wrong": "Yanlış. Bütçe; geliri planlayıp hedeflere göre yönetmektir.",
+            "explanation": null,
+            "options": [
+              {
+                "option_id": "O00005",
+                "option_text": "Doğru",
+                "option_order": 1
+              },
+              {
+                "option_id": "O00006",
+                "option_text": "Yanlış",
+                "option_order": 2
+              }
+            ]
+          },
+          {
+            "question_id": "Q0003",
+            "question_type": "multiple_choice",
+            "difficulty": 2,
+            "question_text": "Bütçe yönetiminde en sağlıklı ilk adım hangisidir?",
+            "correct_option_id": "O00008",
+            "xp": 20,
+            "feedback_correct": "Evet! Önce tabloyu görmek gerekir.",
+            "feedback_wrong": "Maalesef yanlış cevap.",
+            "explanation": "Bütçe yönetimi için önce gelir ve zorunlu giderleri görmek gerekir.",
+            "options": [
+              {
+                "option_id": "O00007",
+                "option_text": "Harcamaları hiç takip etmemek",
+                "option_order": 1
+              },
+              {
+                "option_id": "O00008",
+                "option_text": "Zorunlu giderleri ve geliri görmek",
+                "option_order": 2
+              },
+              {
+                "option_id": "O00009",
+                "option_text": "Sadece keyfi harcamaları artırmak",
+                "option_order": 3
+              }
+            ]
+          },
+          {
+            "question_id": "Q0005",
+            "question_type": "multiple_choice",
+            "difficulty": 1,
+            "question_text": "Aşağıdakilerden hangisi ‘ihtiyaç’ harcamasına daha yakındır?",
+            "correct_option_id": "O00015",
+            "xp": 10,
+            "feedback_correct": "Doğru! Temel gıda çoğunlukla ihtiyaçtır.",
+            "feedback_wrong": "Maalesef yanlış cevap.",
+            "explanation": "İhtiyaç harcamaları günlük yaşam için zorunlu olanlardır.",
+            "options": [
+              {
+                "option_id": "O00013",
+                "option_text": "Konser bileti",
+                "option_order": 1
+              },
+              {
+                "option_id": "O00014",
+                "option_text": "Abonelik yenileme",
+                "option_order": 2
+              },
+              {
+                "option_id": "O00015",
+                "option_text": "Temel gıda alışverişi",
+                "option_order": 3
+              },
+              {
+                "option_id": "O00016",
+                "option_text": "Oyun içi satın alma",
+                "option_order": 4
+              }
+            ]
+          },
+          {
+            "question_id": "Q0007",
+            "question_type": "true_false",
+            "difficulty": 2,
+            "question_text": "Harcamaları kategori bazında takip etmek, gereksiz harcamaları fark etmeyi kolaylaştırır.",
+            "correct_option_id": "O00020",
+            "xp": 20,
+            "feedback_correct": "Kesinlikle! Kategori takibi farkındalık sağlar.",
+            "feedback_wrong": "Yanlış. Kategori takibi gereksiz harcamaları görünür kılar.",
+            "explanation": null,
+            "options": [
+              {
+                "option_id": "O00020",
+                "option_text": "Doğru",
+                "option_order": 1
+              },
+              {
+                "option_id": "O00021",
+                "option_text": "Yanlış",
+                "option_order": 2
+              }
+            ]
+          },
+          {
+            "question_id": "Q0008",
+            "question_type": "scenario",
+            "difficulty": 3,
+            "question_text": "Senaryo: Düzenli birikim yapmak istiyorsun. En sağlam yöntem hangisi?",
+            "correct_option_id": "O00022",
+            "xp": 30,
+            "feedback_correct": "Doğru! Otomatik ve ay başı ayırmak en etkilidir.",
+            "feedback_wrong": "Maalesef yanlış cevap.",
+            "explanation": "En etkili yöntem, gelir gelir gelmez birikimi otomatik ayırmaktır.",
+            "options": [
+              {
+                "option_id": "O00022",
+                "option_text": "Ay başında otomatik ayırmak",
+                "option_order": 1
+              },
+              {
+                "option_id": "O00023",
+                "option_text": "Ay sonunda artarsa ayırmak",
+                "option_order": 2
+              },
+              {
+                "option_id": "O00024",
+                "option_text": "Sadece canım isterse ayırmak",
+                "option_order": 3
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "content_id": "L0002",
+        "content_type": "video",
+        "title": "Bütçe Temelleri – Kısa Video",
+        "body_text": "Bu içerik bir video olarak tasarlanmıştır. Demo sırasında video yerine kısa bir özet gösterebilirsiniz.",
+        "video_url": "placeholder",
+        "estimated_time_min": 3,
+        "order_in_module": 2,
+        "quiz": [
+          {
+            "question_id": "Q0004",
+            "question_type": "scenario",
+            "difficulty": 2,
+            "question_text": "Senaryo: Ay sonunda 300 TL açığın çıkıyor. İlk olarak ne yaparsın?",
+            "correct_option_id": "O00010",
+            "xp": 20,
+            "feedback_correct": "Harika! Önce farkındalık ve ölçüm.",
+            "feedback_wrong": "Maalesef yanlış cevap.",
+            "explanation": "En iyi ilk adım harcamaları ölçmek ve nerede arttığını görmektir.",
+            "options": [
+              {
+                "option_id": "O00010",
+                "option_text": "Bir hafta harcamaları kategori bazında yazmak",
+                "option_order": 1
+              },
+              {
+                "option_id": "O00011",
+                "option_text": "Hiçbir şey yapmamak",
+                "option_order": 2
+              },
+              {
+                "option_id": "O00012",
+                "option_text": "Yeni abonelik almak",
+                "option_order": 3
+              }
+            ]
+          },
+          {
+            "question_id": "Q0006",
+            "question_type": "multiple_choice",
+            "difficulty": 2,
+            "question_text": "Bütçe hedefi koyarken en uygulanabilir yaklaşım hangisidir?",
+            "correct_option_id": "O00017",
+            "xp": 20,
+            "feedback_correct": "Evet! Ölçülebilir hedef sürdürülebilir olur.",
+            "feedback_wrong": "Maalesef yanlış cevap.",
+            "explanation": "Hedefin ölçülebilir ve gerçekçi olması, takip etmeyi kolaylaştırır.",
+            "options": [
+              {
+                "option_id": "O00017",
+                "option_text": "Gerçekçi ve ölçülebilir hedef",
+                "option_order": 1
+              },
+              {
+                "option_id": "O00018",
+                "option_text": "Belirsiz hedef",
+                "option_order": 2
+              },
+              {
+                "option_id": "O00019",
+                "option_text": "Sadece büyük hedef",
+                "option_order": 3
+              }
+            ]
+          },
+          {
+            "question_id": "Q0009",
+            "question_type": "multiple_choice",
+            "difficulty": 1,
+            "question_text": "Bütçede ‘sabit gider’ örneği hangisidir?",
+            "correct_option_id": "O00026",
+            "xp": 10,
+            "feedback_correct": "Evet! Abonelik genellikle düzenli giderdir.",
+            "feedback_wrong": "Maalesef yanlış cevap.",
+            "explanation": "Sabit giderler genellikle düzenli tekrar eden ödemelerdir.",
+            "options": [
+              {
+                "option_id": "O00025",
+                "option_text": "Dışarıda kahve",
+                "option_order": 1
+              },
+              {
+                "option_id": "O00026",
+                "option_text": "Abonelik ödemesi",
+                "option_order": 2
+              },
+              {
+                "option_id": "O00027",
+                "option_text": "Anlık taksi",
+                "option_order": 3
+              },
+              {
+                "option_id": "O00028",
+                "option_text": "Oyun içi satın alma",
+                "option_order": 4
+              }
+            ]
+          },
+          {
+            "question_id": "Q0010",
+            "question_type": "true_false",
+            "difficulty": 1,
+            "question_text": "Küçük harcamalar (örn. 40 TL) ay sonunda birikerek büyük toplam oluşturabilir.",
+            "correct_option_id": "O00029",
+            "xp": 10,
+            "feedback_correct": "Doğru! Sıklık toplamı büyütür.",
+            "feedback_wrong": "Yanlış. Sık yapılan küçük harcamalar ay sonunda büyür.",
+            "explanation": null,
+            "options": [
+              {
+                "option_id": "O00029",
+                "option_text": "Doğru",
+                "option_order": 1
+              },
+              {
+                "option_id": "O00030",
+                "option_text": "Yanlış",
+                "option_order": 2
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "module_id": "M2",
+    "module_title": "Harcama Davranışı & Farkındalık",
+    "contents": [
+      {
+        "content_id": "L0003",
+        "content_type": "text",
+        "title": "Küçük Harcamalar Büyük Etki Yaratır",
+        "body_text": "Günde 2–3 küçük harcama masum görünür; ancak ay sonunda ciddi bir toplam oluşturabilir. Özellikle kahve, atıştırmalık, uygulama içi satın alma ve taksi gibi kalemler ‘fark edilmeden’ artabilir. Hedefin: En sık tekrar eden harcamayı bul ve bir hafta boyunca küçük bir iyileştirme dene.",
+        "video_url": null,
+        "estimated_time_min": 2,
+        "order_in_module": 1,
+        "quiz": [
+          {
+            "question_id": "Q0011",
+            "question_type": "multiple_choice",
+            "difficulty": 1,
+            "question_text": "‘Harcamada farkındalık’ için en iyi başlangıç hangisidir?",
+            "correct_option_id": "O00032",
+            "xp": 10,
+            "feedback_correct": "Doğru! Ölçmeden yönetmek zor.",
+            "feedback_wrong": "Maalesef yanlış cevap.",
+            "explanation": "Farkındalık için önce harcamaları kaydetmek gerekir.",
+            "options": [
+              {
+                "option_id": "O00031",
+                "option_text": "Harcamaları hiç yazmamak",
+                "option_order": 1
+              },
+              {
+                "option_id": "O00032",
+                "option_text": "Harcamaları 1 hafta boyunca kaydetmek",
+                "option_order": 2
+              },
+              {
+                "option_id": "O00033",
+                "option_text": "Sadece gelir artırmaya odaklanmak",
+                "option_order": 3
+              }
+            ]
+          },
+          {
+            "question_id": "Q0012",
+            "question_type": "true_false",
+            "difficulty": 1,
+            "question_text": "Abonelikler küçük görünse de toplamda bütçeyi zorlayabilir.",
+            "correct_option_id": "O00034",
+            "xp": 10,
+            "feedback_correct": "Evet! Abonelikler birikince büyür.",
+            "feedback_wrong": "Yanlış. Abonelikler toplamda ciddi gider oluşturabilir.",
+            "explanation": null,
+            "options": [
+              {
+                "option_id": "O00034",
+                "option_text": "Doğru",
+                "option_order": 1
+              },
+              {
+                "option_id": "O00035",
+                "option_text": "Yanlış",
+                "option_order": 2
+              }
+            ]
+          },
+          {
+            "question_id": "Q0013",
+            "question_type": "multiple_choice",
+            "difficulty": 2,
+            "question_text": "Aşağıdakilerden hangisi ‘harcama tuzağı’na örnektir?",
+            "correct_option_id": "O00037",
+            "xp": 20,
+            "feedback_correct": "Doğru! İndirim tuzağı sık görülür.",
+            "feedback_wrong": "Maalesef yanlış cevap.",
+            "explanation": "İndirim var diye ihtiyaç dışı almak bir harcama tuzağıdır.",
+            "options": [
+              {
+                "option_id": "O00036",
+                "option_text": "Listeyle market alışverişi",
+                "option_order": 1
+              },
+              {
+                "option_id": "O00037",
+                "option_text": "İndirim var diye ihtiyaç dışı alışveriş",
+                "option_order": 2
+              },
+              {
+                "option_id": "O00038",
+                "option_text": "Toplu taşımayı kullanmak",
+                "option_order": 3
+              }
+            ]
+          },
+          {
+            "question_id": "Q0015",
+            "question_type": "multiple_choice",
+            "difficulty": 1,
+            "question_text": "Aşağıdakilerden hangisi ‘keyfi’ harcama sınıfına daha yakındır?",
+            "correct_option_id": "O00044",
+            "xp": 10,
+            "feedback_correct": "Doğru! Oyun paketi çoğunlukla keyfidir.",
+            "feedback_wrong": "Keyfi harcamalar ertelenebilir ve zorunlu değildir.",
+            "explanation": null,
+            "options": [
+              {
+                "option_id": "O00042",
+                "option_text": "İlaç",
+                "option_order": 1
+              },
+              {
+                "option_id": "O00043",
+                "option_text": "Simit",
+                "option_order": 2
+              },
+              {
+                "option_id": "O00044",
+                "option_text": "Yeni oyun paketi",
+                "option_order": 3
+              },
+              {
+                "option_id": "O00045",
+                "option_text": "Temel ulaşım",
+                "option_order": 4
+              }
+            ]
+          },
+          {
+            "question_id": "Q0017",
+            "question_type": "multiple_choice",
+            "difficulty": 2,
+            "question_text": "En sağlıklı abonelik yönetimi yaklaşımı hangisidir?",
+            "correct_option_id": "O00048",
+            "xp": 20,
+            "feedback_correct": "Evet! Kullanmadığını iptal etmek tasarruf sağlar.",
+            "feedback_wrong": "Maalesef yanlış cevap.",
+            "explanation": "En sağlıklısı, kullanılan abonelikleri tutup diğerlerini iptal etmektir.",
+            "options": [
+              {
+                "option_id": "O00048",
+                "option_text": "Kullandıklarını tutup kullanmadıklarını iptal etmek",
+                "option_order": 1
+              },
+              {
+                "option_id": "O00049",
+                "option_text": "Hepsini artırmak",
+                "option_order": 2
+              },
+              {
+                "option_id": "O00050",
+                "option_text": "Hiç kontrol etmemek",
+                "option_order": 3
+              }
+            ]
+          },
+          {
+            "question_id": "Q0018",
+            "question_type": "scenario",
+            "difficulty": 3,
+            "question_text": "Senaryo: Gün içinde sık kahve alıyorsun. İlk mikro hedefin ne olur?",
+            "correct_option_id": "O00051",
+            "xp": 30,
+            "feedback_correct": "Doğru! Küçük hedef sürdürülebilir.",
+            "feedback_wrong": "Maalesef yanlış cevap.",
+            "explanation": "Mikro hedef küçük ve sürdürülebilir olmalıdır.",
+            "options": [
+              {
+                "option_id": "O00051",
+                "option_text": "Haftada 1 gün kahve almamak",
+                "option_order": 1
+              },
+              {
+                "option_id": "O00052",
+                "option_text": "Her gün daha pahalı kahve",
+                "option_order": 2
+              },
+              {
+                "option_id": "O00053",
+                "option_text": "Kahveyi takip etmemek",
+                "option_order": 3
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "content_id": "L0004",
+        "content_type": "video",
+        "title": "Harcama Davranışı & Farkındalık – Kısa Video",
+        "body_text": "Bu içerik bir video olarak tasarlanmıştır. Demo sırasında video yerine kısa bir özet gösterebilirsiniz.",
+        "video_url": "placeholder",
+        "estimated_time_min": 3,
+        "order_in_module": 2,
+        "quiz": [
+          {
+            "question_id": "Q0014",
+            "question_type": "scenario",
+            "difficulty": 2,
+            "question_text": "Senaryo: Haftasonu eğlence harcaman artıyor. Ne yaparsın?",
+            "correct_option_id": "O00039",
+            "xp": 20,
+            "feedback_correct": "Harika! Limit koymak kontrol sağlar.",
+            "feedback_wrong": "Maalesef yanlış cevap.",
+            "explanation": "Haftasonu için limit belirlemek harcama kontrolünü artırır.",
+            "options": [
+              {
+                "option_id": "O00039",
+                "option_text": "Haftasonu için harcama limiti belirlemek",
+                "option_order": 1
+              },
+              {
+                "option_id": "O00040",
+                "option_text": "Limiti kaldırmak",
+                "option_order": 2
+              },
+              {
+                "option_id": "O00041",
+                "option_text": "Hiç bakmamak",
+                "option_order": 3
+              }
+            ]
+          },
+          {
+            "question_id": "Q0016",
+            "question_type": "true_false",
+            "difficulty": 2,
+            "question_text": "‘Tek seferlik büyük harcama’ bütçeyi ‘çok’ zorlayabilir.",
+            "correct_option_id": "O00046",
+            "xp": 20,
+            "feedback_correct": "Evet! Büyük harcamalar bütçe etkisini yükseltir.",
+            "feedback_wrong": "Yanlış. Büyük harcamalar çoğu zaman bütçeyi zorlar.",
+            "explanation": null,
+            "options": [
+              {
+                "option_id": "O00046",
+                "option_text": "Doğru",
+                "option_order": 1
+              },
+              {
+                "option_id": "O00047",
+                "option_text": "Yanlış",
+                "option_order": 2
+              }
+            ]
+          },
+          {
+            "question_id": "Q0019",
+            "question_type": "multiple_choice",
+            "difficulty": 1,
+            "question_text": "Harcama analizinde ‘kategori’ kullanmanın faydası nedir?",
+            "correct_option_id": "O00055",
+            "xp": 10,
+            "feedback_correct": "Evet! Kategori analizi görünürlük sağlar.",
+            "feedback_wrong": "Maalesef yanlış cevap.",
+            "explanation": "Kategori analizi, hangi alanda harcamanın arttığını gösterir.",
+            "options": [
+              {
+                "option_id": "O00054",
+                "option_text": "Harcamayı gizlemek",
+                "option_order": 1
+              },
+              {
+                "option_id": "O00055",
+                "option_text": "Hangi alanın öne çıktığını görmek",
+                "option_order": 2
+              },
+              {
+                "option_id": "O00056",
+                "option_text": "Harcamayı artırmak",
+                "option_order": 3
+              }
+            ]
+          },
+          {
+            "question_id": "Q0020",
+            "question_type": "true_false",
+            "difficulty": 1,
+            "question_text": "Harcama alışkanlığı değişimi, bir anda ‘tamamen kesmek’ ile daha kolay olur.",
+            "correct_option_id": "O00058",
+            "xp": 10,
+            "feedback_correct": "Doğru! Kademeli değişim daha sürdürülebilirdir.",
+            "feedback_wrong": "Yanlış. Kademeli, küçük adımlar daha sürdürülebilir değişim sağlar.",
+            "explanation": null,
+            "options": [
+              {
+                "option_id": "O00057",
+                "option_text": "Doğru",
+                "option_order": 1
+              },
+              {
+                "option_id": "O00058",
+                "option_text": "Yanlış",
+                "option_order": 2
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "module_id": "M3",
+    "module_title": "Birikime Giriş",
+    "contents": [
+      {
+        "content_id": "L0005",
+        "content_type": "text",
+        "title": "Birikim: Az Ama Düzenli",
+        "body_text": "Birikim yapmak için büyük paralar gerekmez. Önemli olan düzenli bir alışkanlık oluşturmak ve hedef belirlemektir. Önce acil durum fonunu düşün: Beklenmedik giderler için küçük bir yastık, stresini azaltır. Kural: Her ay küçük bir tutarı otomatik ayırmak, ‘canım isterse biriktiririm’den daha etkilidir.",
+        "video_url": null,
+        "estimated_time_min": 2,
+        "order_in_module": 1,
+        "quiz": [
+          {
+            "question_id": "Q0021",
+            "question_type": "multiple_choice",
+            "difficulty": 1,
+            "question_text": "Acil durum fonunun temel amacı nedir?",
+            "correct_option_id": "O00060",
+            "xp": 10,
+            "feedback_correct": "Doğru! Beklenmedik giderler için yastık sağlar.",
+            "feedback_wrong": "Maalesef yanlış cevap.",
+            "explanation": "Acil durum fonu, beklenmedik giderlere hazırlık içindir.",
+            "options": [
+              {
+                "option_id": "O00059",
+                "option_text": "Eğlence harcamasını artırmak",
+                "option_order": 1
+              },
+              {
+                "option_id": "O00060",
+                "option_text": "Beklenmedik giderlere hazırlık",
+                "option_order": 2
+              },
+              {
+                "option_id": "O00061",
+                "option_text": "Borcu artırmak",
+                "option_order": 3
+              }
+            ]
+          },
+          {
+            "question_id": "Q0022",
+            "question_type": "true_false",
+            "difficulty": 1,
+            "question_text": "Birikim için ‘düzenli’ olmak, ‘büyük’ olmaktan daha önemlidir.",
+            "correct_option_id": "O00062",
+            "xp": 10,
+            "feedback_correct": "Evet! Düzenli alışkanlık kazandırır.",
+            "feedback_wrong": "Yanlış. Düzenli birikim alışkanlığı daha etkilidir.",
+            "explanation": null,
+            "options": [
+              {
+                "option_id": "O00062",
+                "option_text": "Doğru",
+                "option_order": 1
+              },
+              {
+                "option_id": "O00063",
+                "option_text": "Yanlış",
+                "option_order": 2
+              }
+            ]
+          },
+          {
+            "question_id": "Q0023",
+            "question_type": "multiple_choice",
+            "difficulty": 2,
+            "question_text": "Hedef belirlerken hangisi daha doğrudur?",
+            "correct_option_id": "O00065",
+            "xp": 20,
+            "feedback_correct": "Doğru! Ölçülebilir hedef takip edilebilir.",
+            "feedback_wrong": "Maalesef yanlış cevap.",
+            "explanation": "Tutar ve zaman içeren hedefler daha uygulanabilir olur.",
+            "options": [
+              {
+                "option_id": "O00064",
+                "option_text": "Belirsiz hedef",
+                "option_order": 1
+              },
+              {
+                "option_id": "O00065",
+                "option_text": "Tutar + zaman içeren hedef",
+                "option_order": 2
+              },
+              {
+                "option_id": "O00066",
+                "option_text": "Sadece hayal kurmak",
+                "option_order": 3
+              }
+            ]
+          },
+          {
+            "question_id": "Q0025",
+            "question_type": "multiple_choice",
+            "difficulty": 1,
+            "question_text": "Aşağıdakilerden hangisi kısa vadeli hedefe örnektir?",
+            "correct_option_id": "O00071",
+            "xp": 10,
+            "feedback_correct": "Doğru! Kısa vadeli hedef yakın tarihlidir.",
+            "feedback_wrong": "Maalesef yanlış cevap.",
+            "explanation": "Kısa vadeli hedefler daha yakın süreli planlardır.",
+            "options": [
+              {
+                "option_id": "O00070",
+                "option_text": "Emeklilik birikimi",
+                "option_order": 1
+              },
+              {
+                "option_id": "O00071",
+                "option_text": "3 ay içinde laptop için birikim",
+                "option_order": 2
+              },
+              {
+                "option_id": "O00072",
+                "option_text": "20 yıl sonraya yatırım",
+                "option_order": 3
+              }
+            ]
+          },
+          {
+            "question_id": "Q0027",
+            "question_type": "multiple_choice",
+            "difficulty": 2,
+            "question_text": "Birikimi artırmak için en etkili yöntemlerden biri hangisidir?",
+            "correct_option_id": "O00076",
+            "xp": 20,
+            "feedback_correct": "Doğru! Mikro görevler davranışı değiştirir.",
+            "feedback_wrong": "Maalesef yanlış cevap.",
+            "explanation": "Mikro tasarruf görevleri küçük ama etkili iyileştirme sağlar.",
+            "options": [
+              {
+                "option_id": "O00075",
+                "option_text": "Harcamaları hiç izlememek",
+                "option_order": 1
+              },
+              {
+                "option_id": "O00076",
+                "option_text": "Mikro tasarruf görevleri belirlemek",
+                "option_order": 2
+              },
+              {
+                "option_id": "O00077",
+                "option_text": "Daha çok abonelik",
+                "option_order": 3
+              }
+            ]
+          },
+          {
+            "question_id": "Q0028",
+            "question_type": "scenario",
+            "difficulty": 3,
+            "question_text": "Senaryo: Beklenmedik 1.200 TL gider çıktı. En sağlıklı yaklaşım?",
+            "correct_option_id": "O00078",
+            "xp": 30,
+            "feedback_correct": "Doğru! Acil durum fonu tam bunun içindir.",
+            "feedback_wrong": "Maalesef yanlış cevap.",
+            "explanation": "Acil durum fonu, beklenmedik giderleri daha az stresle karşılamayı sağlar.",
+            "options": [
+              {
+                "option_id": "O00078",
+                "option_text": "Acil durum fonundan karşılamak",
+                "option_order": 1
+              },
+              {
+                "option_id": "O00079",
+                "option_text": "Hepsini keyfi harcamadan kısmadan ödemek",
+                "option_order": 2
+              },
+              {
+                "option_id": "O00080",
+                "option_text": "Hiç plan yapmamak",
+                "option_order": 3
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "content_id": "L0006",
+        "content_type": "video",
+        "title": "Birikime Giriş – Kısa Video",
+        "body_text": "Bu içerik bir video olarak tasarlanmıştır. Demo sırasında video yerine kısa bir özet gösterebilirsiniz.",
+        "video_url": "placeholder",
+        "estimated_time_min": 3,
+        "order_in_module": 2,
+        "quiz": [
+          {
+            "question_id": "Q0024",
+            "question_type": "scenario",
+            "difficulty": 2,
+            "question_text": "Senaryo: Her ay 300 TL biriktirmek istiyorsun. Ne yaparsın?",
+            "correct_option_id": "O00067",
+            "xp": 20,
+            "feedback_correct": "Harika! Otomatik birikim süreklilik sağlar.",
+            "feedback_wrong": "Maalesef yanlış cevap.",
+            "explanation": "En sağlam yöntem ay başında otomatik ayırmaktır.",
+            "options": [
+              {
+                "option_id": "O00067",
+                "option_text": "Ay başında otomatik ayırmak",
+                "option_order": 1
+              },
+              {
+                "option_id": "O00068",
+                "option_text": "Ay sonunda kalırsa ayırmak",
+                "option_order": 2
+              },
+              {
+                "option_id": "O00069",
+                "option_text": "Sadece bazı aylar ayırmak",
+                "option_order": 3
+              }
+            ]
+          },
+          {
+            "question_id": "Q0026",
+            "question_type": "true_false",
+            "difficulty": 2,
+            "question_text": "Birikimi ‘harcama kalanı’ olarak görmek genellikle sürdürülemez.",
+            "correct_option_id": "O00073",
+            "xp": 20,
+            "feedback_correct": "Evet! Birikim öncelik olmalı.",
+            "feedback_wrong": "Yanlış. Birikim öncelik olursa sürdürülebilir olur.",
+            "explanation": null,
+            "options": [
+              {
+                "option_id": "O00073",
+                "option_text": "Doğru",
+                "option_order": 1
+              },
+              {
+                "option_id": "O00074",
+                "option_text": "Yanlış",
+                "option_order": 2
+              }
+            ]
+          },
+          {
+            "question_id": "Q0029",
+            "question_type": "multiple_choice",
+            "difficulty": 1,
+            "question_text": "‘Otomatik birikim’ ne demektir?",
+            "correct_option_id": "O00082",
+            "xp": 10,
+            "feedback_correct": "Evet! Sistemli ayırmak otomatik birikimdir.",
+            "feedback_wrong": "Maalesef yanlış cevap.",
+            "explanation": "Otomatik birikim, düzenli aralıklarla planlı ayırmaktır.",
+            "options": [
+              {
+                "option_id": "O00081",
+                "option_text": "Birikimi rastgele yapmak",
+                "option_order": 1
+              },
+              {
+                "option_id": "O00082",
+                "option_text": "Belirli aralıklarla sistemli ayırmak",
+                "option_order": 2
+              },
+              {
+                "option_id": "O00083",
+                "option_text": "Sadece yıl sonunda biriktirmek",
+                "option_order": 3
+              }
+            ]
+          },
+          {
+            "question_id": "Q0030",
+            "question_type": "true_false",
+            "difficulty": 1,
+            "question_text": "Birikim hedefi koymak motivasyonu artırabilir.",
+            "correct_option_id": "O00084",
+            "xp": 10,
+            "feedback_correct": "Doğru! Hedef motivasyon sağlar.",
+            "feedback_wrong": "Yanlış. Hedef koymak motivasyonu artırabilir.",
+            "explanation": null,
+            "options": [
+              {
+                "option_id": "O00084",
+                "option_text": "Doğru",
+                "option_order": 1
+              },
+              {
+                "option_id": "O00085",
+                "option_text": "Yanlış",
+                "option_order": 2
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "module_id": "M4",
+    "module_title": "Enflasyon & Faiz (Basit)",
+    "contents": [
+      {
+        "content_id": "L0007",
+        "content_type": "text",
+        "title": "Enflasyon ve Faiz Neden Önemli?",
+        "body_text": "Enflasyon, fiyatların genel seviyesinin artmasıdır; yani aynı parayla zamanla daha az şey alırsın. Faiz/getiri ise paranın zaman içinde artmasıdır. Birikimini değerlendirirken enflasyon etkisini de düşünmelisin. Basit fikir: Paranın ‘değerini’ korumak için birikiminin getirisi, enflasyonun üzerinde olmalıdır.",
+        "video_url": null,
+        "estimated_time_min": 2,
+        "order_in_module": 1,
+        "quiz": [
+          {
+            "question_id": "Q0031",
+            "question_type": "multiple_choice",
+            "difficulty": 1,
+            "question_text": "Enflasyon neyi ifade eder?",
+            "correct_option_id": "O00086",
+            "xp": 10,
+            "feedback_correct": "Doğru! Enflasyon fiyatların genel artışıdır.",
+            "feedback_wrong": "Maalesef yanlış cevap.",
+            "explanation": "Enflasyon, fiyatların genel seviyesinin artmasıdır.",
+            "options": [
+              {
+                "option_id": "O00086",
+                "option_text": "Fiyatların genel seviyesinin artması",
+                "option_order": 1
+              },
+              {
+                "option_id": "O00087",
+                "option_text": "Paranın her zaman değer kazanması",
+                "option_order": 2
+              },
+              {
+                "option_id": "O00088",
+                "option_text": "Harcamaların sıfırlanması",
+                "option_order": 3
+              }
+            ]
+          },
+          {
+            "question_id": "Q0032",
+            "question_type": "true_false",
+            "difficulty": 1,
+            "question_text": "Enflasyon arttığında aynı parayla daha çok ürün alınır.",
+            "correct_option_id": "O00090",
+            "xp": 10,
+            "feedback_correct": "Doğru! Enflasyon satın alma gücünü düşürür.",
+            "feedback_wrong": "Yanlış. Enflasyon arttığında satın alma gücü düşer.",
+            "explanation": null,
+            "options": [
+              {
+                "option_id": "O00089",
+                "option_text": "Doğru",
+                "option_order": 1
+              },
+              {
+                "option_id": "O00090",
+                "option_text": "Yanlış",
+                "option_order": 2
+              }
+            ]
+          },
+          {
+            "question_id": "Q0033",
+            "question_type": "multiple_choice",
+            "difficulty": 2,
+            "question_text": "Birikimin değerini korumak için genel prensip hangisidir?",
+            "correct_option_id": "O00092",
+            "xp": 20,
+            "feedback_correct": "Evet! Enflasyonun üzerinde getiri değer korur.",
+            "feedback_wrong": "Maalesef yanlış cevap.",
+            "explanation": "Değeri korumak için getirinin enflasyonun üzerinde olması hedeflenir.",
+            "options": [
+              {
+                "option_id": "O00091",
+                "option_text": "Getiri enflasyonun altında kalsın",
+                "option_order": 1
+              },
+              {
+                "option_id": "O00092",
+                "option_text": "Getiri enflasyonun üzerinde olsun",
+                "option_order": 2
+              },
+              {
+                "option_id": "O00093",
+                "option_text": "Enflasyonu yok say",
+                "option_order": 3
+              }
+            ]
+          },
+          {
+            "question_id": "Q0035",
+            "question_type": "multiple_choice",
+            "difficulty": 1,
+            "question_text": "Faiz/getiri en basit haliyle neyi anlatır?",
+            "correct_option_id": "O00097",
+            "xp": 10,
+            "feedback_correct": "Evet! Getiri zamanla artışı ifade eder.",
+            "feedback_wrong": "Maalesef yanlış cevap.",
+            "explanation": "Getiri, paranın zaman içinde artmasıdır.",
+            "options": [
+              {
+                "option_id": "O00097",
+                "option_text": "Paranın zaman içinde artması",
+                "option_order": 1
+              },
+              {
+                "option_id": "O00098",
+                "option_text": "Paranın her zaman azalması",
+                "option_order": 2
+              },
+              {
+                "option_id": "O00099",
+                "option_text": "Paranın taşınması",
+                "option_order": 3
+              }
+            ]
+          },
+          {
+            "question_id": "Q0037",
+            "question_type": "multiple_choice",
+            "difficulty": 2,
+            "question_text": "Aşağıdakilerden hangisi enflasyon karşısında daha risklidir?",
+            "correct_option_id": "O00102",
+            "xp": 20,
+            "feedback_correct": "Doğru! Değerlendirmeden tutmak satın alma gücünü azaltır.",
+            "feedback_wrong": "Maalesef yanlış cevap.",
+            "explanation": "Uzun süre değerlendirmeden tutmak enflasyon karşısında risklidir.",
+            "options": [
+              {
+                "option_id": "O00102",
+                "option_text": "Parayı hiç değerlendirmeden uzun süre tutmak",
+                "option_order": 1
+              },
+              {
+                "option_id": "O00103",
+                "option_text": "Bütçe yapmak",
+                "option_order": 2
+              },
+              {
+                "option_id": "O00104",
+                "option_text": "Hedef belirlemek",
+                "option_order": 3
+              }
+            ]
+          },
+          {
+            "question_id": "Q0038",
+            "question_type": "scenario",
+            "difficulty": 3,
+            "question_text": "Senaryo: 10 yıl birikim yapacaksın. Hangi yaklaşım daha avantajlı olabilir?",
+            "correct_option_id": "O00105",
+            "xp": 30,
+            "feedback_correct": "Doğru! Düzenlilik ve zaman birikimi büyütür.",
+            "feedback_wrong": "Maalesef yanlış cevap.",
+            "explanation": "Uzun vadede düzenli birikim daha avantajlıdır.",
+            "options": [
+              {
+                "option_id": "O00105",
+                "option_text": "Düzenli birikim + uzun vade",
+                "option_order": 1
+              },
+              {
+                "option_id": "O00106",
+                "option_text": "Sadece ara sıra birikim",
+                "option_order": 2
+              },
+              {
+                "option_id": "O00107",
+                "option_text": "Hiç birikim yapmamak",
+                "option_order": 3
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "content_id": "L0008",
+        "content_type": "video",
+        "title": "Enflasyon & Faiz (Basit) – Kısa Video",
+        "body_text": "Bu içerik bir video olarak tasarlanmıştır. Demo sırasında video yerine kısa bir özet gösterebilirsiniz.",
+        "video_url": "placeholder",
+        "estimated_time_min": 3,
+        "order_in_module": 2,
+        "quiz": [
+          {
+            "question_id": "Q0034",
+            "question_type": "scenario",
+            "difficulty": 2,
+            "question_text": "Senaryo: 1 yıl sonra 1.000 TL ile daha az şey alacağını düşünüyorsun. Bu hangi kavramla ilgilidir?",
+            "correct_option_id": "O00094",
+            "xp": 20,
+            "feedback_correct": "Doğru! Bu satın alma gücü (enflasyon) etkisidir.",
+            "feedback_wrong": "Maalesef yanlış cevap.",
+            "explanation": "Bu durum enflasyonla ilgilidir.",
+            "options": [
+              {
+                "option_id": "O00094",
+                "option_text": "Enflasyon",
+                "option_order": 1
+              },
+              {
+                "option_id": "O00095",
+                "option_text": "Seviye sistemi",
+                "option_order": 2
+              },
+              {
+                "option_id": "O00096",
+                "option_text": "Rozet",
+                "option_order": 3
+              }
+            ]
+          },
+          {
+            "question_id": "Q0036",
+            "question_type": "true_false",
+            "difficulty": 2,
+            "question_text": "Bileşik getiri, getirinin de getiri üretmesi demektir.",
+            "correct_option_id": "O00100",
+            "xp": 20,
+            "feedback_correct": "Doğru! Bileşik etki büyütür.",
+            "feedback_wrong": "Yanlış. Bileşik getiri, getirinin de getiri üretmesidir.",
+            "explanation": null,
+            "options": [
+              {
+                "option_id": "O00100",
+                "option_text": "Doğru",
+                "option_order": 1
+              },
+              {
+                "option_id": "O00101",
+                "option_text": "Yanlış",
+                "option_order": 2
+              }
+            ]
+          },
+          {
+            "question_id": "Q0039",
+            "question_type": "multiple_choice",
+            "difficulty": 1,
+            "question_text": "Satın alma gücü hangi kavramla yakından ilişkilidir?",
+            "correct_option_id": "O00108",
+            "xp": 10,
+            "feedback_correct": "Evet! Enflasyon satın alma gücünü etkiler.",
+            "feedback_wrong": "Maalesef yanlış cevap.",
+            "explanation": "Satın alma gücü enflasyonla ilgilidir.",
+            "options": [
+              {
+                "option_id": "O00108",
+                "option_text": "Enflasyon",
+                "option_order": 1
+              },
+              {
+                "option_id": "O00109",
+                "option_text": "Oyun puanı",
+                "option_order": 2
+              },
+              {
+                "option_id": "O00110",
+                "option_text": "Liderlik tablosu",
+                "option_order": 3
+              }
+            ]
+          },
+          {
+            "question_id": "Q0040",
+            "question_type": "true_false",
+            "difficulty": 1,
+            "question_text": "Enflasyon düşükse, fiyatlar genelde daha yavaş artar.",
+            "correct_option_id": "O00111",
+            "xp": 10,
+            "feedback_correct": "Doğru! Artış hızı düşüktür.",
+            "feedback_wrong": "Yanlış. Enflasyon düşükse fiyat artışları daha yavaştır.",
+            "explanation": null,
+            "options": [
+              {
+                "option_id": "O00111",
+                "option_text": "Doğru",
+                "option_order": 1
+              },
+              {
+                "option_id": "O00112",
+                "option_text": "Yanlış",
+                "option_order": 2
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "module_id": "M5",
+    "module_title": "BES & Uzun Vadeli Düşünme",
+    "contents": [
+      {
+        "content_id": "L0009",
+        "content_type": "text",
+        "title": "Uzun Vade ve BES Mantığı",
+        "body_text": "Uzun vadeli birikimde en güçlü etki ‘zaman’dır. Küçük tutarlar bile uzun vadede büyüyebilir. BES (Bireysel Emeklilik Sistemi), düzenli birikimi teşvik eder ve devlet katkısı gibi avantajlar sunar. Önemli ders: Erken başlamak, aylık tutarı artırmaktan bile daha büyük fark yaratabilir.",
+        "video_url": null,
+        "estimated_time_min": 2,
+        "order_in_module": 1,
+        "quiz": [
+          {
+            "question_id": "Q0041",
+            "question_type": "multiple_choice",
+            "difficulty": 1,
+            "question_text": "BES en basit haliyle neyi amaçlar?",
+            "correct_option_id": "O00114",
+            "xp": 10,
+            "feedback_correct": "Doğru! BES uzun vadeli birikim yaklaşımıdır.",
+            "feedback_wrong": "Maalesef yanlış cevap.",
+            "explanation": "BES’in temel amacı uzun vadeli birikimi desteklemektir.",
+            "options": [
+              {
+                "option_id": "O00113",
+                "option_text": "Kısa vadede anlık harcamayı artırmak",
+                "option_order": 1
+              },
+              {
+                "option_id": "O00114",
+                "option_text": "Uzun vadeli birikimi desteklemek",
+                "option_order": 2
+              },
+              {
+                "option_id": "O00115",
+                "option_text": "Harcamaları sınırsız yapmak",
+                "option_order": 3
+              }
+            ]
+          },
+          {
+            "question_id": "Q0042",
+            "question_type": "true_false",
+            "difficulty": 1,
+            "question_text": "Uzun vadede birikimin büyümesinde ‘zaman’ önemli bir etkendir.",
+            "correct_option_id": "O00116",
+            "xp": 10,
+            "feedback_correct": "Evet! Zaman bileşik etkiyi büyütür.",
+            "feedback_wrong": "Yanlış. Zaman, uzun vadede birikimi büyüten temel etkendir.",
+            "explanation": null,
+            "options": [
+              {
+                "option_id": "O00116",
+                "option_text": "Doğru",
+                "option_order": 1
+              },
+              {
+                "option_id": "O00117",
+                "option_text": "Yanlış",
+                "option_order": 2
+              }
+            ]
+          },
+          {
+            "question_id": "Q0043",
+            "question_type": "multiple_choice",
+            "difficulty": 2,
+            "question_text": "Uzun vadeli birikimde en güçlü etkiyi artıran faktör hangisidir?",
+            "correct_option_id": "O00118",
+            "xp": 20,
+            "feedback_correct": "Doğru! Zaman ve düzenlilik etkiyi büyütür.",
+            "feedback_wrong": "Maalesef yanlış cevap.",
+            "explanation": "Uzun vadede zaman ve düzenlilik birikimi büyütür.",
+            "options": [
+              {
+                "option_id": "O00118",
+                "option_text": "Zamana yaymak",
+                "option_order": 1
+              },
+              {
+                "option_id": "O00119",
+                "option_text": "Sadece bir kere yatırmak",
+                "option_order": 2
+              },
+              {
+                "option_id": "O00120",
+                "option_text": "Hiç yatırım yapmamak",
+                "option_order": 3
+              }
+            ]
+          },
+          {
+            "question_id": "Q0045",
+            "question_type": "multiple_choice",
+            "difficulty": 1,
+            "question_text": "Aşağıdakilerden hangisi uzun vadeli hedefe örnektir?",
+            "correct_option_id": "O00125",
+            "xp": 10,
+            "feedback_correct": "Doğru! Emeklilik uzun vadeli hedeftir.",
+            "feedback_wrong": "Maalesef yanlış cevap.",
+            "explanation": "Uzun vadeli hedefler yıllara yayılan planlardır.",
+            "options": [
+              {
+                "option_id": "O00124",
+                "option_text": "Haftasonu etkinliği",
+                "option_order": 1
+              },
+              {
+                "option_id": "O00125",
+                "option_text": "Emeklilik için birikim",
+                "option_order": 2
+              },
+              {
+                "option_id": "O00126",
+                "option_text": "Bugün kahve",
+                "option_order": 3
+              }
+            ]
+          },
+          {
+            "question_id": "Q0047",
+            "question_type": "multiple_choice",
+            "difficulty": 2,
+            "question_text": "Risk profili neyi ifade eder?",
+            "correct_option_id": "O00129",
+            "xp": 20,
+            "feedback_correct": "Doğru! Risk profili risk iştahını anlatır.",
+            "feedback_wrong": "Maalesef yanlış cevap.",
+            "explanation": "Risk profili, kişinin risk almaya yaklaşımını ifade eder.",
+            "options": [
+              {
+                "option_id": "O00129",
+                "option_text": "Kişinin risk almaya yaklaşımı",
+                "option_order": 1
+              },
+              {
+                "option_id": "O00130",
+                "option_text": "Kişinin yaşı",
+                "option_order": 2
+              },
+              {
+                "option_id": "O00131",
+                "option_text": "Kişinin öğrenci olması",
+                "option_order": 3
+              }
+            ]
+          },
+          {
+            "question_id": "Q0048",
+            "question_type": "scenario",
+            "difficulty": 3,
+            "question_text": "Senaryo: Aylık 300 TL yerine 200 TL ile başlarsan ama 5 yıl daha erken başlarsan ne olur?",
+            "correct_option_id": "O00132",
+            "xp": 30,
+            "feedback_correct": "Doğru! Erken başlamak güçlü bir avantajdır.",
+            "feedback_wrong": "Maalesef yanlış cevap.",
+            "explanation": "Erken başlamak, uzun vadede toplam birikimi artırabilir.",
+            "options": [
+              {
+                "option_id": "O00132",
+                "option_text": "Erken başlamak, toplam birikimi artırabilir",
+                "option_order": 1
+              },
+              {
+                "option_id": "O00133",
+                "option_text": "Hiçbir fark olmaz",
+                "option_order": 2
+              },
+              {
+                "option_id": "O00134",
+                "option_text": "Birikim kesin azalır",
+                "option_order": 3
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "content_id": "L0010",
+        "content_type": "video",
+        "title": "BES & Uzun Vadeli Düşünme – Kısa Video",
+        "body_text": "Bu içerik bir video olarak tasarlanmıştır. Demo sırasında video yerine kısa bir özet gösterebilirsiniz.",
+        "video_url": "placeholder",
+        "estimated_time_min": 3,
+        "order_in_module": 2,
+        "quiz": [
+          {
+            "question_id": "Q0044",
+            "question_type": "scenario",
+            "difficulty": 2,
+            "question_text": "Senaryo: 10 yıl boyunca her ay düzenli katkı yapıyorsun. Bu yaklaşımın avantajı nedir?",
+            "correct_option_id": "O00121",
+            "xp": 20,
+            "feedback_correct": "Harika! Düzenlilik bileşik etkiyi güçlendirir.",
+            "feedback_wrong": "Maalesef yanlış cevap.",
+            "explanation": "Düzenli katkı, bileşik etkiyle birikimi büyütür.",
+            "options": [
+              {
+                "option_id": "O00121",
+                "option_text": "Bileşik etkiyle birikimin büyümesi",
+                "option_order": 1
+              },
+              {
+                "option_id": "O00122",
+                "option_text": "Bütçe takibinin gereksiz olması",
+                "option_order": 2
+              },
+              {
+                "option_id": "O00123",
+                "option_text": "Harcamaların artması",
+                "option_order": 3
+              }
+            ]
+          },
+          {
+            "question_id": "Q0046",
+            "question_type": "true_false",
+            "difficulty": 2,
+            "question_text": "BES senaryolarında daha uzun süre, aynı katkı ile daha yüksek birikime yol açabilir.",
+            "correct_option_id": "O00127",
+            "xp": 20,
+            "feedback_correct": "Evet! Süre uzadıkça birikim artabilir.",
+            "feedback_wrong": "Yanlış. Süre uzadıkça aynı katkı daha yüksek birikime yol açabilir.",
+            "explanation": null,
+            "options": [
+              {
+                "option_id": "O00127",
+                "option_text": "Doğru",
+                "option_order": 1
+              },
+              {
+                "option_id": "O00128",
+                "option_text": "Yanlış",
+                "option_order": 2
+              }
+            ]
+          },
+          {
+            "question_id": "Q0049",
+            "question_type": "multiple_choice",
+            "difficulty": 1,
+            "question_text": "Birikim kararlarında ‘uzun vade’ yaklaşımı ne sağlar?",
+            "correct_option_id": "O00135",
+            "xp": 10,
+            "feedback_correct": "Evet! Zaman dalgalanmayı yumuşatabilir.",
+            "feedback_wrong": "Maalesef yanlış cevap.",
+            "explanation": "Uzun vade, dalgalanmaları zaman içinde dengelemeye yardımcı olabilir.",
+            "options": [
+              {
+                "option_id": "O00135",
+                "option_text": "Dalgalanmaları zamanla dengeleyebilir",
+                "option_order": 1
+              },
+              {
+                "option_id": "O00136",
+                "option_text": "Her zaman anında kazanç",
+                "option_order": 2
+              },
+              {
+                "option_id": "O00137",
+                "option_text": "Hiçbir fayda",
+                "option_order": 3
+              }
+            ]
+          },
+          {
+            "question_id": "Q0050",
+            "question_type": "true_false",
+            "difficulty": 1,
+            "question_text": "Birikim yapmaya başlamak için ‘mükemmel zaman’ı beklemek her zaman en iyisidir.",
+            "correct_option_id": "O00139",
+            "xp": 10,
+            "feedback_correct": "Doğru! Başlamak çoğu zaman beklemekten iyidir.",
+            "feedback_wrong": "Yanlış. Çoğu durumda erken başlamak, mükemmel zamanı beklemekten iyidir.",
+            "explanation": null,
+            "options": [
+              {
+                "option_id": "O00138",
+                "option_text": "Doğru",
+                "option_order": 1
+              },
+              {
+                "option_id": "O00139",
+                "option_text": "Yanlış",
+                "option_order": 2
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+]

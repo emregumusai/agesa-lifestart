@@ -1,0 +1,2502 @@
+{
+  "U0001": {
+    "coffee_spend": 4301,
+    "trigger_message": "Bu ay kafe/dışarıda yemeğe toplam 4301 TL harcadın – limitinden 4001 TL fazla! Bu 4001 TL'yi BES'e atarsan %20 devlet katkısıyla anında 4801 TL olur. Ne dersin?",
+    "suggested_action": "bes_transfer"
+  },
+  "U0002": {
+    "coffee_spend": 2943,
+    "trigger_message": "Bu ay kafe/dışarıda yemeğe toplam 2943 TL harcadın – limitinden 2643 TL fazla! Bu 2643 TL'yi BES'e atarsan %20 devlet katkısıyla anında 3171 TL olur. Ne dersin?",
+    "suggested_action": "bes_transfer"
+  },
+  "U0003": {
+    "coffee_spend": 2061,
+    "trigger_message": "Bu ay kafe/dışarıda yemeğe toplam 2061 TL harcadın – limitinden 1761 TL fazla! Bu 1761 TL'yi BES'e atarsan %20 devlet katkısıyla anında 2113 TL olur. Ne dersin?",
+    "suggested_action": "bes_transfer"
+  },
+  "U0004": {
+    "coffee_spend": 4503,
+    "trigger_message": "Bu ay kafe/dışarıda yemeğe toplam 4503 TL harcadın – limitinden 4203 TL fazla! Bu 4203 TL'yi BES'e atarsan %20 devlet katkısıyla anında 5043 TL olur. Ne dersin?",
+    "suggested_action": "bes_transfer"
+  },
+  "U0005": {
+    "coffee_spend": 2601,
+    "trigger_message": "Bu ay kafe/dışarıda yemeğe toplam 2601 TL harcadın – limitinden 2301 TL fazla! Bu 2301 TL'yi BES'e atarsan %20 devlet katkısıyla anında 2761 TL olur. Ne dersin?",
+    "suggested_action": "bes_transfer"
+  },
+  "U0006": {
+    "coffee_spend": 3644,
+    "trigger_message": "Bu ay kafe/dışarıda yemeğe toplam 3644 TL harcadın – limitinden 3344 TL fazla! Bu 3344 TL'yi BES'e atarsan %20 devlet katkısıyla anında 4012 TL olur. Ne dersin?",
+    "suggested_action": "bes_transfer"
+  },
+  "U0007": {
+    "coffee_spend": 1738,
+    "trigger_message": "Bu ay kafe/dışarıda yemeğe toplam 1738 TL harcadın – limitinden 1438 TL fazla! Bu 1438 TL'yi BES'e atarsan %20 devlet katkısıyla anında 1725 TL olur. Ne dersin?",
+    "suggested_action": "bes_transfer"
+  },
+  "U0008": {
+    "coffee_spend": 4710,
+    "trigger_message": "Bu ay kafe/dışarıda yemeğe toplam 4710 TL harcadın – limitinden 4410 TL fazla! Bu 4410 TL'yi BES'e atarsan %20 devlet katkısıyla anında 5292 TL olur. Ne dersin?",
+    "suggested_action": "bes_transfer"
+  },
+  "U0009": {
+    "coffee_spend": 2919,
+    "trigger_message": "Bu ay kafe/dışarıda yemeğe toplam 2919 TL harcadın – limitinden 2619 TL fazla! Bu 2619 TL'yi BES'e atarsan %20 devlet katkısıyla anında 3142 TL olur. Ne dersin?",
+    "suggested_action": "bes_transfer"
+  },
+  "U0010": {
+    "coffee_spend": 2499,
+    "trigger_message": "Bu ay kafe/dışarıda yemeğe toplam 2499 TL harcadın – limitinden 2199 TL fazla! Bu 2199 TL'yi BES'e atarsan %20 devlet katkısıyla anında 2638 TL olur. Ne dersin?",
+    "suggested_action": "bes_transfer"
+  },
+  "U0011": {
+    "coffee_spend": 3414,
+    "trigger_message": "Bu ay kafe/dışarıda yemeğe toplam 3414 TL harcadın – limitinden 3114 TL fazla! Bu 3114 TL'yi BES'e atarsan %20 devlet katkısıyla anında 3736 TL olur. Ne dersin?",
+    "suggested_action": "bes_transfer"
+  },
+  "U0012": {
+    "coffee_spend": 3680,
+    "trigger_message": "Bu ay kafe/dışarıda yemeğe toplam 3680 TL harcadın – limitinden 3380 TL fazla! Bu 3380 TL'yi BES'e atarsan %20 devlet katkısıyla anında 4056 TL olur. Ne dersin?",
+    "suggested_action": "bes_transfer"
+  },
+  "U0013": {
+    "coffee_spend": 2191,
+    "trigger_message": "Bu ay kafe/dışarıda yemeğe toplam 2191 TL harcadın – limitinden 1891 TL fazla! Bu 1891 TL'yi BES'e atarsan %20 devlet katkısıyla anında 2269 TL olur. Ne dersin?",
+    "suggested_action": "bes_transfer"
+  },
+  "U0014": {
+    "coffee_spend": 3062,
+    "trigger_message": "Bu ay kafe/dışarıda yemeğe toplam 3062 TL harcadın – limitinden 2762 TL fazla! Bu 2762 TL'yi BES'e atarsan %20 devlet katkısıyla anında 3314 TL olur. Ne dersin?",
+    "suggested_action": "bes_transfer"
+  },
+  "U0015": {
+    "coffee_spend": 2238,
+    "trigger_message": "Bu ay kafe/dışarıda yemeğe toplam 2238 TL harcadın – limitinden 1938 TL fazla! Bu 1938 TL'yi BES'e atarsan %20 devlet katkısıyla anında 2325 TL olur. Ne dersin?",
+    "suggested_action": "bes_transfer"
+  },
+  "U0016": {
+    "coffee_spend": 3309,
+    "trigger_message": "Bu ay kafe/dışarıda yemeğe toplam 3309 TL harcadın – limitinden 3009 TL fazla! Bu 3009 TL'yi BES'e atarsan %20 devlet katkısıyla anında 3610 TL olur. Ne dersin?",
+    "suggested_action": "bes_transfer"
+  },
+  "U0017": {
+    "coffee_spend": 2914,
+    "trigger_message": "Bu ay kafe/dışarıda yemeğe toplam 2914 TL harcadın – limitinden 2614 TL fazla! Bu 2614 TL'yi BES'e atarsan %20 devlet katkısıyla anında 3136 TL olur. Ne dersin?",
+    "suggested_action": "bes_transfer"
+  },
+  "U0018": {
+    "coffee_spend": 3661,
+    "trigger_message": "Bu ay kafe/dışarıda yemeğe toplam 3661 TL harcadın – limitinden 3361 TL fazla! Bu 3361 TL'yi BES'e atarsan %20 devlet katkısıyla anında 4033 TL olur. Ne dersin?",
+    "suggested_action": "bes_transfer"
+  },
+  "U0019": {
+    "coffee_spend": 3987,
+    "trigger_message": "Bu ay kafe/dışarıda yemeğe toplam 3987 TL harcadın – limitinden 3687 TL fazla! Bu 3687 TL'yi BES'e atarsan %20 devlet katkısıyla anında 4424 TL olur. Ne dersin?",
+    "suggested_action": "bes_transfer"
+  },
+  "U0020": {
+    "coffee_spend": 2740,
+    "trigger_message": "Bu ay kafe/dışarıda yemeğe toplam 2740 TL harcadın – limitinden 2440 TL fazla! Bu 2440 TL'yi BES'e atarsan %20 devlet katkısıyla anında 2928 TL olur. Ne dersin?",
+    "suggested_action": "bes_transfer"
+  },
+  "U0021": {
+    "coffee_spend": 2445,
+    "trigger_message": "Bu ay kafe/dışarıda yemeğe toplam 2445 TL harcadın – limitinden 2145 TL fazla! Bu 2145 TL'yi BES'e atarsan %20 devlet katkısıyla anında 2574 TL olur. Ne dersin?",
+    "suggested_action": "bes_transfer"
+  },
+  "U0022": {
+    "coffee_spend": 3384,
+    "trigger_message": "Bu ay kafe/dışarıda yemeğe toplam 3384 TL harcadın – limitinden 3084 TL fazla! Bu 3084 TL'yi BES'e atarsan %20 devlet katkısıyla anında 3700 TL olur. Ne dersin?",
+    "suggested_action": "bes_transfer"
+  },
+  "U0023": {
+    "coffee_spend": 5464,
+    "trigger_message": "Bu ay kafe/dışarıda yemeğe toplam 5464 TL harcadın – limitinden 5164 TL fazla! Bu 5164 TL'yi BES'e atarsan %20 devlet katkısıyla anında 6196 TL olur. Ne dersin?",
+    "suggested_action": "bes_transfer"
+  },
+  "U0024": {
+    "coffee_spend": 3658,
+    "trigger_message": "Bu ay kafe/dışarıda yemeğe toplam 3658 TL harcadın – limitinden 3358 TL fazla! Bu 3358 TL'yi BES'e atarsan %20 devlet katkısıyla anında 4029 TL olur. Ne dersin?",
+    "suggested_action": "bes_transfer"
+  },
+  "U0025": {
+    "coffee_spend": 5917,
+    "trigger_message": "Bu ay kafe/dışarıda yemeğe toplam 5917 TL harcadın – limitinden 5617 TL fazla! Bu 5617 TL'yi BES'e atarsan %20 devlet katkısıyla anında 6740 TL olur. Ne dersin?",
+    "suggested_action": "bes_transfer"
+  },
+  "U0026": {
+    "coffee_spend": 3532,
+    "trigger_message": "Bu ay kafe/dışarıda yemeğe toplam 3532 TL harcadın – limitinden 3232 TL fazla! Bu 3232 TL'yi BES'e atarsan %20 devlet katkısıyla anında 3878 TL olur. Ne dersin?",
+    "suggested_action": "bes_transfer"
+  },
+  "U0027": {
+    "coffee_spend": 1352,
+    "trigger_message": "Bu ay kafe/dışarıda yemeğe toplam 1352 TL harcadın – limitinden 1052 TL fazla! Bu 1052 TL'yi BES'e atarsan %20 devlet katkısıyla anında 1262 TL olur. Ne dersin?",
+    "suggested_action": "bes_transfer"
+  },
+  "U0028": {
+    "coffee_spend": 1446,
+    "trigger_message": "Bu ay kafe/dışarıda yemeğe toplam 1446 TL harcadın – limitinden 1146 TL fazla! Bu 1146 TL'yi BES'e atarsan %20 devlet katkısıyla anında 1375 TL olur. Ne dersin?",
+    "suggested_action": "bes_transfer"
+  },
+  "U0029": {
+    "coffee_spend": 5535,
+    "trigger_message": "Bu ay kafe/dışarıda yemeğe toplam 5535 TL harcadın – limitinden 5235 TL fazla! Bu 5235 TL'yi BES'e atarsan %20 devlet katkısıyla anında 6282 TL olur. Ne dersin?",
+    "suggested_action": "bes_transfer"
+  },
+  "U0030": {
+    "coffee_spend": 3068,
+    "trigger_message": "Bu ay kafe/dışarıda yemeğe toplam 3068 TL harcadın – limitinden 2768 TL fazla! Bu 2768 TL'yi BES'e atarsan %20 devlet katkısıyla anında 3321 TL olur. Ne dersin?",
+    "suggested_action": "bes_transfer"
+  },
+  "U0031": {
+    "coffee_spend": 2685,
+    "trigger_message": "Bu ay kafe/dışarıda yemeğe toplam 2685 TL harcadın – limitinden 2385 TL fazla! Bu 2385 TL'yi BES'e atarsan %20 devlet katkısıyla anında 2862 TL olur. Ne dersin?",
+    "suggested_action": "bes_transfer"
+  },
+  "U0032": {
+    "coffee_spend": 2020,
+    "trigger_message": "Bu ay kafe/dışarıda yemeğe toplam 2020 TL harcadın – limitinden 1720 TL fazla! Bu 1720 TL'yi BES'e atarsan %20 devlet katkısıyla anında 2064 TL olur. Ne dersin?",
+    "suggested_action": "bes_transfer"
+  },
+  "U0033": {
+    "coffee_spend": 3299,
+    "trigger_message": "Bu ay kafe/dışarıda yemeğe toplam 3299 TL harcadın – limitinden 2999 TL fazla! Bu 2999 TL'yi BES'e atarsan %20 devlet katkısıyla anında 3598 TL olur. Ne dersin?",
+    "suggested_action": "bes_transfer"
+  },
+  "U0034": {
+    "coffee_spend": 4786,
+    "trigger_message": "Bu ay kafe/dışarıda yemeğe toplam 4786 TL harcadın – limitinden 4486 TL fazla! Bu 4486 TL'yi BES'e atarsan %20 devlet katkısıyla anında 5383 TL olur. Ne dersin?",
+    "suggested_action": "bes_transfer"
+  },
+  "U0035": {
+    "coffee_spend": 3671,
+    "trigger_message": "Bu ay kafe/dışarıda yemeğe toplam 3671 TL harcadın – limitinden 3371 TL fazla! Bu 3371 TL'yi BES'e atarsan %20 devlet katkısıyla anında 4045 TL olur. Ne dersin?",
+    "suggested_action": "bes_transfer"
+  },
+  "U0036": {
+    "coffee_spend": 4042,
+    "trigger_message": "Bu ay kafe/dışarıda yemeğe toplam 4042 TL harcadın – limitinden 3742 TL fazla! Bu 3742 TL'yi BES'e atarsan %20 devlet katkısıyla anında 4490 TL olur. Ne dersin?",
+    "suggested_action": "bes_transfer"
+  },
+  "U0037": {
+    "coffee_spend": 3294,
+    "trigger_message": "Bu ay kafe/dışarıda yemeğe toplam 3294 TL harcadın – limitinden 2994 TL fazla! Bu 2994 TL'yi BES'e atarsan %20 devlet katkısıyla anında 3592 TL olur. Ne dersin?",
+    "suggested_action": "bes_transfer"
+  },
+  "U0038": {
+    "coffee_spend": 2199,
+    "trigger_message": "Bu ay kafe/dışarıda yemeğe toplam 2199 TL harcadın – limitinden 1899 TL fazla! Bu 1899 TL'yi BES'e atarsan %20 devlet katkısıyla anında 2278 TL olur. Ne dersin?",
+    "suggested_action": "bes_transfer"
+  },
+  "U0039": {
+    "coffee_spend": 3172,
+    "trigger_message": "Bu ay kafe/dışarıda yemeğe toplam 3172 TL harcadın – limitinden 2872 TL fazla! Bu 2872 TL'yi BES'e atarsan %20 devlet katkısıyla anında 3446 TL olur. Ne dersin?",
+    "suggested_action": "bes_transfer"
+  },
+  "U0040": {
+    "coffee_spend": 2952,
+    "trigger_message": "Bu ay kafe/dışarıda yemeğe toplam 2952 TL harcadın – limitinden 2652 TL fazla! Bu 2652 TL'yi BES'e atarsan %20 devlet katkısıyla anında 3182 TL olur. Ne dersin?",
+    "suggested_action": "bes_transfer"
+  },
+  "U0041": {
+    "coffee_spend": 2535,
+    "trigger_message": "Bu ay kafe/dışarıda yemeğe toplam 2535 TL harcadın – limitinden 2235 TL fazla! Bu 2235 TL'yi BES'e atarsan %20 devlet katkısıyla anında 2682 TL olur. Ne dersin?",
+    "suggested_action": "bes_transfer"
+  },
+  "U0042": {
+    "coffee_spend": 2249,
+    "trigger_message": "Bu ay kafe/dışarıda yemeğe toplam 2249 TL harcadın – limitinden 1949 TL fazla! Bu 1949 TL'yi BES'e atarsan %20 devlet katkısıyla anında 2338 TL olur. Ne dersin?",
+    "suggested_action": "bes_transfer"
+  },
+  "U0043": {
+    "coffee_spend": 2989,
+    "trigger_message": "Bu ay kafe/dışarıda yemeğe toplam 2989 TL harcadın – limitinden 2689 TL fazla! Bu 2689 TL'yi BES'e atarsan %20 devlet katkısıyla anında 3226 TL olur. Ne dersin?",
+    "suggested_action": "bes_transfer"
+  },
+  "U0044": {
+    "coffee_spend": 3046,
+    "trigger_message": "Bu ay kafe/dışarıda yemeğe toplam 3046 TL harcadın – limitinden 2746 TL fazla! Bu 2746 TL'yi BES'e atarsan %20 devlet katkısıyla anında 3295 TL olur. Ne dersin?",
+    "suggested_action": "bes_transfer"
+  },
+  "U0045": {
+    "coffee_spend": 3704,
+    "trigger_message": "Bu ay kafe/dışarıda yemeğe toplam 3704 TL harcadın – limitinden 3404 TL fazla! Bu 3404 TL'yi BES'e atarsan %20 devlet katkısıyla anında 4084 TL olur. Ne dersin?",
+    "suggested_action": "bes_transfer"
+  },
+  "U0046": {
+    "coffee_spend": 3531,
+    "trigger_message": "Bu ay kafe/dışarıda yemeğe toplam 3531 TL harcadın – limitinden 3231 TL fazla! Bu 3231 TL'yi BES'e atarsan %20 devlet katkısıyla anında 3877 TL olur. Ne dersin?",
+    "suggested_action": "bes_transfer"
+  },
+  "U0047": {
+    "coffee_spend": 3518,
+    "trigger_message": "Bu ay kafe/dışarıda yemeğe toplam 3518 TL harcadın – limitinden 3218 TL fazla! Bu 3218 TL'yi BES'e atarsan %20 devlet katkısıyla anında 3861 TL olur. Ne dersin?",
+    "suggested_action": "bes_transfer"
+  },
+  "U0048": {
+    "coffee_spend": 4096,
+    "trigger_message": "Bu ay kafe/dışarıda yemeğe toplam 4096 TL harcadın – limitinden 3796 TL fazla! Bu 3796 TL'yi BES'e atarsan %20 devlet katkısıyla anında 4555 TL olur. Ne dersin?",
+    "suggested_action": "bes_transfer"
+  },
+  "U0049": {
+    "coffee_spend": 3533,
+    "trigger_message": "Bu ay kafe/dışarıda yemeğe toplam 3533 TL harcadın – limitinden 3233 TL fazla! Bu 3233 TL'yi BES'e atarsan %20 devlet katkısıyla anında 3879 TL olur. Ne dersin?",
+    "suggested_action": "bes_transfer"
+  },
+  "U0050": {
+    "coffee_spend": 2421,
+    "trigger_message": "Bu ay kafe/dışarıda yemeğe toplam 2421 TL harcadın – limitinden 2121 TL fazla! Bu 2121 TL'yi BES'e atarsan %20 devlet katkısıyla anında 2545 TL olur. Ne dersin?",
+    "suggested_action": "bes_transfer"
+  },
+  "U0051": {
+    "coffee_spend": 3065,
+    "trigger_message": "Bu ay kafe/dışarıda yemeğe toplam 3065 TL harcadın – limitinden 2765 TL fazla! Bu 2765 TL'yi BES'e atarsan %20 devlet katkısıyla anında 3318 TL olur. Ne dersin?",
+    "suggested_action": "bes_transfer"
+  },
+  "U0052": {
+    "coffee_spend": 4541,
+    "trigger_message": "Bu ay kafe/dışarıda yemeğe toplam 4541 TL harcadın – limitinden 4241 TL fazla! Bu 4241 TL'yi BES'e atarsan %20 devlet katkısıyla anında 5089 TL olur. Ne dersin?",
+    "suggested_action": "bes_transfer"
+  },
+  "U0053": {
+    "coffee_spend": 3799,
+    "trigger_message": "Bu ay kafe/dışarıda yemeğe toplam 3799 TL harcadın – limitinden 3499 TL fazla! Bu 3499 TL'yi BES'e atarsan %20 devlet katkısıyla anında 4198 TL olur. Ne dersin?",
+    "suggested_action": "bes_transfer"
+  },
+  "U0054": {
+    "coffee_spend": 4452,
+    "trigger_message": "Bu ay kafe/dışarıda yemeğe toplam 4452 TL harcadın – limitinden 4152 TL fazla! Bu 4152 TL'yi BES'e atarsan %20 devlet katkısıyla anında 4982 TL olur. Ne dersin?",
+    "suggested_action": "bes_transfer"
+  },
+  "U0055": {
+    "coffee_spend": 3733,
+    "trigger_message": "Bu ay kafe/dışarıda yemeğe toplam 3733 TL harcadın – limitinden 3433 TL fazla! Bu 3433 TL'yi BES'e atarsan %20 devlet katkısıyla anında 4119 TL olur. Ne dersin?",
+    "suggested_action": "bes_transfer"
+  },
+  "U0056": {
+    "coffee_spend": 2780,
+    "trigger_message": "Bu ay kafe/dışarıda yemeğe toplam 2780 TL harcadın – limitinden 2480 TL fazla! Bu 2480 TL'yi BES'e atarsan %20 devlet katkısıyla anında 2976 TL olur. Ne dersin?",
+    "suggested_action": "bes_transfer"
+  },
+  "U0057": {
+    "coffee_spend": 5108,
+    "trigger_message": "Bu ay kafe/dışarıda yemeğe toplam 5108 TL harcadın – limitinden 4808 TL fazla! Bu 4808 TL'yi BES'e atarsan %20 devlet katkısıyla anında 5769 TL olur. Ne dersin?",
+    "suggested_action": "bes_transfer"
+  },
+  "U0058": {
+    "coffee_spend": 3285,
+    "trigger_message": "Bu ay kafe/dışarıda yemeğe toplam 3285 TL harcadın – limitinden 2985 TL fazla! Bu 2985 TL'yi BES'e atarsan %20 devlet katkısıyla anında 3582 TL olur. Ne dersin?",
+    "suggested_action": "bes_transfer"
+  },
+  "U0059": {
+    "coffee_spend": 2979,
+    "trigger_message": "Bu ay kafe/dışarıda yemeğe toplam 2979 TL harcadın – limitinden 2679 TL fazla! Bu 2679 TL'yi BES'e atarsan %20 devlet katkısıyla anında 3214 TL olur. Ne dersin?",
+    "suggested_action": "bes_transfer"
+  },
+  "U0060": {
+    "coffee_spend": 2171,
+    "trigger_message": "Bu ay kafe/dışarıda yemeğe toplam 2171 TL harcadın – limitinden 1871 TL fazla! Bu 1871 TL'yi BES'e atarsan %20 devlet katkısıyla anında 2245 TL olur. Ne dersin?",
+    "suggested_action": "bes_transfer"
+  },
+  "U0061": {
+    "coffee_spend": 2847,
+    "trigger_message": "Bu ay kafe/dışarıda yemeğe toplam 2847 TL harcadın – limitinden 2547 TL fazla! Bu 2547 TL'yi BES'e atarsan %20 devlet katkısıyla anında 3056 TL olur. Ne dersin?",
+    "suggested_action": "bes_transfer"
+  },
+  "U0062": {
+    "coffee_spend": 3739,
+    "trigger_message": "Bu ay kafe/dışarıda yemeğe toplam 3739 TL harcadın – limitinden 3439 TL fazla! Bu 3439 TL'yi BES'e atarsan %20 devlet katkısıyla anında 4126 TL olur. Ne dersin?",
+    "suggested_action": "bes_transfer"
+  },
+  "U0063": {
+    "coffee_spend": 4797,
+    "trigger_message": "Bu ay kafe/dışarıda yemeğe toplam 4797 TL harcadın – limitinden 4497 TL fazla! Bu 4497 TL'yi BES'e atarsan %20 devlet katkısıyla anında 5396 TL olur. Ne dersin?",
+    "suggested_action": "bes_transfer"
+  },
+  "U0064": {
+    "coffee_spend": 6889,
+    "trigger_message": "Bu ay kafe/dışarıda yemeğe toplam 6889 TL harcadın – limitinden 6589 TL fazla! Bu 6589 TL'yi BES'e atarsan %20 devlet katkısıyla anında 7906 TL olur. Ne dersin?",
+    "suggested_action": "bes_transfer"
+  },
+  "U0065": {
+    "coffee_spend": 1989,
+    "trigger_message": "Bu ay kafe/dışarıda yemeğe toplam 1989 TL harcadın – limitinden 1689 TL fazla! Bu 1689 TL'yi BES'e atarsan %20 devlet katkısıyla anında 2026 TL olur. Ne dersin?",
+    "suggested_action": "bes_transfer"
+  },
+  "U0066": {
+    "coffee_spend": 3375,
+    "trigger_message": "Bu ay kafe/dışarıda yemeğe toplam 3375 TL harcadın – limitinden 3075 TL fazla! Bu 3075 TL'yi BES'e atarsan %20 devlet katkısıyla anında 3690 TL olur. Ne dersin?",
+    "suggested_action": "bes_transfer"
+  },
+  "U0067": {
+    "coffee_spend": 3823,
+    "trigger_message": "Bu ay kafe/dışarıda yemeğe toplam 3823 TL harcadın – limitinden 3523 TL fazla! Bu 3523 TL'yi BES'e atarsan %20 devlet katkısıyla anında 4227 TL olur. Ne dersin?",
+    "suggested_action": "bes_transfer"
+  },
+  "U0068": {
+    "coffee_spend": 3743,
+    "trigger_message": "Bu ay kafe/dışarıda yemeğe toplam 3743 TL harcadın – limitinden 3443 TL fazla! Bu 3443 TL'yi BES'e atarsan %20 devlet katkısıyla anında 4131 TL olur. Ne dersin?",
+    "suggested_action": "bes_transfer"
+  },
+  "U0069": {
+    "coffee_spend": 3584,
+    "trigger_message": "Bu ay kafe/dışarıda yemeğe toplam 3584 TL harcadın – limitinden 3284 TL fazla! Bu 3284 TL'yi BES'e atarsan %20 devlet katkısıyla anında 3940 TL olur. Ne dersin?",
+    "suggested_action": "bes_transfer"
+  },
+  "U0070": {
+    "coffee_spend": 1561,
+    "trigger_message": "Bu ay kafe/dışarıda yemeğe toplam 1561 TL harcadın – limitinden 1261 TL fazla! Bu 1261 TL'yi BES'e atarsan %20 devlet katkısıyla anında 1513 TL olur. Ne dersin?",
+    "suggested_action": "bes_transfer"
+  },
+  "U0071": {
+    "coffee_spend": 3126,
+    "trigger_message": "Bu ay kafe/dışarıda yemeğe toplam 3126 TL harcadın – limitinden 2826 TL fazla! Bu 2826 TL'yi BES'e atarsan %20 devlet katkısıyla anında 3391 TL olur. Ne dersin?",
+    "suggested_action": "bes_transfer"
+  },
+  "U0072": {
+    "coffee_spend": 5233,
+    "trigger_message": "Bu ay kafe/dışarıda yemeğe toplam 5233 TL harcadın – limitinden 4933 TL fazla! Bu 4933 TL'yi BES'e atarsan %20 devlet katkısıyla anında 5919 TL olur. Ne dersin?",
+    "suggested_action": "bes_transfer"
+  },
+  "U0073": {
+    "coffee_spend": 3577,
+    "trigger_message": "Bu ay kafe/dışarıda yemeğe toplam 3577 TL harcadın – limitinden 3277 TL fazla! Bu 3277 TL'yi BES'e atarsan %20 devlet katkısıyla anında 3932 TL olur. Ne dersin?",
+    "suggested_action": "bes_transfer"
+  },
+  "U0074": {
+    "coffee_spend": 2886,
+    "trigger_message": "Bu ay kafe/dışarıda yemeğe toplam 2886 TL harcadın – limitinden 2586 TL fazla! Bu 2586 TL'yi BES'e atarsan %20 devlet katkısıyla anında 3103 TL olur. Ne dersin?",
+    "suggested_action": "bes_transfer"
+  },
+  "U0075": {
+    "coffee_spend": 2874,
+    "trigger_message": "Bu ay kafe/dışarıda yemeğe toplam 2874 TL harcadın – limitinden 2574 TL fazla! Bu 2574 TL'yi BES'e atarsan %20 devlet katkısıyla anında 3088 TL olur. Ne dersin?",
+    "suggested_action": "bes_transfer"
+  },
+  "U0076": {
+    "coffee_spend": 4521,
+    "trigger_message": "Bu ay kafe/dışarıda yemeğe toplam 4521 TL harcadın – limitinden 4221 TL fazla! Bu 4221 TL'yi BES'e atarsan %20 devlet katkısıyla anında 5065 TL olur. Ne dersin?",
+    "suggested_action": "bes_transfer"
+  },
+  "U0077": {
+    "coffee_spend": 2488,
+    "trigger_message": "Bu ay kafe/dışarıda yemeğe toplam 2488 TL harcadın – limitinden 2188 TL fazla! Bu 2188 TL'yi BES'e atarsan %20 devlet katkısıyla anında 2625 TL olur. Ne dersin?",
+    "suggested_action": "bes_transfer"
+  },
+  "U0078": {
+    "coffee_spend": 2986,
+    "trigger_message": "Bu ay kafe/dışarıda yemeğe toplam 2986 TL harcadın – limitinden 2686 TL fazla! Bu 2686 TL'yi BES'e atarsan %20 devlet katkısıyla anında 3223 TL olur. Ne dersin?",
+    "suggested_action": "bes_transfer"
+  },
+  "U0079": {
+    "coffee_spend": 1746,
+    "trigger_message": "Bu ay kafe/dışarıda yemeğe toplam 1746 TL harcadın – limitinden 1446 TL fazla! Bu 1446 TL'yi BES'e atarsan %20 devlet katkısıyla anında 1735 TL olur. Ne dersin?",
+    "suggested_action": "bes_transfer"
+  },
+  "U0080": {
+    "coffee_spend": 3421,
+    "trigger_message": "Bu ay kafe/dışarıda yemeğe toplam 3421 TL harcadın – limitinden 3121 TL fazla! Bu 3121 TL'yi BES'e atarsan %20 devlet katkısıyla anında 3745 TL olur. Ne dersin?",
+    "suggested_action": "bes_transfer"
+  },
+  "U0081": {
+    "coffee_spend": 3007,
+    "trigger_message": "Bu ay kafe/dışarıda yemeğe toplam 3007 TL harcadın – limitinden 2707 TL fazla! Bu 2707 TL'yi BES'e atarsan %20 devlet katkısıyla anında 3248 TL olur. Ne dersin?",
+    "suggested_action": "bes_transfer"
+  },
+  "U0082": {
+    "coffee_spend": 2536,
+    "trigger_message": "Bu ay kafe/dışarıda yemeğe toplam 2536 TL harcadın – limitinden 2236 TL fazla! Bu 2236 TL'yi BES'e atarsan %20 devlet katkısıyla anında 2683 TL olur. Ne dersin?",
+    "suggested_action": "bes_transfer"
+  },
+  "U0083": {
+    "coffee_spend": 2968,
+    "trigger_message": "Bu ay kafe/dışarıda yemeğe toplam 2968 TL harcadın – limitinden 2668 TL fazla! Bu 2668 TL'yi BES'e atarsan %20 devlet katkısıyla anında 3201 TL olur. Ne dersin?",
+    "suggested_action": "bes_transfer"
+  },
+  "U0084": {
+    "coffee_spend": 4614,
+    "trigger_message": "Bu ay kafe/dışarıda yemeğe toplam 4614 TL harcadın – limitinden 4314 TL fazla! Bu 4314 TL'yi BES'e atarsan %20 devlet katkısıyla anında 5176 TL olur. Ne dersin?",
+    "suggested_action": "bes_transfer"
+  },
+  "U0085": {
+    "coffee_spend": 3204,
+    "trigger_message": "Bu ay kafe/dışarıda yemeğe toplam 3204 TL harcadın – limitinden 2904 TL fazla! Bu 2904 TL'yi BES'e atarsan %20 devlet katkısıyla anında 3484 TL olur. Ne dersin?",
+    "suggested_action": "bes_transfer"
+  },
+  "U0086": {
+    "coffee_spend": 4853,
+    "trigger_message": "Bu ay kafe/dışarıda yemeğe toplam 4853 TL harcadın – limitinden 4553 TL fazla! Bu 4553 TL'yi BES'e atarsan %20 devlet katkısıyla anında 5463 TL olur. Ne dersin?",
+    "suggested_action": "bes_transfer"
+  },
+  "U0087": {
+    "coffee_spend": 4095,
+    "trigger_message": "Bu ay kafe/dışarıda yemeğe toplam 4095 TL harcadın – limitinden 3795 TL fazla! Bu 3795 TL'yi BES'e atarsan %20 devlet katkısıyla anında 4554 TL olur. Ne dersin?",
+    "suggested_action": "bes_transfer"
+  },
+  "U0088": {
+    "coffee_spend": 4729,
+    "trigger_message": "Bu ay kafe/dışarıda yemeğe toplam 4729 TL harcadın – limitinden 4429 TL fazla! Bu 4429 TL'yi BES'e atarsan %20 devlet katkısıyla anında 5314 TL olur. Ne dersin?",
+    "suggested_action": "bes_transfer"
+  },
+  "U0089": {
+    "coffee_spend": 1573,
+    "trigger_message": "Bu ay kafe/dışarıda yemeğe toplam 1573 TL harcadın – limitinden 1273 TL fazla! Bu 1273 TL'yi BES'e atarsan %20 devlet katkısıyla anında 1527 TL olur. Ne dersin?",
+    "suggested_action": "bes_transfer"
+  },
+  "U0090": {
+    "coffee_spend": 3462,
+    "trigger_message": "Bu ay kafe/dışarıda yemeğe toplam 3462 TL harcadın – limitinden 3162 TL fazla! Bu 3162 TL'yi BES'e atarsan %20 devlet katkısıyla anında 3794 TL olur. Ne dersin?",
+    "suggested_action": "bes_transfer"
+  },
+  "U0091": {
+    "coffee_spend": 2884,
+    "trigger_message": "Bu ay kafe/dışarıda yemeğe toplam 2884 TL harcadın – limitinden 2584 TL fazla! Bu 2584 TL'yi BES'e atarsan %20 devlet katkısıyla anında 3100 TL olur. Ne dersin?",
+    "suggested_action": "bes_transfer"
+  },
+  "U0092": {
+    "coffee_spend": 4045,
+    "trigger_message": "Bu ay kafe/dışarıda yemeğe toplam 4045 TL harcadın – limitinden 3745 TL fazla! Bu 3745 TL'yi BES'e atarsan %20 devlet katkısıyla anında 4494 TL olur. Ne dersin?",
+    "suggested_action": "bes_transfer"
+  },
+  "U0093": {
+    "coffee_spend": 1985,
+    "trigger_message": "Bu ay kafe/dışarıda yemeğe toplam 1985 TL harcadın – limitinden 1685 TL fazla! Bu 1685 TL'yi BES'e atarsan %20 devlet katkısıyla anında 2022 TL olur. Ne dersin?",
+    "suggested_action": "bes_transfer"
+  },
+  "U0094": {
+    "coffee_spend": 1894,
+    "trigger_message": "Bu ay kafe/dışarıda yemeğe toplam 1894 TL harcadın – limitinden 1594 TL fazla! Bu 1594 TL'yi BES'e atarsan %20 devlet katkısıyla anında 1912 TL olur. Ne dersin?",
+    "suggested_action": "bes_transfer"
+  },
+  "U0095": {
+    "coffee_spend": 4387,
+    "trigger_message": "Bu ay kafe/dışarıda yemeğe toplam 4387 TL harcadın – limitinden 4087 TL fazla! Bu 4087 TL'yi BES'e atarsan %20 devlet katkısıyla anında 4904 TL olur. Ne dersin?",
+    "suggested_action": "bes_transfer"
+  },
+  "U0096": {
+    "coffee_spend": 3094,
+    "trigger_message": "Bu ay kafe/dışarıda yemeğe toplam 3094 TL harcadın – limitinden 2794 TL fazla! Bu 2794 TL'yi BES'e atarsan %20 devlet katkısıyla anında 3352 TL olur. Ne dersin?",
+    "suggested_action": "bes_transfer"
+  },
+  "U0097": {
+    "coffee_spend": 3131,
+    "trigger_message": "Bu ay kafe/dışarıda yemeğe toplam 3131 TL harcadın – limitinden 2831 TL fazla! Bu 2831 TL'yi BES'e atarsan %20 devlet katkısıyla anında 3397 TL olur. Ne dersin?",
+    "suggested_action": "bes_transfer"
+  },
+  "U0098": {
+    "coffee_spend": 2341,
+    "trigger_message": "Bu ay kafe/dışarıda yemeğe toplam 2341 TL harcadın – limitinden 2041 TL fazla! Bu 2041 TL'yi BES'e atarsan %20 devlet katkısıyla anında 2449 TL olur. Ne dersin?",
+    "suggested_action": "bes_transfer"
+  },
+  "U0099": {
+    "coffee_spend": 2527,
+    "trigger_message": "Bu ay kafe/dışarıda yemeğe toplam 2527 TL harcadın – limitinden 2227 TL fazla! Bu 2227 TL'yi BES'e atarsan %20 devlet katkısıyla anında 2672 TL olur. Ne dersin?",
+    "suggested_action": "bes_transfer"
+  },
+  "U0100": {
+    "coffee_spend": 2733,
+    "trigger_message": "Bu ay kafe/dışarıda yemeğe toplam 2733 TL harcadın – limitinden 2433 TL fazla! Bu 2433 TL'yi BES'e atarsan %20 devlet katkısıyla anında 2919 TL olur. Ne dersin?",
+    "suggested_action": "bes_transfer"
+  },
+  "U0101": {
+    "coffee_spend": 2617,
+    "trigger_message": "Bu ay kafe/dışarıda yemeğe toplam 2617 TL harcadın – limitinden 2317 TL fazla! Bu 2317 TL'yi BES'e atarsan %20 devlet katkısıyla anında 2780 TL olur. Ne dersin?",
+    "suggested_action": "bes_transfer"
+  },
+  "U0102": {
+    "coffee_spend": 5846,
+    "trigger_message": "Bu ay kafe/dışarıda yemeğe toplam 5846 TL harcadın – limitinden 5546 TL fazla! Bu 5546 TL'yi BES'e atarsan %20 devlet katkısıyla anında 6655 TL olur. Ne dersin?",
+    "suggested_action": "bes_transfer"
+  },
+  "U0103": {
+    "coffee_spend": 2884,
+    "trigger_message": "Bu ay kafe/dışarıda yemeğe toplam 2884 TL harcadın – limitinden 2584 TL fazla! Bu 2584 TL'yi BES'e atarsan %20 devlet katkısıyla anında 3100 TL olur. Ne dersin?",
+    "suggested_action": "bes_transfer"
+  },
+  "U0104": {
+    "coffee_spend": 3316,
+    "trigger_message": "Bu ay kafe/dışarıda yemeğe toplam 3316 TL harcadın – limitinden 3016 TL fazla! Bu 3016 TL'yi BES'e atarsan %20 devlet katkısıyla anında 3619 TL olur. Ne dersin?",
+    "suggested_action": "bes_transfer"
+  },
+  "U0105": {
+    "coffee_spend": 1874,
+    "trigger_message": "Bu ay kafe/dışarıda yemeğe toplam 1874 TL harcadın – limitinden 1574 TL fazla! Bu 1574 TL'yi BES'e atarsan %20 devlet katkısıyla anında 1888 TL olur. Ne dersin?",
+    "suggested_action": "bes_transfer"
+  },
+  "U0106": {
+    "coffee_spend": 5507,
+    "trigger_message": "Bu ay kafe/dışarıda yemeğe toplam 5507 TL harcadın – limitinden 5207 TL fazla! Bu 5207 TL'yi BES'e atarsan %20 devlet katkısıyla anında 6248 TL olur. Ne dersin?",
+    "suggested_action": "bes_transfer"
+  },
+  "U0107": {
+    "coffee_spend": 3847,
+    "trigger_message": "Bu ay kafe/dışarıda yemeğe toplam 3847 TL harcadın – limitinden 3547 TL fazla! Bu 3547 TL'yi BES'e atarsan %20 devlet katkısıyla anında 4256 TL olur. Ne dersin?",
+    "suggested_action": "bes_transfer"
+  },
+  "U0108": {
+    "coffee_spend": 4863,
+    "trigger_message": "Bu ay kafe/dışarıda yemeğe toplam 4863 TL harcadın – limitinden 4563 TL fazla! Bu 4563 TL'yi BES'e atarsan %20 devlet katkısıyla anında 5475 TL olur. Ne dersin?",
+    "suggested_action": "bes_transfer"
+  },
+  "U0109": {
+    "coffee_spend": 2583,
+    "trigger_message": "Bu ay kafe/dışarıda yemeğe toplam 2583 TL harcadın – limitinden 2283 TL fazla! Bu 2283 TL'yi BES'e atarsan %20 devlet katkısıyla anında 2739 TL olur. Ne dersin?",
+    "suggested_action": "bes_transfer"
+  },
+  "U0110": {
+    "coffee_spend": 2355,
+    "trigger_message": "Bu ay kafe/dışarıda yemeğe toplam 2355 TL harcadın – limitinden 2055 TL fazla! Bu 2055 TL'yi BES'e atarsan %20 devlet katkısıyla anında 2466 TL olur. Ne dersin?",
+    "suggested_action": "bes_transfer"
+  },
+  "U0111": {
+    "coffee_spend": 3980,
+    "trigger_message": "Bu ay kafe/dışarıda yemeğe toplam 3980 TL harcadın – limitinden 3680 TL fazla! Bu 3680 TL'yi BES'e atarsan %20 devlet katkısıyla anında 4416 TL olur. Ne dersin?",
+    "suggested_action": "bes_transfer"
+  },
+  "U0112": {
+    "coffee_spend": 2762,
+    "trigger_message": "Bu ay kafe/dışarıda yemeğe toplam 2762 TL harcadın – limitinden 2462 TL fazla! Bu 2462 TL'yi BES'e atarsan %20 devlet katkısıyla anında 2954 TL olur. Ne dersin?",
+    "suggested_action": "bes_transfer"
+  },
+  "U0113": {
+    "coffee_spend": 2926,
+    "trigger_message": "Bu ay kafe/dışarıda yemeğe toplam 2926 TL harcadın – limitinden 2626 TL fazla! Bu 2626 TL'yi BES'e atarsan %20 devlet katkısıyla anında 3151 TL olur. Ne dersin?",
+    "suggested_action": "bes_transfer"
+  },
+  "U0114": {
+    "coffee_spend": 1993,
+    "trigger_message": "Bu ay kafe/dışarıda yemeğe toplam 1993 TL harcadın – limitinden 1693 TL fazla! Bu 1693 TL'yi BES'e atarsan %20 devlet katkısıyla anında 2031 TL olur. Ne dersin?",
+    "suggested_action": "bes_transfer"
+  },
+  "U0115": {
+    "coffee_spend": 3439,
+    "trigger_message": "Bu ay kafe/dışarıda yemeğe toplam 3439 TL harcadın – limitinden 3139 TL fazla! Bu 3139 TL'yi BES'e atarsan %20 devlet katkısıyla anında 3766 TL olur. Ne dersin?",
+    "suggested_action": "bes_transfer"
+  },
+  "U0116": {
+    "coffee_spend": 2508,
+    "trigger_message": "Bu ay kafe/dışarıda yemeğe toplam 2508 TL harcadın – limitinden 2208 TL fazla! Bu 2208 TL'yi BES'e atarsan %20 devlet katkısıyla anında 2649 TL olur. Ne dersin?",
+    "suggested_action": "bes_transfer"
+  },
+  "U0117": {
+    "coffee_spend": 3236,
+    "trigger_message": "Bu ay kafe/dışarıda yemeğe toplam 3236 TL harcadın – limitinden 2936 TL fazla! Bu 2936 TL'yi BES'e atarsan %20 devlet katkısıyla anında 3523 TL olur. Ne dersin?",
+    "suggested_action": "bes_transfer"
+  },
+  "U0118": {
+    "coffee_spend": 3321,
+    "trigger_message": "Bu ay kafe/dışarıda yemeğe toplam 3321 TL harcadın – limitinden 3021 TL fazla! Bu 3021 TL'yi BES'e atarsan %20 devlet katkısıyla anında 3625 TL olur. Ne dersin?",
+    "suggested_action": "bes_transfer"
+  },
+  "U0119": {
+    "coffee_spend": 1786,
+    "trigger_message": "Bu ay kafe/dışarıda yemeğe toplam 1786 TL harcadın – limitinden 1486 TL fazla! Bu 1486 TL'yi BES'e atarsan %20 devlet katkısıyla anında 1783 TL olur. Ne dersin?",
+    "suggested_action": "bes_transfer"
+  },
+  "U0120": {
+    "coffee_spend": 3380,
+    "trigger_message": "Bu ay kafe/dışarıda yemeğe toplam 3380 TL harcadın – limitinden 3080 TL fazla! Bu 3080 TL'yi BES'e atarsan %20 devlet katkısıyla anında 3696 TL olur. Ne dersin?",
+    "suggested_action": "bes_transfer"
+  },
+  "U0121": {
+    "coffee_spend": 2895,
+    "trigger_message": "Bu ay kafe/dışarıda yemeğe toplam 2895 TL harcadın – limitinden 2595 TL fazla! Bu 2595 TL'yi BES'e atarsan %20 devlet katkısıyla anında 3114 TL olur. Ne dersin?",
+    "suggested_action": "bes_transfer"
+  },
+  "U0122": {
+    "coffee_spend": 2570,
+    "trigger_message": "Bu ay kafe/dışarıda yemeğe toplam 2570 TL harcadın – limitinden 2270 TL fazla! Bu 2270 TL'yi BES'e atarsan %20 devlet katkısıyla anında 2724 TL olur. Ne dersin?",
+    "suggested_action": "bes_transfer"
+  },
+  "U0123": {
+    "coffee_spend": 3060,
+    "trigger_message": "Bu ay kafe/dışarıda yemeğe toplam 3060 TL harcadın – limitinden 2760 TL fazla! Bu 2760 TL'yi BES'e atarsan %20 devlet katkısıyla anında 3312 TL olur. Ne dersin?",
+    "suggested_action": "bes_transfer"
+  },
+  "U0124": {
+    "coffee_spend": 2236,
+    "trigger_message": "Bu ay kafe/dışarıda yemeğe toplam 2236 TL harcadın – limitinden 1936 TL fazla! Bu 1936 TL'yi BES'e atarsan %20 devlet katkısıyla anında 2323 TL olur. Ne dersin?",
+    "suggested_action": "bes_transfer"
+  },
+  "U0125": {
+    "coffee_spend": 1756,
+    "trigger_message": "Bu ay kafe/dışarıda yemeğe toplam 1756 TL harcadın – limitinden 1456 TL fazla! Bu 1456 TL'yi BES'e atarsan %20 devlet katkısıyla anında 1747 TL olur. Ne dersin?",
+    "suggested_action": "bes_transfer"
+  },
+  "U0126": {
+    "coffee_spend": 14046,
+    "trigger_message": "Bu ay kafe/dışarıda yemeğe toplam 14046 TL harcadın – limitinden 13746 TL fazla! Bu 13746 TL'yi BES'e atarsan %20 devlet katkısıyla anında 16495 TL olur. Ne dersin?",
+    "suggested_action": "bes_transfer"
+  },
+  "U0127": {
+    "coffee_spend": 15208,
+    "trigger_message": "Bu ay kafe/dışarıda yemeğe toplam 15208 TL harcadın – limitinden 14908 TL fazla! Bu 14908 TL'yi BES'e atarsan %20 devlet katkısıyla anında 17889 TL olur. Ne dersin?",
+    "suggested_action": "bes_transfer"
+  },
+  "U0128": {
+    "coffee_spend": 22592,
+    "trigger_message": "Bu ay kafe/dışarıda yemeğe toplam 22592 TL harcadın – limitinden 22292 TL fazla! Bu 22292 TL'yi BES'e atarsan %20 devlet katkısıyla anında 26750 TL olur. Ne dersin?",
+    "suggested_action": "bes_transfer"
+  },
+  "U0129": {
+    "coffee_spend": 12438,
+    "trigger_message": "Bu ay kafe/dışarıda yemeğe toplam 12438 TL harcadın – limitinden 12138 TL fazla! Bu 12138 TL'yi BES'e atarsan %20 devlet katkısıyla anında 14565 TL olur. Ne dersin?",
+    "suggested_action": "bes_transfer"
+  },
+  "U0130": {
+    "coffee_spend": 13417,
+    "trigger_message": "Bu ay kafe/dışarıda yemeğe toplam 13417 TL harcadın – limitinden 13117 TL fazla! Bu 13117 TL'yi BES'e atarsan %20 devlet katkısıyla anında 15740 TL olur. Ne dersin?",
+    "suggested_action": "bes_transfer"
+  },
+  "U0131": {
+    "coffee_spend": 14983,
+    "trigger_message": "Bu ay kafe/dışarıda yemeğe toplam 14983 TL harcadın – limitinden 14683 TL fazla! Bu 14683 TL'yi BES'e atarsan %20 devlet katkısıyla anında 17619 TL olur. Ne dersin?",
+    "suggested_action": "bes_transfer"
+  },
+  "U0132": {
+    "coffee_spend": 12813,
+    "trigger_message": "Bu ay kafe/dışarıda yemeğe toplam 12813 TL harcadın – limitinden 12513 TL fazla! Bu 12513 TL'yi BES'e atarsan %20 devlet katkısıyla anında 15015 TL olur. Ne dersin?",
+    "suggested_action": "bes_transfer"
+  },
+  "U0133": {
+    "coffee_spend": 10346,
+    "trigger_message": "Bu ay kafe/dışarıda yemeğe toplam 10346 TL harcadın – limitinden 10046 TL fazla! Bu 10046 TL'yi BES'e atarsan %20 devlet katkısıyla anında 12055 TL olur. Ne dersin?",
+    "suggested_action": "bes_transfer"
+  },
+  "U0134": {
+    "coffee_spend": 11910,
+    "trigger_message": "Bu ay kafe/dışarıda yemeğe toplam 11910 TL harcadın – limitinden 11610 TL fazla! Bu 11610 TL'yi BES'e atarsan %20 devlet katkısıyla anında 13932 TL olur. Ne dersin?",
+    "suggested_action": "bes_transfer"
+  },
+  "U0135": {
+    "coffee_spend": 11638,
+    "trigger_message": "Bu ay kafe/dışarıda yemeğe toplam 11638 TL harcadın – limitinden 11338 TL fazla! Bu 11338 TL'yi BES'e atarsan %20 devlet katkısıyla anında 13605 TL olur. Ne dersin?",
+    "suggested_action": "bes_transfer"
+  },
+  "U0136": {
+    "coffee_spend": 13672,
+    "trigger_message": "Bu ay kafe/dışarıda yemeğe toplam 13672 TL harcadın – limitinden 13372 TL fazla! Bu 13372 TL'yi BES'e atarsan %20 devlet katkısıyla anında 16046 TL olur. Ne dersin?",
+    "suggested_action": "bes_transfer"
+  },
+  "U0137": {
+    "coffee_spend": 16000,
+    "trigger_message": "Bu ay kafe/dışarıda yemeğe toplam 16000 TL harcadın – limitinden 15700 TL fazla! Bu 15700 TL'yi BES'e atarsan %20 devlet katkısıyla anında 18840 TL olur. Ne dersin?",
+    "suggested_action": "bes_transfer"
+  },
+  "U0138": {
+    "coffee_spend": 14335,
+    "trigger_message": "Bu ay kafe/dışarıda yemeğe toplam 14335 TL harcadın – limitinden 14035 TL fazla! Bu 14035 TL'yi BES'e atarsan %20 devlet katkısıyla anında 16842 TL olur. Ne dersin?",
+    "suggested_action": "bes_transfer"
+  },
+  "U0139": {
+    "coffee_spend": 13380,
+    "trigger_message": "Bu ay kafe/dışarıda yemeğe toplam 13380 TL harcadın – limitinden 13080 TL fazla! Bu 13080 TL'yi BES'e atarsan %20 devlet katkısıyla anında 15696 TL olur. Ne dersin?",
+    "suggested_action": "bes_transfer"
+  },
+  "U0140": {
+    "coffee_spend": 15724,
+    "trigger_message": "Bu ay kafe/dışarıda yemeğe toplam 15724 TL harcadın – limitinden 15424 TL fazla! Bu 15424 TL'yi BES'e atarsan %20 devlet katkısıyla anında 18508 TL olur. Ne dersin?",
+    "suggested_action": "bes_transfer"
+  },
+  "U0141": {
+    "coffee_spend": 15309,
+    "trigger_message": "Bu ay kafe/dışarıda yemeğe toplam 15309 TL harcadın – limitinden 15009 TL fazla! Bu 15009 TL'yi BES'e atarsan %20 devlet katkısıyla anında 18010 TL olur. Ne dersin?",
+    "suggested_action": "bes_transfer"
+  },
+  "U0142": {
+    "coffee_spend": 17210,
+    "trigger_message": "Bu ay kafe/dışarıda yemeğe toplam 17210 TL harcadın – limitinden 16910 TL fazla! Bu 16910 TL'yi BES'e atarsan %20 devlet katkısıyla anında 20292 TL olur. Ne dersin?",
+    "suggested_action": "bes_transfer"
+  },
+  "U0143": {
+    "coffee_spend": 14454,
+    "trigger_message": "Bu ay kafe/dışarıda yemeğe toplam 14454 TL harcadın – limitinden 14154 TL fazla! Bu 14154 TL'yi BES'e atarsan %20 devlet katkısıyla anında 16984 TL olur. Ne dersin?",
+    "suggested_action": "bes_transfer"
+  },
+  "U0144": {
+    "coffee_spend": 9995,
+    "trigger_message": "Bu ay kafe/dışarıda yemeğe toplam 9995 TL harcadın – limitinden 9695 TL fazla! Bu 9695 TL'yi BES'e atarsan %20 devlet katkısıyla anında 11634 TL olur. Ne dersin?",
+    "suggested_action": "bes_transfer"
+  },
+  "U0145": {
+    "coffee_spend": 15632,
+    "trigger_message": "Bu ay kafe/dışarıda yemeğe toplam 15632 TL harcadın – limitinden 15332 TL fazla! Bu 15332 TL'yi BES'e atarsan %20 devlet katkısıyla anında 18398 TL olur. Ne dersin?",
+    "suggested_action": "bes_transfer"
+  },
+  "U0146": {
+    "coffee_spend": 14306,
+    "trigger_message": "Bu ay kafe/dışarıda yemeğe toplam 14306 TL harcadın – limitinden 14006 TL fazla! Bu 14006 TL'yi BES'e atarsan %20 devlet katkısıyla anında 16807 TL olur. Ne dersin?",
+    "suggested_action": "bes_transfer"
+  },
+  "U0147": {
+    "coffee_spend": 13558,
+    "trigger_message": "Bu ay kafe/dışarıda yemeğe toplam 13558 TL harcadın – limitinden 13258 TL fazla! Bu 13258 TL'yi BES'e atarsan %20 devlet katkısıyla anında 15909 TL olur. Ne dersin?",
+    "suggested_action": "bes_transfer"
+  },
+  "U0148": {
+    "coffee_spend": 16534,
+    "trigger_message": "Bu ay kafe/dışarıda yemeğe toplam 16534 TL harcadın – limitinden 16234 TL fazla! Bu 16234 TL'yi BES'e atarsan %20 devlet katkısıyla anında 19480 TL olur. Ne dersin?",
+    "suggested_action": "bes_transfer"
+  },
+  "U0149": {
+    "coffee_spend": 15757,
+    "trigger_message": "Bu ay kafe/dışarıda yemeğe toplam 15757 TL harcadın – limitinden 15457 TL fazla! Bu 15457 TL'yi BES'e atarsan %20 devlet katkısıyla anında 18548 TL olur. Ne dersin?",
+    "suggested_action": "bes_transfer"
+  },
+  "U0150": {
+    "coffee_spend": 12673,
+    "trigger_message": "Bu ay kafe/dışarıda yemeğe toplam 12673 TL harcadın – limitinden 12373 TL fazla! Bu 12373 TL'yi BES'e atarsan %20 devlet katkısıyla anında 14847 TL olur. Ne dersin?",
+    "suggested_action": "bes_transfer"
+  },
+  "U0151": {
+    "coffee_spend": 16495,
+    "trigger_message": "Bu ay kafe/dışarıda yemeğe toplam 16495 TL harcadın – limitinden 16195 TL fazla! Bu 16195 TL'yi BES'e atarsan %20 devlet katkısıyla anında 19434 TL olur. Ne dersin?",
+    "suggested_action": "bes_transfer"
+  },
+  "U0152": {
+    "coffee_spend": 14224,
+    "trigger_message": "Bu ay kafe/dışarıda yemeğe toplam 14224 TL harcadın – limitinden 13924 TL fazla! Bu 13924 TL'yi BES'e atarsan %20 devlet katkısıyla anında 16708 TL olur. Ne dersin?",
+    "suggested_action": "bes_transfer"
+  },
+  "U0153": {
+    "coffee_spend": 12715,
+    "trigger_message": "Bu ay kafe/dışarıda yemeğe toplam 12715 TL harcadın – limitinden 12415 TL fazla! Bu 12415 TL'yi BES'e atarsan %20 devlet katkısıyla anında 14898 TL olur. Ne dersin?",
+    "suggested_action": "bes_transfer"
+  },
+  "U0154": {
+    "coffee_spend": 20285,
+    "trigger_message": "Bu ay kafe/dışarıda yemeğe toplam 20285 TL harcadın – limitinden 19985 TL fazla! Bu 19985 TL'yi BES'e atarsan %20 devlet katkısıyla anında 23982 TL olur. Ne dersin?",
+    "suggested_action": "bes_transfer"
+  },
+  "U0155": {
+    "coffee_spend": 17830,
+    "trigger_message": "Bu ay kafe/dışarıda yemeğe toplam 17830 TL harcadın – limitinden 17530 TL fazla! Bu 17530 TL'yi BES'e atarsan %20 devlet katkısıyla anında 21036 TL olur. Ne dersin?",
+    "suggested_action": "bes_transfer"
+  },
+  "U0156": {
+    "coffee_spend": 11115,
+    "trigger_message": "Bu ay kafe/dışarıda yemeğe toplam 11115 TL harcadın – limitinden 10815 TL fazla! Bu 10815 TL'yi BES'e atarsan %20 devlet katkısıyla anında 12978 TL olur. Ne dersin?",
+    "suggested_action": "bes_transfer"
+  },
+  "U0157": {
+    "coffee_spend": 19416,
+    "trigger_message": "Bu ay kafe/dışarıda yemeğe toplam 19416 TL harcadın – limitinden 19116 TL fazla! Bu 19116 TL'yi BES'e atarsan %20 devlet katkısıyla anında 22939 TL olur. Ne dersin?",
+    "suggested_action": "bes_transfer"
+  },
+  "U0158": {
+    "coffee_spend": 14076,
+    "trigger_message": "Bu ay kafe/dışarıda yemeğe toplam 14076 TL harcadın – limitinden 13776 TL fazla! Bu 13776 TL'yi BES'e atarsan %20 devlet katkısıyla anında 16531 TL olur. Ne dersin?",
+    "suggested_action": "bes_transfer"
+  },
+  "U0159": {
+    "coffee_spend": 13902,
+    "trigger_message": "Bu ay kafe/dışarıda yemeğe toplam 13902 TL harcadın – limitinden 13602 TL fazla! Bu 13602 TL'yi BES'e atarsan %20 devlet katkısıyla anında 16322 TL olur. Ne dersin?",
+    "suggested_action": "bes_transfer"
+  },
+  "U0160": {
+    "coffee_spend": 15269,
+    "trigger_message": "Bu ay kafe/dışarıda yemeğe toplam 15269 TL harcadın – limitinden 14969 TL fazla! Bu 14969 TL'yi BES'e atarsan %20 devlet katkısıyla anında 17962 TL olur. Ne dersin?",
+    "suggested_action": "bes_transfer"
+  },
+  "U0161": {
+    "coffee_spend": 12455,
+    "trigger_message": "Bu ay kafe/dışarıda yemeğe toplam 12455 TL harcadın – limitinden 12155 TL fazla! Bu 12155 TL'yi BES'e atarsan %20 devlet katkısıyla anında 14586 TL olur. Ne dersin?",
+    "suggested_action": "bes_transfer"
+  },
+  "U0162": {
+    "coffee_spend": 14039,
+    "trigger_message": "Bu ay kafe/dışarıda yemeğe toplam 14039 TL harcadın – limitinden 13739 TL fazla! Bu 13739 TL'yi BES'e atarsan %20 devlet katkısıyla anında 16486 TL olur. Ne dersin?",
+    "suggested_action": "bes_transfer"
+  },
+  "U0163": {
+    "coffee_spend": 19709,
+    "trigger_message": "Bu ay kafe/dışarıda yemeğe toplam 19709 TL harcadın – limitinden 19409 TL fazla! Bu 19409 TL'yi BES'e atarsan %20 devlet katkısıyla anında 23290 TL olur. Ne dersin?",
+    "suggested_action": "bes_transfer"
+  },
+  "U0164": {
+    "coffee_spend": 14932,
+    "trigger_message": "Bu ay kafe/dışarıda yemeğe toplam 14932 TL harcadın – limitinden 14632 TL fazla! Bu 14632 TL'yi BES'e atarsan %20 devlet katkısıyla anında 17558 TL olur. Ne dersin?",
+    "suggested_action": "bes_transfer"
+  },
+  "U0165": {
+    "coffee_spend": 12928,
+    "trigger_message": "Bu ay kafe/dışarıda yemeğe toplam 12928 TL harcadın – limitinden 12628 TL fazla! Bu 12628 TL'yi BES'e atarsan %20 devlet katkısıyla anında 15153 TL olur. Ne dersin?",
+    "suggested_action": "bes_transfer"
+  },
+  "U0166": {
+    "coffee_spend": 21045,
+    "trigger_message": "Bu ay kafe/dışarıda yemeğe toplam 21045 TL harcadın – limitinden 20745 TL fazla! Bu 20745 TL'yi BES'e atarsan %20 devlet katkısıyla anında 24894 TL olur. Ne dersin?",
+    "suggested_action": "bes_transfer"
+  },
+  "U0167": {
+    "coffee_spend": 19747,
+    "trigger_message": "Bu ay kafe/dışarıda yemeğe toplam 19747 TL harcadın – limitinden 19447 TL fazla! Bu 19447 TL'yi BES'e atarsan %20 devlet katkısıyla anında 23336 TL olur. Ne dersin?",
+    "suggested_action": "bes_transfer"
+  },
+  "U0168": {
+    "coffee_spend": 15517,
+    "trigger_message": "Bu ay kafe/dışarıda yemeğe toplam 15517 TL harcadın – limitinden 15217 TL fazla! Bu 15217 TL'yi BES'e atarsan %20 devlet katkısıyla anında 18260 TL olur. Ne dersin?",
+    "suggested_action": "bes_transfer"
+  },
+  "U0169": {
+    "coffee_spend": 14532,
+    "trigger_message": "Bu ay kafe/dışarıda yemeğe toplam 14532 TL harcadın – limitinden 14232 TL fazla! Bu 14232 TL'yi BES'e atarsan %20 devlet katkısıyla anında 17078 TL olur. Ne dersin?",
+    "suggested_action": "bes_transfer"
+  },
+  "U0170": {
+    "coffee_spend": 15057,
+    "trigger_message": "Bu ay kafe/dışarıda yemeğe toplam 15057 TL harcadın – limitinden 14757 TL fazla! Bu 14757 TL'yi BES'e atarsan %20 devlet katkısıyla anında 17708 TL olur. Ne dersin?",
+    "suggested_action": "bes_transfer"
+  },
+  "U0171": {
+    "coffee_spend": 16866,
+    "trigger_message": "Bu ay kafe/dışarıda yemeğe toplam 16866 TL harcadın – limitinden 16566 TL fazla! Bu 16566 TL'yi BES'e atarsan %20 devlet katkısıyla anında 19879 TL olur. Ne dersin?",
+    "suggested_action": "bes_transfer"
+  },
+  "U0172": {
+    "coffee_spend": 14415,
+    "trigger_message": "Bu ay kafe/dışarıda yemeğe toplam 14415 TL harcadın – limitinden 14115 TL fazla! Bu 14115 TL'yi BES'e atarsan %20 devlet katkısıyla anında 16938 TL olur. Ne dersin?",
+    "suggested_action": "bes_transfer"
+  },
+  "U0173": {
+    "coffee_spend": 15261,
+    "trigger_message": "Bu ay kafe/dışarıda yemeğe toplam 15261 TL harcadın – limitinden 14961 TL fazla! Bu 14961 TL'yi BES'e atarsan %20 devlet katkısıyla anında 17953 TL olur. Ne dersin?",
+    "suggested_action": "bes_transfer"
+  },
+  "U0174": {
+    "coffee_spend": 18932,
+    "trigger_message": "Bu ay kafe/dışarıda yemeğe toplam 18932 TL harcadın – limitinden 18632 TL fazla! Bu 18632 TL'yi BES'e atarsan %20 devlet katkısıyla anında 22358 TL olur. Ne dersin?",
+    "suggested_action": "bes_transfer"
+  },
+  "U0175": {
+    "coffee_spend": 10294,
+    "trigger_message": "Bu ay kafe/dışarıda yemeğe toplam 10294 TL harcadın – limitinden 9994 TL fazla! Bu 9994 TL'yi BES'e atarsan %20 devlet katkısıyla anında 11992 TL olur. Ne dersin?",
+    "suggested_action": "bes_transfer"
+  },
+  "U0176": {
+    "coffee_spend": 14533,
+    "trigger_message": "Bu ay kafe/dışarıda yemeğe toplam 14533 TL harcadın – limitinden 14233 TL fazla! Bu 14233 TL'yi BES'e atarsan %20 devlet katkısıyla anında 17079 TL olur. Ne dersin?",
+    "suggested_action": "bes_transfer"
+  },
+  "U0177": {
+    "coffee_spend": 15568,
+    "trigger_message": "Bu ay kafe/dışarıda yemeğe toplam 15568 TL harcadın – limitinden 15268 TL fazla! Bu 15268 TL'yi BES'e atarsan %20 devlet katkısıyla anında 18321 TL olur. Ne dersin?",
+    "suggested_action": "bes_transfer"
+  },
+  "U0178": {
+    "coffee_spend": 15083,
+    "trigger_message": "Bu ay kafe/dışarıda yemeğe toplam 15083 TL harcadın – limitinden 14783 TL fazla! Bu 14783 TL'yi BES'e atarsan %20 devlet katkısıyla anında 17739 TL olur. Ne dersin?",
+    "suggested_action": "bes_transfer"
+  },
+  "U0179": {
+    "coffee_spend": 13889,
+    "trigger_message": "Bu ay kafe/dışarıda yemeğe toplam 13889 TL harcadın – limitinden 13589 TL fazla! Bu 13589 TL'yi BES'e atarsan %20 devlet katkısıyla anında 16306 TL olur. Ne dersin?",
+    "suggested_action": "bes_transfer"
+  },
+  "U0180": {
+    "coffee_spend": 15689,
+    "trigger_message": "Bu ay kafe/dışarıda yemeğe toplam 15689 TL harcadın – limitinden 15389 TL fazla! Bu 15389 TL'yi BES'e atarsan %20 devlet katkısıyla anında 18466 TL olur. Ne dersin?",
+    "suggested_action": "bes_transfer"
+  },
+  "U0181": {
+    "coffee_spend": 12288,
+    "trigger_message": "Bu ay kafe/dışarıda yemeğe toplam 12288 TL harcadın – limitinden 11988 TL fazla! Bu 11988 TL'yi BES'e atarsan %20 devlet katkısıyla anında 14385 TL olur. Ne dersin?",
+    "suggested_action": "bes_transfer"
+  },
+  "U0182": {
+    "coffee_spend": 14698,
+    "trigger_message": "Bu ay kafe/dışarıda yemeğe toplam 14698 TL harcadın – limitinden 14398 TL fazla! Bu 14398 TL'yi BES'e atarsan %20 devlet katkısıyla anında 17277 TL olur. Ne dersin?",
+    "suggested_action": "bes_transfer"
+  },
+  "U0183": {
+    "coffee_spend": 16064,
+    "trigger_message": "Bu ay kafe/dışarıda yemeğe toplam 16064 TL harcadın – limitinden 15764 TL fazla! Bu 15764 TL'yi BES'e atarsan %20 devlet katkısıyla anında 18916 TL olur. Ne dersin?",
+    "suggested_action": "bes_transfer"
+  },
+  "U0184": {
+    "coffee_spend": 15658,
+    "trigger_message": "Bu ay kafe/dışarıda yemeğe toplam 15658 TL harcadın – limitinden 15358 TL fazla! Bu 15358 TL'yi BES'e atarsan %20 devlet katkısıyla anında 18429 TL olur. Ne dersin?",
+    "suggested_action": "bes_transfer"
+  },
+  "U0185": {
+    "coffee_spend": 13707,
+    "trigger_message": "Bu ay kafe/dışarıda yemeğe toplam 13707 TL harcadın – limitinden 13407 TL fazla! Bu 13407 TL'yi BES'e atarsan %20 devlet katkısıyla anında 16088 TL olur. Ne dersin?",
+    "suggested_action": "bes_transfer"
+  },
+  "U0186": {
+    "coffee_spend": 16702,
+    "trigger_message": "Bu ay kafe/dışarıda yemeğe toplam 16702 TL harcadın – limitinden 16402 TL fazla! Bu 16402 TL'yi BES'e atarsan %20 devlet katkısıyla anında 19682 TL olur. Ne dersin?",
+    "suggested_action": "bes_transfer"
+  },
+  "U0187": {
+    "coffee_spend": 18264,
+    "trigger_message": "Bu ay kafe/dışarıda yemeğe toplam 18264 TL harcadın – limitinden 17964 TL fazla! Bu 17964 TL'yi BES'e atarsan %20 devlet katkısıyla anında 21556 TL olur. Ne dersin?",
+    "suggested_action": "bes_transfer"
+  },
+  "U0188": {
+    "coffee_spend": 11471,
+    "trigger_message": "Bu ay kafe/dışarıda yemeğe toplam 11471 TL harcadın – limitinden 11171 TL fazla! Bu 11171 TL'yi BES'e atarsan %20 devlet katkısıyla anında 13405 TL olur. Ne dersin?",
+    "suggested_action": "bes_transfer"
+  },
+  "U0189": {
+    "coffee_spend": 16109,
+    "trigger_message": "Bu ay kafe/dışarıda yemeğe toplam 16109 TL harcadın – limitinden 15809 TL fazla! Bu 15809 TL'yi BES'e atarsan %20 devlet katkısıyla anında 18970 TL olur. Ne dersin?",
+    "suggested_action": "bes_transfer"
+  },
+  "U0190": {
+    "coffee_spend": 11183,
+    "trigger_message": "Bu ay kafe/dışarıda yemeğe toplam 11183 TL harcadın – limitinden 10883 TL fazla! Bu 10883 TL'yi BES'e atarsan %20 devlet katkısıyla anında 13059 TL olur. Ne dersin?",
+    "suggested_action": "bes_transfer"
+  },
+  "U0191": {
+    "coffee_spend": 14636,
+    "trigger_message": "Bu ay kafe/dışarıda yemeğe toplam 14636 TL harcadın – limitinden 14336 TL fazla! Bu 14336 TL'yi BES'e atarsan %20 devlet katkısıyla anında 17203 TL olur. Ne dersin?",
+    "suggested_action": "bes_transfer"
+  },
+  "U0192": {
+    "coffee_spend": 18298,
+    "trigger_message": "Bu ay kafe/dışarıda yemeğe toplam 18298 TL harcadın – limitinden 17998 TL fazla! Bu 17998 TL'yi BES'e atarsan %20 devlet katkısıyla anında 21597 TL olur. Ne dersin?",
+    "suggested_action": "bes_transfer"
+  },
+  "U0193": {
+    "coffee_spend": 18148,
+    "trigger_message": "Bu ay kafe/dışarıda yemeğe toplam 18148 TL harcadın – limitinden 17848 TL fazla! Bu 17848 TL'yi BES'e atarsan %20 devlet katkısıyla anında 21417 TL olur. Ne dersin?",
+    "suggested_action": "bes_transfer"
+  },
+  "U0194": {
+    "coffee_spend": 13364,
+    "trigger_message": "Bu ay kafe/dışarıda yemeğe toplam 13364 TL harcadın – limitinden 13064 TL fazla! Bu 13064 TL'yi BES'e atarsan %20 devlet katkısıyla anında 15676 TL olur. Ne dersin?",
+    "suggested_action": "bes_transfer"
+  },
+  "U0195": {
+    "coffee_spend": 16086,
+    "trigger_message": "Bu ay kafe/dışarıda yemeğe toplam 16086 TL harcadın – limitinden 15786 TL fazla! Bu 15786 TL'yi BES'e atarsan %20 devlet katkısıyla anında 18943 TL olur. Ne dersin?",
+    "suggested_action": "bes_transfer"
+  },
+  "U0196": {
+    "coffee_spend": 16633,
+    "trigger_message": "Bu ay kafe/dışarıda yemeğe toplam 16633 TL harcadın – limitinden 16333 TL fazla! Bu 16333 TL'yi BES'e atarsan %20 devlet katkısıyla anında 19599 TL olur. Ne dersin?",
+    "suggested_action": "bes_transfer"
+  },
+  "U0197": {
+    "coffee_spend": 17158,
+    "trigger_message": "Bu ay kafe/dışarıda yemeğe toplam 17158 TL harcadın – limitinden 16858 TL fazla! Bu 16858 TL'yi BES'e atarsan %20 devlet katkısıyla anında 20229 TL olur. Ne dersin?",
+    "suggested_action": "bes_transfer"
+  },
+  "U0198": {
+    "coffee_spend": 13743,
+    "trigger_message": "Bu ay kafe/dışarıda yemeğe toplam 13743 TL harcadın – limitinden 13443 TL fazla! Bu 13443 TL'yi BES'e atarsan %20 devlet katkısıyla anında 16131 TL olur. Ne dersin?",
+    "suggested_action": "bes_transfer"
+  },
+  "U0199": {
+    "coffee_spend": 15734,
+    "trigger_message": "Bu ay kafe/dışarıda yemeğe toplam 15734 TL harcadın – limitinden 15434 TL fazla! Bu 15434 TL'yi BES'e atarsan %20 devlet katkısıyla anında 18520 TL olur. Ne dersin?",
+    "suggested_action": "bes_transfer"
+  },
+  "U0200": {
+    "coffee_spend": 16752,
+    "trigger_message": "Bu ay kafe/dışarıda yemeğe toplam 16752 TL harcadın – limitinden 16452 TL fazla! Bu 16452 TL'yi BES'e atarsan %20 devlet katkısıyla anında 19742 TL olur. Ne dersin?",
+    "suggested_action": "bes_transfer"
+  },
+  "U0201": {
+    "coffee_spend": 15999,
+    "trigger_message": "Bu ay kafe/dışarıda yemeğe toplam 15999 TL harcadın – limitinden 15699 TL fazla! Bu 15699 TL'yi BES'e atarsan %20 devlet katkısıyla anında 18838 TL olur. Ne dersin?",
+    "suggested_action": "bes_transfer"
+  },
+  "U0202": {
+    "coffee_spend": 10759,
+    "trigger_message": "Bu ay kafe/dışarıda yemeğe toplam 10759 TL harcadın – limitinden 10459 TL fazla! Bu 10459 TL'yi BES'e atarsan %20 devlet katkısıyla anında 12550 TL olur. Ne dersin?",
+    "suggested_action": "bes_transfer"
+  },
+  "U0203": {
+    "coffee_spend": 15736,
+    "trigger_message": "Bu ay kafe/dışarıda yemeğe toplam 15736 TL harcadın – limitinden 15436 TL fazla! Bu 15436 TL'yi BES'e atarsan %20 devlet katkısıyla anında 18523 TL olur. Ne dersin?",
+    "suggested_action": "bes_transfer"
+  },
+  "U0204": {
+    "coffee_spend": 13960,
+    "trigger_message": "Bu ay kafe/dışarıda yemeğe toplam 13960 TL harcadın – limitinden 13660 TL fazla! Bu 13660 TL'yi BES'e atarsan %20 devlet katkısıyla anında 16392 TL olur. Ne dersin?",
+    "suggested_action": "bes_transfer"
+  },
+  "U0205": {
+    "coffee_spend": 11950,
+    "trigger_message": "Bu ay kafe/dışarıda yemeğe toplam 11950 TL harcadın – limitinden 11650 TL fazla! Bu 11650 TL'yi BES'e atarsan %20 devlet katkısıyla anında 13980 TL olur. Ne dersin?",
+    "suggested_action": "bes_transfer"
+  },
+  "U0206": {
+    "coffee_spend": 14778,
+    "trigger_message": "Bu ay kafe/dışarıda yemeğe toplam 14778 TL harcadın – limitinden 14478 TL fazla! Bu 14478 TL'yi BES'e atarsan %20 devlet katkısıyla anında 17373 TL olur. Ne dersin?",
+    "suggested_action": "bes_transfer"
+  },
+  "U0207": {
+    "coffee_spend": 13921,
+    "trigger_message": "Bu ay kafe/dışarıda yemeğe toplam 13921 TL harcadın – limitinden 13621 TL fazla! Bu 13621 TL'yi BES'e atarsan %20 devlet katkısıyla anında 16345 TL olur. Ne dersin?",
+    "suggested_action": "bes_transfer"
+  },
+  "U0208": {
+    "coffee_spend": 14038,
+    "trigger_message": "Bu ay kafe/dışarıda yemeğe toplam 14038 TL harcadın – limitinden 13738 TL fazla! Bu 13738 TL'yi BES'e atarsan %20 devlet katkısıyla anında 16485 TL olur. Ne dersin?",
+    "suggested_action": "bes_transfer"
+  },
+  "U0209": {
+    "coffee_spend": 15803,
+    "trigger_message": "Bu ay kafe/dışarıda yemeğe toplam 15803 TL harcadın – limitinden 15503 TL fazla! Bu 15503 TL'yi BES'e atarsan %20 devlet katkısıyla anında 18603 TL olur. Ne dersin?",
+    "suggested_action": "bes_transfer"
+  },
+  "U0210": {
+    "coffee_spend": 16232,
+    "trigger_message": "Bu ay kafe/dışarıda yemeğe toplam 16232 TL harcadın – limitinden 15932 TL fazla! Bu 15932 TL'yi BES'e atarsan %20 devlet katkısıyla anında 19118 TL olur. Ne dersin?",
+    "suggested_action": "bes_transfer"
+  },
+  "U0211": {
+    "coffee_spend": 17118,
+    "trigger_message": "Bu ay kafe/dışarıda yemeğe toplam 17118 TL harcadın – limitinden 16818 TL fazla! Bu 16818 TL'yi BES'e atarsan %20 devlet katkısıyla anında 20181 TL olur. Ne dersin?",
+    "suggested_action": "bes_transfer"
+  },
+  "U0212": {
+    "coffee_spend": 11495,
+    "trigger_message": "Bu ay kafe/dışarıda yemeğe toplam 11495 TL harcadın – limitinden 11195 TL fazla! Bu 11195 TL'yi BES'e atarsan %20 devlet katkısıyla anında 13434 TL olur. Ne dersin?",
+    "suggested_action": "bes_transfer"
+  },
+  "U0213": {
+    "coffee_spend": 15309,
+    "trigger_message": "Bu ay kafe/dışarıda yemeğe toplam 15309 TL harcadın – limitinden 15009 TL fazla! Bu 15009 TL'yi BES'e atarsan %20 devlet katkısıyla anında 18010 TL olur. Ne dersin?",
+    "suggested_action": "bes_transfer"
+  },
+  "U0214": {
+    "coffee_spend": 11858,
+    "trigger_message": "Bu ay kafe/dışarıda yemeğe toplam 11858 TL harcadın – limitinden 11558 TL fazla! Bu 11558 TL'yi BES'e atarsan %20 devlet katkısıyla anında 13869 TL olur. Ne dersin?",
+    "suggested_action": "bes_transfer"
+  },
+  "U0215": {
+    "coffee_spend": 15598,
+    "trigger_message": "Bu ay kafe/dışarıda yemeğe toplam 15598 TL harcadın – limitinden 15298 TL fazla! Bu 15298 TL'yi BES'e atarsan %20 devlet katkısıyla anında 18357 TL olur. Ne dersin?",
+    "suggested_action": "bes_transfer"
+  },
+  "U0216": {
+    "coffee_spend": 13528,
+    "trigger_message": "Bu ay kafe/dışarıda yemeğe toplam 13528 TL harcadın – limitinden 13228 TL fazla! Bu 13228 TL'yi BES'e atarsan %20 devlet katkısıyla anında 15873 TL olur. Ne dersin?",
+    "suggested_action": "bes_transfer"
+  },
+  "U0217": {
+    "coffee_spend": 16875,
+    "trigger_message": "Bu ay kafe/dışarıda yemeğe toplam 16875 TL harcadın – limitinden 16575 TL fazla! Bu 16575 TL'yi BES'e atarsan %20 devlet katkısıyla anında 19890 TL olur. Ne dersin?",
+    "suggested_action": "bes_transfer"
+  },
+  "U0218": {
+    "coffee_spend": 13516,
+    "trigger_message": "Bu ay kafe/dışarıda yemeğe toplam 13516 TL harcadın – limitinden 13216 TL fazla! Bu 13216 TL'yi BES'e atarsan %20 devlet katkısıyla anında 15859 TL olur. Ne dersin?",
+    "suggested_action": "bes_transfer"
+  },
+  "U0219": {
+    "coffee_spend": 17339,
+    "trigger_message": "Bu ay kafe/dışarıda yemeğe toplam 17339 TL harcadın – limitinden 17039 TL fazla! Bu 17039 TL'yi BES'e atarsan %20 devlet katkısıyla anında 20446 TL olur. Ne dersin?",
+    "suggested_action": "bes_transfer"
+  },
+  "U0220": {
+    "coffee_spend": 14105,
+    "trigger_message": "Bu ay kafe/dışarıda yemeğe toplam 14105 TL harcadın – limitinden 13805 TL fazla! Bu 13805 TL'yi BES'e atarsan %20 devlet katkısıyla anında 16566 TL olur. Ne dersin?",
+    "suggested_action": "bes_transfer"
+  },
+  "U0221": {
+    "coffee_spend": 19389,
+    "trigger_message": "Bu ay kafe/dışarıda yemeğe toplam 19389 TL harcadın – limitinden 19089 TL fazla! Bu 19089 TL'yi BES'e atarsan %20 devlet katkısıyla anında 22906 TL olur. Ne dersin?",
+    "suggested_action": "bes_transfer"
+  },
+  "U0222": {
+    "coffee_spend": 17779,
+    "trigger_message": "Bu ay kafe/dışarıda yemeğe toplam 17779 TL harcadın – limitinden 17479 TL fazla! Bu 17479 TL'yi BES'e atarsan %20 devlet katkısıyla anında 20974 TL olur. Ne dersin?",
+    "suggested_action": "bes_transfer"
+  },
+  "U0223": {
+    "coffee_spend": 18725,
+    "trigger_message": "Bu ay kafe/dışarıda yemeğe toplam 18725 TL harcadın – limitinden 18425 TL fazla! Bu 18425 TL'yi BES'e atarsan %20 devlet katkısıyla anında 22110 TL olur. Ne dersin?",
+    "suggested_action": "bes_transfer"
+  },
+  "U0224": {
+    "coffee_spend": 16299,
+    "trigger_message": "Bu ay kafe/dışarıda yemeğe toplam 16299 TL harcadın – limitinden 15999 TL fazla! Bu 15999 TL'yi BES'e atarsan %20 devlet katkısıyla anında 19198 TL olur. Ne dersin?",
+    "suggested_action": "bes_transfer"
+  },
+  "U0225": {
+    "coffee_spend": 13562,
+    "trigger_message": "Bu ay kafe/dışarıda yemeğe toplam 13562 TL harcadın – limitinden 13262 TL fazla! Bu 13262 TL'yi BES'e atarsan %20 devlet katkısıyla anında 15914 TL olur. Ne dersin?",
+    "suggested_action": "bes_transfer"
+  },
+  "U0226": {
+    "coffee_spend": 15887,
+    "trigger_message": "Bu ay kafe/dışarıda yemeğe toplam 15887 TL harcadın – limitinden 15587 TL fazla! Bu 15587 TL'yi BES'e atarsan %20 devlet katkısıyla anında 18704 TL olur. Ne dersin?",
+    "suggested_action": "bes_transfer"
+  },
+  "U0227": {
+    "coffee_spend": 19654,
+    "trigger_message": "Bu ay kafe/dışarıda yemeğe toplam 19654 TL harcadın – limitinden 19354 TL fazla! Bu 19354 TL'yi BES'e atarsan %20 devlet katkısıyla anında 23224 TL olur. Ne dersin?",
+    "suggested_action": "bes_transfer"
+  },
+  "U0228": {
+    "coffee_spend": 15662,
+    "trigger_message": "Bu ay kafe/dışarıda yemeğe toplam 15662 TL harcadın – limitinden 15362 TL fazla! Bu 15362 TL'yi BES'e atarsan %20 devlet katkısıyla anında 18434 TL olur. Ne dersin?",
+    "suggested_action": "bes_transfer"
+  },
+  "U0229": {
+    "coffee_spend": 14025,
+    "trigger_message": "Bu ay kafe/dışarıda yemeğe toplam 14025 TL harcadın – limitinden 13725 TL fazla! Bu 13725 TL'yi BES'e atarsan %20 devlet katkısıyla anında 16470 TL olur. Ne dersin?",
+    "suggested_action": "bes_transfer"
+  },
+  "U0230": {
+    "coffee_spend": 16483,
+    "trigger_message": "Bu ay kafe/dışarıda yemeğe toplam 16483 TL harcadın – limitinden 16183 TL fazla! Bu 16183 TL'yi BES'e atarsan %20 devlet katkısıyla anında 19419 TL olur. Ne dersin?",
+    "suggested_action": "bes_transfer"
+  },
+  "U0231": {
+    "coffee_spend": 11010,
+    "trigger_message": "Bu ay kafe/dışarıda yemeğe toplam 11010 TL harcadın – limitinden 10710 TL fazla! Bu 10710 TL'yi BES'e atarsan %20 devlet katkısıyla anında 12852 TL olur. Ne dersin?",
+    "suggested_action": "bes_transfer"
+  },
+  "U0232": {
+    "coffee_spend": 16695,
+    "trigger_message": "Bu ay kafe/dışarıda yemeğe toplam 16695 TL harcadın – limitinden 16395 TL fazla! Bu 16395 TL'yi BES'e atarsan %20 devlet katkısıyla anında 19674 TL olur. Ne dersin?",
+    "suggested_action": "bes_transfer"
+  },
+  "U0233": {
+    "coffee_spend": 16595,
+    "trigger_message": "Bu ay kafe/dışarıda yemeğe toplam 16595 TL harcadın – limitinden 16295 TL fazla! Bu 16295 TL'yi BES'e atarsan %20 devlet katkısıyla anında 19554 TL olur. Ne dersin?",
+    "suggested_action": "bes_transfer"
+  },
+  "U0234": {
+    "coffee_spend": 18581,
+    "trigger_message": "Bu ay kafe/dışarıda yemeğe toplam 18581 TL harcadın – limitinden 18281 TL fazla! Bu 18281 TL'yi BES'e atarsan %20 devlet katkısıyla anında 21937 TL olur. Ne dersin?",
+    "suggested_action": "bes_transfer"
+  },
+  "U0235": {
+    "coffee_spend": 15016,
+    "trigger_message": "Bu ay kafe/dışarıda yemeğe toplam 15016 TL harcadın – limitinden 14716 TL fazla! Bu 14716 TL'yi BES'e atarsan %20 devlet katkısıyla anında 17659 TL olur. Ne dersin?",
+    "suggested_action": "bes_transfer"
+  },
+  "U0236": {
+    "coffee_spend": 12614,
+    "trigger_message": "Bu ay kafe/dışarıda yemeğe toplam 12614 TL harcadın – limitinden 12314 TL fazla! Bu 12314 TL'yi BES'e atarsan %20 devlet katkısıyla anında 14776 TL olur. Ne dersin?",
+    "suggested_action": "bes_transfer"
+  },
+  "U0237": {
+    "coffee_spend": 12384,
+    "trigger_message": "Bu ay kafe/dışarıda yemeğe toplam 12384 TL harcadın – limitinden 12084 TL fazla! Bu 12084 TL'yi BES'e atarsan %20 devlet katkısıyla anında 14500 TL olur. Ne dersin?",
+    "suggested_action": "bes_transfer"
+  },
+  "U0238": {
+    "coffee_spend": 14152,
+    "trigger_message": "Bu ay kafe/dışarıda yemeğe toplam 14152 TL harcadın – limitinden 13852 TL fazla! Bu 13852 TL'yi BES'e atarsan %20 devlet katkısıyla anında 16622 TL olur. Ne dersin?",
+    "suggested_action": "bes_transfer"
+  },
+  "U0239": {
+    "coffee_spend": 16699,
+    "trigger_message": "Bu ay kafe/dışarıda yemeğe toplam 16699 TL harcadın – limitinden 16399 TL fazla! Bu 16399 TL'yi BES'e atarsan %20 devlet katkısıyla anında 19678 TL olur. Ne dersin?",
+    "suggested_action": "bes_transfer"
+  },
+  "U0240": {
+    "coffee_spend": 16737,
+    "trigger_message": "Bu ay kafe/dışarıda yemeğe toplam 16737 TL harcadın – limitinden 16437 TL fazla! Bu 16437 TL'yi BES'e atarsan %20 devlet katkısıyla anında 19724 TL olur. Ne dersin?",
+    "suggested_action": "bes_transfer"
+  },
+  "U0241": {
+    "coffee_spend": 14784,
+    "trigger_message": "Bu ay kafe/dışarıda yemeğe toplam 14784 TL harcadın – limitinden 14484 TL fazla! Bu 14484 TL'yi BES'e atarsan %20 devlet katkısıyla anında 17380 TL olur. Ne dersin?",
+    "suggested_action": "bes_transfer"
+  },
+  "U0242": {
+    "coffee_spend": 14254,
+    "trigger_message": "Bu ay kafe/dışarıda yemeğe toplam 14254 TL harcadın – limitinden 13954 TL fazla! Bu 13954 TL'yi BES'e atarsan %20 devlet katkısıyla anında 16744 TL olur. Ne dersin?",
+    "suggested_action": "bes_transfer"
+  },
+  "U0243": {
+    "coffee_spend": 12837,
+    "trigger_message": "Bu ay kafe/dışarıda yemeğe toplam 12837 TL harcadın – limitinden 12537 TL fazla! Bu 12537 TL'yi BES'e atarsan %20 devlet katkısıyla anında 15044 TL olur. Ne dersin?",
+    "suggested_action": "bes_transfer"
+  },
+  "U0244": {
+    "coffee_spend": 15695,
+    "trigger_message": "Bu ay kafe/dışarıda yemeğe toplam 15695 TL harcadın – limitinden 15395 TL fazla! Bu 15395 TL'yi BES'e atarsan %20 devlet katkısıyla anında 18474 TL olur. Ne dersin?",
+    "suggested_action": "bes_transfer"
+  },
+  "U0245": {
+    "coffee_spend": 16093,
+    "trigger_message": "Bu ay kafe/dışarıda yemeğe toplam 16093 TL harcadın – limitinden 15793 TL fazla! Bu 15793 TL'yi BES'e atarsan %20 devlet katkısıyla anında 18951 TL olur. Ne dersin?",
+    "suggested_action": "bes_transfer"
+  },
+  "U0246": {
+    "coffee_spend": 13810,
+    "trigger_message": "Bu ay kafe/dışarıda yemeğe toplam 13810 TL harcadın – limitinden 13510 TL fazla! Bu 13510 TL'yi BES'e atarsan %20 devlet katkısıyla anında 16212 TL olur. Ne dersin?",
+    "suggested_action": "bes_transfer"
+  },
+  "U0247": {
+    "coffee_spend": 15628,
+    "trigger_message": "Bu ay kafe/dışarıda yemeğe toplam 15628 TL harcadın – limitinden 15328 TL fazla! Bu 15328 TL'yi BES'e atarsan %20 devlet katkısıyla anında 18393 TL olur. Ne dersin?",
+    "suggested_action": "bes_transfer"
+  },
+  "U0248": {
+    "coffee_spend": 12696,
+    "trigger_message": "Bu ay kafe/dışarıda yemeğe toplam 12696 TL harcadın – limitinden 12396 TL fazla! Bu 12396 TL'yi BES'e atarsan %20 devlet katkısıyla anında 14875 TL olur. Ne dersin?",
+    "suggested_action": "bes_transfer"
+  },
+  "U0249": {
+    "coffee_spend": 14805,
+    "trigger_message": "Bu ay kafe/dışarıda yemeğe toplam 14805 TL harcadın – limitinden 14505 TL fazla! Bu 14505 TL'yi BES'e atarsan %20 devlet katkısıyla anında 17406 TL olur. Ne dersin?",
+    "suggested_action": "bes_transfer"
+  },
+  "U0250": {
+    "coffee_spend": 15306,
+    "trigger_message": "Bu ay kafe/dışarıda yemeğe toplam 15306 TL harcadın – limitinden 15006 TL fazla! Bu 15006 TL'yi BES'e atarsan %20 devlet katkısıyla anında 18007 TL olur. Ne dersin?",
+    "suggested_action": "bes_transfer"
+  },
+  "U0251": {
+    "coffee_spend": 5201,
+    "trigger_message": "Bu ay kafe/dışarıda yemeğe toplam 5201 TL harcadın – limitinden 4901 TL fazla! Bu 4901 TL'yi BES'e atarsan %20 devlet katkısıyla anında 5881 TL olur. Ne dersin?",
+    "suggested_action": "bes_transfer"
+  },
+  "U0252": {
+    "coffee_spend": 7114,
+    "trigger_message": "Bu ay kafe/dışarıda yemeğe toplam 7114 TL harcadın – limitinden 6814 TL fazla! Bu 6814 TL'yi BES'e atarsan %20 devlet katkısıyla anında 8176 TL olur. Ne dersin?",
+    "suggested_action": "bes_transfer"
+  },
+  "U0253": {
+    "coffee_spend": 6303,
+    "trigger_message": "Bu ay kafe/dışarıda yemeğe toplam 6303 TL harcadın – limitinden 6003 TL fazla! Bu 6003 TL'yi BES'e atarsan %20 devlet katkısıyla anında 7203 TL olur. Ne dersin?",
+    "suggested_action": "bes_transfer"
+  },
+  "U0254": {
+    "coffee_spend": 4366,
+    "trigger_message": "Bu ay kafe/dışarıda yemeğe toplam 4366 TL harcadın – limitinden 4066 TL fazla! Bu 4066 TL'yi BES'e atarsan %20 devlet katkısıyla anında 4879 TL olur. Ne dersin?",
+    "suggested_action": "bes_transfer"
+  },
+  "U0255": {
+    "coffee_spend": 5019,
+    "trigger_message": "Bu ay kafe/dışarıda yemeğe toplam 5019 TL harcadın – limitinden 4719 TL fazla! Bu 4719 TL'yi BES'e atarsan %20 devlet katkısıyla anında 5662 TL olur. Ne dersin?",
+    "suggested_action": "bes_transfer"
+  },
+  "U0256": {
+    "coffee_spend": 3024,
+    "trigger_message": "Bu ay kafe/dışarıda yemeğe toplam 3024 TL harcadın – limitinden 2724 TL fazla! Bu 2724 TL'yi BES'e atarsan %20 devlet katkısıyla anında 3268 TL olur. Ne dersin?",
+    "suggested_action": "bes_transfer"
+  },
+  "U0257": {
+    "coffee_spend": 4126,
+    "trigger_message": "Bu ay kafe/dışarıda yemeğe toplam 4126 TL harcadın – limitinden 3826 TL fazla! Bu 3826 TL'yi BES'e atarsan %20 devlet katkısıyla anında 4591 TL olur. Ne dersin?",
+    "suggested_action": "bes_transfer"
+  },
+  "U0258": {
+    "coffee_spend": 5821,
+    "trigger_message": "Bu ay kafe/dışarıda yemeğe toplam 5821 TL harcadın – limitinden 5521 TL fazla! Bu 5521 TL'yi BES'e atarsan %20 devlet katkısıyla anında 6625 TL olur. Ne dersin?",
+    "suggested_action": "bes_transfer"
+  },
+  "U0259": {
+    "coffee_spend": 8195,
+    "trigger_message": "Bu ay kafe/dışarıda yemeğe toplam 8195 TL harcadın – limitinden 7895 TL fazla! Bu 7895 TL'yi BES'e atarsan %20 devlet katkısıyla anında 9474 TL olur. Ne dersin?",
+    "suggested_action": "bes_transfer"
+  },
+  "U0260": {
+    "coffee_spend": 6140,
+    "trigger_message": "Bu ay kafe/dışarıda yemeğe toplam 6140 TL harcadın – limitinden 5840 TL fazla! Bu 5840 TL'yi BES'e atarsan %20 devlet katkısıyla anında 7008 TL olur. Ne dersin?",
+    "suggested_action": "bes_transfer"
+  },
+  "U0261": {
+    "coffee_spend": 4188,
+    "trigger_message": "Bu ay kafe/dışarıda yemeğe toplam 4188 TL harcadın – limitinden 3888 TL fazla! Bu 3888 TL'yi BES'e atarsan %20 devlet katkısıyla anında 4665 TL olur. Ne dersin?",
+    "suggested_action": "bes_transfer"
+  },
+  "U0262": {
+    "coffee_spend": 6343,
+    "trigger_message": "Bu ay kafe/dışarıda yemeğe toplam 6343 TL harcadın – limitinden 6043 TL fazla! Bu 6043 TL'yi BES'e atarsan %20 devlet katkısıyla anında 7251 TL olur. Ne dersin?",
+    "suggested_action": "bes_transfer"
+  },
+  "U0263": {
+    "coffee_spend": 7307,
+    "trigger_message": "Bu ay kafe/dışarıda yemeğe toplam 7307 TL harcadın – limitinden 7007 TL fazla! Bu 7007 TL'yi BES'e atarsan %20 devlet katkısıyla anında 8408 TL olur. Ne dersin?",
+    "suggested_action": "bes_transfer"
+  },
+  "U0264": {
+    "coffee_spend": 5188,
+    "trigger_message": "Bu ay kafe/dışarıda yemeğe toplam 5188 TL harcadın – limitinden 4888 TL fazla! Bu 4888 TL'yi BES'e atarsan %20 devlet katkısıyla anında 5865 TL olur. Ne dersin?",
+    "suggested_action": "bes_transfer"
+  },
+  "U0265": {
+    "coffee_spend": 7100,
+    "trigger_message": "Bu ay kafe/dışarıda yemeğe toplam 7100 TL harcadın – limitinden 6800 TL fazla! Bu 6800 TL'yi BES'e atarsan %20 devlet katkısıyla anında 8160 TL olur. Ne dersin?",
+    "suggested_action": "bes_transfer"
+  },
+  "U0266": {
+    "coffee_spend": 6379,
+    "trigger_message": "Bu ay kafe/dışarıda yemeğe toplam 6379 TL harcadın – limitinden 6079 TL fazla! Bu 6079 TL'yi BES'e atarsan %20 devlet katkısıyla anında 7294 TL olur. Ne dersin?",
+    "suggested_action": "bes_transfer"
+  },
+  "U0267": {
+    "coffee_spend": 6239,
+    "trigger_message": "Bu ay kafe/dışarıda yemeğe toplam 6239 TL harcadın – limitinden 5939 TL fazla! Bu 5939 TL'yi BES'e atarsan %20 devlet katkısıyla anında 7126 TL olur. Ne dersin?",
+    "suggested_action": "bes_transfer"
+  },
+  "U0268": {
+    "coffee_spend": 4557,
+    "trigger_message": "Bu ay kafe/dışarıda yemeğe toplam 4557 TL harcadın – limitinden 4257 TL fazla! Bu 4257 TL'yi BES'e atarsan %20 devlet katkısıyla anında 5108 TL olur. Ne dersin?",
+    "suggested_action": "bes_transfer"
+  },
+  "U0269": {
+    "coffee_spend": 7545,
+    "trigger_message": "Bu ay kafe/dışarıda yemeğe toplam 7545 TL harcadın – limitinden 7245 TL fazla! Bu 7245 TL'yi BES'e atarsan %20 devlet katkısıyla anında 8694 TL olur. Ne dersin?",
+    "suggested_action": "bes_transfer"
+  },
+  "U0270": {
+    "coffee_spend": 6784,
+    "trigger_message": "Bu ay kafe/dışarıda yemeğe toplam 6784 TL harcadın – limitinden 6484 TL fazla! Bu 6484 TL'yi BES'e atarsan %20 devlet katkısıyla anında 7780 TL olur. Ne dersin?",
+    "suggested_action": "bes_transfer"
+  },
+  "U0271": {
+    "coffee_spend": 5078,
+    "trigger_message": "Bu ay kafe/dışarıda yemeğe toplam 5078 TL harcadın – limitinden 4778 TL fazla! Bu 4778 TL'yi BES'e atarsan %20 devlet katkısıyla anında 5733 TL olur. Ne dersin?",
+    "suggested_action": "bes_transfer"
+  },
+  "U0272": {
+    "coffee_spend": 7368,
+    "trigger_message": "Bu ay kafe/dışarıda yemeğe toplam 7368 TL harcadın – limitinden 7068 TL fazla! Bu 7068 TL'yi BES'e atarsan %20 devlet katkısıyla anında 8481 TL olur. Ne dersin?",
+    "suggested_action": "bes_transfer"
+  },
+  "U0273": {
+    "coffee_spend": 5275,
+    "trigger_message": "Bu ay kafe/dışarıda yemeğe toplam 5275 TL harcadın – limitinden 4975 TL fazla! Bu 4975 TL'yi BES'e atarsan %20 devlet katkısıyla anında 5970 TL olur. Ne dersin?",
+    "suggested_action": "bes_transfer"
+  },
+  "U0274": {
+    "coffee_spend": 4169,
+    "trigger_message": "Bu ay kafe/dışarıda yemeğe toplam 4169 TL harcadın – limitinden 3869 TL fazla! Bu 3869 TL'yi BES'e atarsan %20 devlet katkısıyla anında 4642 TL olur. Ne dersin?",
+    "suggested_action": "bes_transfer"
+  },
+  "U0275": {
+    "coffee_spend": 4628,
+    "trigger_message": "Bu ay kafe/dışarıda yemeğe toplam 4628 TL harcadın – limitinden 4328 TL fazla! Bu 4328 TL'yi BES'e atarsan %20 devlet katkısıyla anında 5193 TL olur. Ne dersin?",
+    "suggested_action": "bes_transfer"
+  },
+  "U0276": {
+    "coffee_spend": 8547,
+    "trigger_message": "Bu ay kafe/dışarıda yemeğe toplam 8547 TL harcadın – limitinden 8247 TL fazla! Bu 8247 TL'yi BES'e atarsan %20 devlet katkısıyla anında 9896 TL olur. Ne dersin?",
+    "suggested_action": "bes_transfer"
+  },
+  "U0277": {
+    "coffee_spend": 3563,
+    "trigger_message": "Bu ay kafe/dışarıda yemeğe toplam 3563 TL harcadın – limitinden 3263 TL fazla! Bu 3263 TL'yi BES'e atarsan %20 devlet katkısıyla anında 3915 TL olur. Ne dersin?",
+    "suggested_action": "bes_transfer"
+  },
+  "U0278": {
+    "coffee_spend": 5609,
+    "trigger_message": "Bu ay kafe/dışarıda yemeğe toplam 5609 TL harcadın – limitinden 5309 TL fazla! Bu 5309 TL'yi BES'e atarsan %20 devlet katkısıyla anında 6370 TL olur. Ne dersin?",
+    "suggested_action": "bes_transfer"
+  },
+  "U0279": {
+    "coffee_spend": 8126,
+    "trigger_message": "Bu ay kafe/dışarıda yemeğe toplam 8126 TL harcadın – limitinden 7826 TL fazla! Bu 7826 TL'yi BES'e atarsan %20 devlet katkısıyla anında 9391 TL olur. Ne dersin?",
+    "suggested_action": "bes_transfer"
+  },
+  "U0280": {
+    "coffee_spend": 6973,
+    "trigger_message": "Bu ay kafe/dışarıda yemeğe toplam 6973 TL harcadın – limitinden 6673 TL fazla! Bu 6673 TL'yi BES'e atarsan %20 devlet katkısıyla anında 8007 TL olur. Ne dersin?",
+    "suggested_action": "bes_transfer"
+  },
+  "U0281": {
+    "coffee_spend": 3653,
+    "trigger_message": "Bu ay kafe/dışarıda yemeğe toplam 3653 TL harcadın – limitinden 3353 TL fazla! Bu 3353 TL'yi BES'e atarsan %20 devlet katkısıyla anında 4023 TL olur. Ne dersin?",
+    "suggested_action": "bes_transfer"
+  },
+  "U0282": {
+    "coffee_spend": 5890,
+    "trigger_message": "Bu ay kafe/dışarıda yemeğe toplam 5890 TL harcadın – limitinden 5590 TL fazla! Bu 5590 TL'yi BES'e atarsan %20 devlet katkısıyla anında 6708 TL olur. Ne dersin?",
+    "suggested_action": "bes_transfer"
+  },
+  "U0283": {
+    "coffee_spend": 6408,
+    "trigger_message": "Bu ay kafe/dışarıda yemeğe toplam 6408 TL harcadın – limitinden 6108 TL fazla! Bu 6108 TL'yi BES'e atarsan %20 devlet katkısıyla anında 7329 TL olur. Ne dersin?",
+    "suggested_action": "bes_transfer"
+  },
+  "U0284": {
+    "coffee_spend": 5428,
+    "trigger_message": "Bu ay kafe/dışarıda yemeğe toplam 5428 TL harcadın – limitinden 5128 TL fazla! Bu 5128 TL'yi BES'e atarsan %20 devlet katkısıyla anında 6153 TL olur. Ne dersin?",
+    "suggested_action": "bes_transfer"
+  },
+  "U0285": {
+    "coffee_spend": 8146,
+    "trigger_message": "Bu ay kafe/dışarıda yemeğe toplam 8146 TL harcadın – limitinden 7846 TL fazla! Bu 7846 TL'yi BES'e atarsan %20 devlet katkısıyla anında 9415 TL olur. Ne dersin?",
+    "suggested_action": "bes_transfer"
+  },
+  "U0286": {
+    "coffee_spend": 6750,
+    "trigger_message": "Bu ay kafe/dışarıda yemeğe toplam 6750 TL harcadın – limitinden 6450 TL fazla! Bu 6450 TL'yi BES'e atarsan %20 devlet katkısıyla anında 7740 TL olur. Ne dersin?",
+    "suggested_action": "bes_transfer"
+  },
+  "U0287": {
+    "coffee_spend": 3326,
+    "trigger_message": "Bu ay kafe/dışarıda yemeğe toplam 3326 TL harcadın – limitinden 3026 TL fazla! Bu 3026 TL'yi BES'e atarsan %20 devlet katkısıyla anında 3631 TL olur. Ne dersin?",
+    "suggested_action": "bes_transfer"
+  },
+  "U0288": {
+    "coffee_spend": 4269,
+    "trigger_message": "Bu ay kafe/dışarıda yemeğe toplam 4269 TL harcadın – limitinden 3969 TL fazla! Bu 3969 TL'yi BES'e atarsan %20 devlet katkısıyla anında 4762 TL olur. Ne dersin?",
+    "suggested_action": "bes_transfer"
+  },
+  "U0289": {
+    "coffee_spend": 5811,
+    "trigger_message": "Bu ay kafe/dışarıda yemeğe toplam 5811 TL harcadın – limitinden 5511 TL fazla! Bu 5511 TL'yi BES'e atarsan %20 devlet katkısıyla anında 6613 TL olur. Ne dersin?",
+    "suggested_action": "bes_transfer"
+  },
+  "U0290": {
+    "coffee_spend": 5968,
+    "trigger_message": "Bu ay kafe/dışarıda yemeğe toplam 5968 TL harcadın – limitinden 5668 TL fazla! Bu 5668 TL'yi BES'e atarsan %20 devlet katkısıyla anında 6801 TL olur. Ne dersin?",
+    "suggested_action": "bes_transfer"
+  },
+  "U0291": {
+    "coffee_spend": 7551,
+    "trigger_message": "Bu ay kafe/dışarıda yemeğe toplam 7551 TL harcadın – limitinden 7251 TL fazla! Bu 7251 TL'yi BES'e atarsan %20 devlet katkısıyla anında 8701 TL olur. Ne dersin?",
+    "suggested_action": "bes_transfer"
+  },
+  "U0292": {
+    "coffee_spend": 7332,
+    "trigger_message": "Bu ay kafe/dışarıda yemeğe toplam 7332 TL harcadın – limitinden 7032 TL fazla! Bu 7032 TL'yi BES'e atarsan %20 devlet katkısıyla anında 8438 TL olur. Ne dersin?",
+    "suggested_action": "bes_transfer"
+  },
+  "U0293": {
+    "coffee_spend": 5668,
+    "trigger_message": "Bu ay kafe/dışarıda yemeğe toplam 5668 TL harcadın – limitinden 5368 TL fazla! Bu 5368 TL'yi BES'e atarsan %20 devlet katkısıyla anında 6441 TL olur. Ne dersin?",
+    "suggested_action": "bes_transfer"
+  },
+  "U0294": {
+    "coffee_spend": 7312,
+    "trigger_message": "Bu ay kafe/dışarıda yemeğe toplam 7312 TL harcadın – limitinden 7012 TL fazla! Bu 7012 TL'yi BES'e atarsan %20 devlet katkısıyla anında 8414 TL olur. Ne dersin?",
+    "suggested_action": "bes_transfer"
+  },
+  "U0295": {
+    "coffee_spend": 4385,
+    "trigger_message": "Bu ay kafe/dışarıda yemeğe toplam 4385 TL harcadın – limitinden 4085 TL fazla! Bu 4085 TL'yi BES'e atarsan %20 devlet katkısıyla anında 4902 TL olur. Ne dersin?",
+    "suggested_action": "bes_transfer"
+  },
+  "U0296": {
+    "coffee_spend": 4176,
+    "trigger_message": "Bu ay kafe/dışarıda yemeğe toplam 4176 TL harcadın – limitinden 3876 TL fazla! Bu 3876 TL'yi BES'e atarsan %20 devlet katkısıyla anında 4651 TL olur. Ne dersin?",
+    "suggested_action": "bes_transfer"
+  },
+  "U0297": {
+    "coffee_spend": 3894,
+    "trigger_message": "Bu ay kafe/dışarıda yemeğe toplam 3894 TL harcadın – limitinden 3594 TL fazla! Bu 3594 TL'yi BES'e atarsan %20 devlet katkısıyla anında 4312 TL olur. Ne dersin?",
+    "suggested_action": "bes_transfer"
+  },
+  "U0298": {
+    "coffee_spend": 5094,
+    "trigger_message": "Bu ay kafe/dışarıda yemeğe toplam 5094 TL harcadın – limitinden 4794 TL fazla! Bu 4794 TL'yi BES'e atarsan %20 devlet katkısıyla anında 5752 TL olur. Ne dersin?",
+    "suggested_action": "bes_transfer"
+  },
+  "U0299": {
+    "coffee_spend": 5186,
+    "trigger_message": "Bu ay kafe/dışarıda yemeğe toplam 5186 TL harcadın – limitinden 4886 TL fazla! Bu 4886 TL'yi BES'e atarsan %20 devlet katkısıyla anında 5863 TL olur. Ne dersin?",
+    "suggested_action": "bes_transfer"
+  },
+  "U0300": {
+    "coffee_spend": 5063,
+    "trigger_message": "Bu ay kafe/dışarıda yemeğe toplam 5063 TL harcadın – limitinden 4763 TL fazla! Bu 4763 TL'yi BES'e atarsan %20 devlet katkısıyla anında 5715 TL olur. Ne dersin?",
+    "suggested_action": "bes_transfer"
+  },
+  "U0301": {
+    "coffee_spend": 5910,
+    "trigger_message": "Bu ay kafe/dışarıda yemeğe toplam 5910 TL harcadın – limitinden 5610 TL fazla! Bu 5610 TL'yi BES'e atarsan %20 devlet katkısıyla anında 6732 TL olur. Ne dersin?",
+    "suggested_action": "bes_transfer"
+  },
+  "U0302": {
+    "coffee_spend": 6147,
+    "trigger_message": "Bu ay kafe/dışarıda yemeğe toplam 6147 TL harcadın – limitinden 5847 TL fazla! Bu 5847 TL'yi BES'e atarsan %20 devlet katkısıyla anında 7016 TL olur. Ne dersin?",
+    "suggested_action": "bes_transfer"
+  },
+  "U0303": {
+    "coffee_spend": 5167,
+    "trigger_message": "Bu ay kafe/dışarıda yemeğe toplam 5167 TL harcadın – limitinden 4867 TL fazla! Bu 4867 TL'yi BES'e atarsan %20 devlet katkısıyla anında 5840 TL olur. Ne dersin?",
+    "suggested_action": "bes_transfer"
+  },
+  "U0304": {
+    "coffee_spend": 7591,
+    "trigger_message": "Bu ay kafe/dışarıda yemeğe toplam 7591 TL harcadın – limitinden 7291 TL fazla! Bu 7291 TL'yi BES'e atarsan %20 devlet katkısıyla anında 8749 TL olur. Ne dersin?",
+    "suggested_action": "bes_transfer"
+  },
+  "U0305": {
+    "coffee_spend": 6321,
+    "trigger_message": "Bu ay kafe/dışarıda yemeğe toplam 6321 TL harcadın – limitinden 6021 TL fazla! Bu 6021 TL'yi BES'e atarsan %20 devlet katkısıyla anında 7225 TL olur. Ne dersin?",
+    "suggested_action": "bes_transfer"
+  },
+  "U0306": {
+    "coffee_spend": 4904,
+    "trigger_message": "Bu ay kafe/dışarıda yemeğe toplam 4904 TL harcadın – limitinden 4604 TL fazla! Bu 4604 TL'yi BES'e atarsan %20 devlet katkısıyla anında 5524 TL olur. Ne dersin?",
+    "suggested_action": "bes_transfer"
+  },
+  "U0307": {
+    "coffee_spend": 8774,
+    "trigger_message": "Bu ay kafe/dışarıda yemeğe toplam 8774 TL harcadın – limitinden 8474 TL fazla! Bu 8474 TL'yi BES'e atarsan %20 devlet katkısıyla anında 10168 TL olur. Ne dersin?",
+    "suggested_action": "bes_transfer"
+  },
+  "U0308": {
+    "coffee_spend": 6473,
+    "trigger_message": "Bu ay kafe/dışarıda yemeğe toplam 6473 TL harcadın – limitinden 6173 TL fazla! Bu 6173 TL'yi BES'e atarsan %20 devlet katkısıyla anında 7407 TL olur. Ne dersin?",
+    "suggested_action": "bes_transfer"
+  },
+  "U0309": {
+    "coffee_spend": 3400,
+    "trigger_message": "Bu ay kafe/dışarıda yemeğe toplam 3400 TL harcadın – limitinden 3100 TL fazla! Bu 3100 TL'yi BES'e atarsan %20 devlet katkısıyla anında 3720 TL olur. Ne dersin?",
+    "suggested_action": "bes_transfer"
+  },
+  "U0310": {
+    "coffee_spend": 5620,
+    "trigger_message": "Bu ay kafe/dışarıda yemeğe toplam 5620 TL harcadın – limitinden 5320 TL fazla! Bu 5320 TL'yi BES'e atarsan %20 devlet katkısıyla anında 6384 TL olur. Ne dersin?",
+    "suggested_action": "bes_transfer"
+  },
+  "U0311": {
+    "coffee_spend": 7500,
+    "trigger_message": "Bu ay kafe/dışarıda yemeğe toplam 7500 TL harcadın – limitinden 7200 TL fazla! Bu 7200 TL'yi BES'e atarsan %20 devlet katkısıyla anında 8640 TL olur. Ne dersin?",
+    "suggested_action": "bes_transfer"
+  },
+  "U0312": {
+    "coffee_spend": 4422,
+    "trigger_message": "Bu ay kafe/dışarıda yemeğe toplam 4422 TL harcadın – limitinden 4122 TL fazla! Bu 4122 TL'yi BES'e atarsan %20 devlet katkısıyla anında 4946 TL olur. Ne dersin?",
+    "suggested_action": "bes_transfer"
+  },
+  "U0313": {
+    "coffee_spend": 6490,
+    "trigger_message": "Bu ay kafe/dışarıda yemeğe toplam 6490 TL harcadın – limitinden 6190 TL fazla! Bu 6190 TL'yi BES'e atarsan %20 devlet katkısıyla anında 7428 TL olur. Ne dersin?",
+    "suggested_action": "bes_transfer"
+  },
+  "U0314": {
+    "coffee_spend": 6344,
+    "trigger_message": "Bu ay kafe/dışarıda yemeğe toplam 6344 TL harcadın – limitinden 6044 TL fazla! Bu 6044 TL'yi BES'e atarsan %20 devlet katkısıyla anında 7252 TL olur. Ne dersin?",
+    "suggested_action": "bes_transfer"
+  },
+  "U0315": {
+    "coffee_spend": 8453,
+    "trigger_message": "Bu ay kafe/dışarıda yemeğe toplam 8453 TL harcadın – limitinden 8153 TL fazla! Bu 8153 TL'yi BES'e atarsan %20 devlet katkısıyla anında 9783 TL olur. Ne dersin?",
+    "suggested_action": "bes_transfer"
+  },
+  "U0316": {
+    "coffee_spend": 6064,
+    "trigger_message": "Bu ay kafe/dışarıda yemeğe toplam 6064 TL harcadın – limitinden 5764 TL fazla! Bu 5764 TL'yi BES'e atarsan %20 devlet katkısıyla anında 6916 TL olur. Ne dersin?",
+    "suggested_action": "bes_transfer"
+  },
+  "U0317": {
+    "coffee_spend": 8489,
+    "trigger_message": "Bu ay kafe/dışarıda yemeğe toplam 8489 TL harcadın – limitinden 8189 TL fazla! Bu 8189 TL'yi BES'e atarsan %20 devlet katkısıyla anında 9826 TL olur. Ne dersin?",
+    "suggested_action": "bes_transfer"
+  },
+  "U0318": {
+    "coffee_spend": 6183,
+    "trigger_message": "Bu ay kafe/dışarıda yemeğe toplam 6183 TL harcadın – limitinden 5883 TL fazla! Bu 5883 TL'yi BES'e atarsan %20 devlet katkısıyla anında 7059 TL olur. Ne dersin?",
+    "suggested_action": "bes_transfer"
+  },
+  "U0319": {
+    "coffee_spend": 6246,
+    "trigger_message": "Bu ay kafe/dışarıda yemeğe toplam 6246 TL harcadın – limitinden 5946 TL fazla! Bu 5946 TL'yi BES'e atarsan %20 devlet katkısıyla anında 7135 TL olur. Ne dersin?",
+    "suggested_action": "bes_transfer"
+  },
+  "U0320": {
+    "coffee_spend": 4077,
+    "trigger_message": "Bu ay kafe/dışarıda yemeğe toplam 4077 TL harcadın – limitinden 3777 TL fazla! Bu 3777 TL'yi BES'e atarsan %20 devlet katkısıyla anında 4532 TL olur. Ne dersin?",
+    "suggested_action": "bes_transfer"
+  },
+  "U0321": {
+    "coffee_spend": 4817,
+    "trigger_message": "Bu ay kafe/dışarıda yemeğe toplam 4817 TL harcadın – limitinden 4517 TL fazla! Bu 4517 TL'yi BES'e atarsan %20 devlet katkısıyla anında 5420 TL olur. Ne dersin?",
+    "suggested_action": "bes_transfer"
+  },
+  "U0322": {
+    "coffee_spend": 5105,
+    "trigger_message": "Bu ay kafe/dışarıda yemeğe toplam 5105 TL harcadın – limitinden 4805 TL fazla! Bu 4805 TL'yi BES'e atarsan %20 devlet katkısıyla anında 5766 TL olur. Ne dersin?",
+    "suggested_action": "bes_transfer"
+  },
+  "U0323": {
+    "coffee_spend": 6483,
+    "trigger_message": "Bu ay kafe/dışarıda yemeğe toplam 6483 TL harcadın – limitinden 6183 TL fazla! Bu 6183 TL'yi BES'e atarsan %20 devlet katkısıyla anında 7419 TL olur. Ne dersin?",
+    "suggested_action": "bes_transfer"
+  },
+  "U0324": {
+    "coffee_spend": 6155,
+    "trigger_message": "Bu ay kafe/dışarıda yemeğe toplam 6155 TL harcadın – limitinden 5855 TL fazla! Bu 5855 TL'yi BES'e atarsan %20 devlet katkısıyla anında 7026 TL olur. Ne dersin?",
+    "suggested_action": "bes_transfer"
+  },
+  "U0325": {
+    "coffee_spend": 5738,
+    "trigger_message": "Bu ay kafe/dışarıda yemeğe toplam 5738 TL harcadın – limitinden 5438 TL fazla! Bu 5438 TL'yi BES'e atarsan %20 devlet katkısıyla anında 6525 TL olur. Ne dersin?",
+    "suggested_action": "bes_transfer"
+  },
+  "U0326": {
+    "coffee_spend": 4964,
+    "trigger_message": "Bu ay kafe/dışarıda yemeğe toplam 4964 TL harcadın – limitinden 4664 TL fazla! Bu 4664 TL'yi BES'e atarsan %20 devlet katkısıyla anında 5596 TL olur. Ne dersin?",
+    "suggested_action": "bes_transfer"
+  },
+  "U0327": {
+    "coffee_spend": 6557,
+    "trigger_message": "Bu ay kafe/dışarıda yemeğe toplam 6557 TL harcadın – limitinden 6257 TL fazla! Bu 6257 TL'yi BES'e atarsan %20 devlet katkısıyla anında 7508 TL olur. Ne dersin?",
+    "suggested_action": "bes_transfer"
+  },
+  "U0328": {
+    "coffee_spend": 5858,
+    "trigger_message": "Bu ay kafe/dışarıda yemeğe toplam 5858 TL harcadın – limitinden 5558 TL fazla! Bu 5558 TL'yi BES'e atarsan %20 devlet katkısıyla anında 6669 TL olur. Ne dersin?",
+    "suggested_action": "bes_transfer"
+  },
+  "U0329": {
+    "coffee_spend": 7967,
+    "trigger_message": "Bu ay kafe/dışarıda yemeğe toplam 7967 TL harcadın – limitinden 7667 TL fazla! Bu 7667 TL'yi BES'e atarsan %20 devlet katkısıyla anında 9200 TL olur. Ne dersin?",
+    "suggested_action": "bes_transfer"
+  },
+  "U0330": {
+    "coffee_spend": 5583,
+    "trigger_message": "Bu ay kafe/dışarıda yemeğe toplam 5583 TL harcadın – limitinden 5283 TL fazla! Bu 5283 TL'yi BES'e atarsan %20 devlet katkısıyla anında 6339 TL olur. Ne dersin?",
+    "suggested_action": "bes_transfer"
+  },
+  "U0331": {
+    "coffee_spend": 4885,
+    "trigger_message": "Bu ay kafe/dışarıda yemeğe toplam 4885 TL harcadın – limitinden 4585 TL fazla! Bu 4585 TL'yi BES'e atarsan %20 devlet katkısıyla anında 5502 TL olur. Ne dersin?",
+    "suggested_action": "bes_transfer"
+  },
+  "U0332": {
+    "coffee_spend": 9028,
+    "trigger_message": "Bu ay kafe/dışarıda yemeğe toplam 9028 TL harcadın – limitinden 8728 TL fazla! Bu 8728 TL'yi BES'e atarsan %20 devlet katkısıyla anında 10473 TL olur. Ne dersin?",
+    "suggested_action": "bes_transfer"
+  },
+  "U0333": {
+    "coffee_spend": 8814,
+    "trigger_message": "Bu ay kafe/dışarıda yemeğe toplam 8814 TL harcadın – limitinden 8514 TL fazla! Bu 8514 TL'yi BES'e atarsan %20 devlet katkısıyla anında 10216 TL olur. Ne dersin?",
+    "suggested_action": "bes_transfer"
+  },
+  "U0334": {
+    "coffee_spend": 6137,
+    "trigger_message": "Bu ay kafe/dışarıda yemeğe toplam 6137 TL harcadın – limitinden 5837 TL fazla! Bu 5837 TL'yi BES'e atarsan %20 devlet katkısıyla anında 7004 TL olur. Ne dersin?",
+    "suggested_action": "bes_transfer"
+  },
+  "U0335": {
+    "coffee_spend": 5894,
+    "trigger_message": "Bu ay kafe/dışarıda yemeğe toplam 5894 TL harcadın – limitinden 5594 TL fazla! Bu 5594 TL'yi BES'e atarsan %20 devlet katkısıyla anında 6712 TL olur. Ne dersin?",
+    "suggested_action": "bes_transfer"
+  },
+  "U0336": {
+    "coffee_spend": 4811,
+    "trigger_message": "Bu ay kafe/dışarıda yemeğe toplam 4811 TL harcadın – limitinden 4511 TL fazla! Bu 4511 TL'yi BES'e atarsan %20 devlet katkısıyla anında 5413 TL olur. Ne dersin?",
+    "suggested_action": "bes_transfer"
+  },
+  "U0337": {
+    "coffee_spend": 3609,
+    "trigger_message": "Bu ay kafe/dışarıda yemeğe toplam 3609 TL harcadın – limitinden 3309 TL fazla! Bu 3309 TL'yi BES'e atarsan %20 devlet katkısıyla anında 3970 TL olur. Ne dersin?",
+    "suggested_action": "bes_transfer"
+  },
+  "U0338": {
+    "coffee_spend": 6064,
+    "trigger_message": "Bu ay kafe/dışarıda yemeğe toplam 6064 TL harcadın – limitinden 5764 TL fazla! Bu 5764 TL'yi BES'e atarsan %20 devlet katkısıyla anında 6916 TL olur. Ne dersin?",
+    "suggested_action": "bes_transfer"
+  },
+  "U0339": {
+    "coffee_spend": 7412,
+    "trigger_message": "Bu ay kafe/dışarıda yemeğe toplam 7412 TL harcadın – limitinden 7112 TL fazla! Bu 7112 TL'yi BES'e atarsan %20 devlet katkısıyla anında 8534 TL olur. Ne dersin?",
+    "suggested_action": "bes_transfer"
+  },
+  "U0340": {
+    "coffee_spend": 7553,
+    "trigger_message": "Bu ay kafe/dışarıda yemeğe toplam 7553 TL harcadın – limitinden 7253 TL fazla! Bu 7253 TL'yi BES'e atarsan %20 devlet katkısıyla anında 8703 TL olur. Ne dersin?",
+    "suggested_action": "bes_transfer"
+  },
+  "U0341": {
+    "coffee_spend": 11409,
+    "trigger_message": "Bu ay kafe/dışarıda yemeğe toplam 11409 TL harcadın – limitinden 11109 TL fazla! Bu 11109 TL'yi BES'e atarsan %20 devlet katkısıyla anında 13330 TL olur. Ne dersin?",
+    "suggested_action": "bes_transfer"
+  },
+  "U0342": {
+    "coffee_spend": 1459,
+    "trigger_message": "Bu ay kafe/dışarıda yemeğe toplam 1459 TL harcadın – limitinden 1159 TL fazla! Bu 1159 TL'yi BES'e atarsan %20 devlet katkısıyla anında 1390 TL olur. Ne dersin?",
+    "suggested_action": "bes_transfer"
+  },
+  "U0343": {
+    "coffee_spend": 6220,
+    "trigger_message": "Bu ay kafe/dışarıda yemeğe toplam 6220 TL harcadın – limitinden 5920 TL fazla! Bu 5920 TL'yi BES'e atarsan %20 devlet katkısıyla anında 7104 TL olur. Ne dersin?",
+    "suggested_action": "bes_transfer"
+  },
+  "U0344": {
+    "coffee_spend": 7690,
+    "trigger_message": "Bu ay kafe/dışarıda yemeğe toplam 7690 TL harcadın – limitinden 7390 TL fazla! Bu 7390 TL'yi BES'e atarsan %20 devlet katkısıyla anında 8868 TL olur. Ne dersin?",
+    "suggested_action": "bes_transfer"
+  },
+  "U0345": {
+    "coffee_spend": 5804,
+    "trigger_message": "Bu ay kafe/dışarıda yemeğe toplam 5804 TL harcadın – limitinden 5504 TL fazla! Bu 5504 TL'yi BES'e atarsan %20 devlet katkısıyla anında 6604 TL olur. Ne dersin?",
+    "suggested_action": "bes_transfer"
+  },
+  "U0346": {
+    "coffee_spend": 6650,
+    "trigger_message": "Bu ay kafe/dışarıda yemeğe toplam 6650 TL harcadın – limitinden 6350 TL fazla! Bu 6350 TL'yi BES'e atarsan %20 devlet katkısıyla anında 7620 TL olur. Ne dersin?",
+    "suggested_action": "bes_transfer"
+  },
+  "U0347": {
+    "coffee_spend": 4687,
+    "trigger_message": "Bu ay kafe/dışarıda yemeğe toplam 4687 TL harcadın – limitinden 4387 TL fazla! Bu 4387 TL'yi BES'e atarsan %20 devlet katkısıyla anında 5264 TL olur. Ne dersin?",
+    "suggested_action": "bes_transfer"
+  },
+  "U0348": {
+    "coffee_spend": 3836,
+    "trigger_message": "Bu ay kafe/dışarıda yemeğe toplam 3836 TL harcadın – limitinden 3536 TL fazla! Bu 3536 TL'yi BES'e atarsan %20 devlet katkısıyla anında 4243 TL olur. Ne dersin?",
+    "suggested_action": "bes_transfer"
+  },
+  "U0349": {
+    "coffee_spend": 6356,
+    "trigger_message": "Bu ay kafe/dışarıda yemeğe toplam 6356 TL harcadın – limitinden 6056 TL fazla! Bu 6056 TL'yi BES'e atarsan %20 devlet katkısıyla anında 7267 TL olur. Ne dersin?",
+    "suggested_action": "bes_transfer"
+  },
+  "U0350": {
+    "coffee_spend": 8724,
+    "trigger_message": "Bu ay kafe/dışarıda yemeğe toplam 8724 TL harcadın – limitinden 8424 TL fazla! Bu 8424 TL'yi BES'e atarsan %20 devlet katkısıyla anında 10108 TL olur. Ne dersin?",
+    "suggested_action": "bes_transfer"
+  },
+  "U0351": {
+    "coffee_spend": 2731,
+    "trigger_message": "Bu ay kafe/dışarıda yemeğe toplam 2731 TL harcadın – limitinden 2431 TL fazla! Bu 2431 TL'yi BES'e atarsan %20 devlet katkısıyla anında 2917 TL olur. Ne dersin?",
+    "suggested_action": "bes_transfer"
+  },
+  "U0352": {
+    "coffee_spend": 2504,
+    "trigger_message": "Bu ay kafe/dışarıda yemeğe toplam 2504 TL harcadın – limitinden 2204 TL fazla! Bu 2204 TL'yi BES'e atarsan %20 devlet katkısıyla anında 2644 TL olur. Ne dersin?",
+    "suggested_action": "bes_transfer"
+  },
+  "U0353": {
+    "coffee_spend": 2819,
+    "trigger_message": "Bu ay kafe/dışarıda yemeğe toplam 2819 TL harcadın – limitinden 2519 TL fazla! Bu 2519 TL'yi BES'e atarsan %20 devlet katkısıyla anında 3022 TL olur. Ne dersin?",
+    "suggested_action": "bes_transfer"
+  },
+  "U0354": {
+    "coffee_spend": 3447,
+    "trigger_message": "Bu ay kafe/dışarıda yemeğe toplam 3447 TL harcadın – limitinden 3147 TL fazla! Bu 3147 TL'yi BES'e atarsan %20 devlet katkısıyla anında 3776 TL olur. Ne dersin?",
+    "suggested_action": "bes_transfer"
+  },
+  "U0355": {
+    "coffee_spend": 3006,
+    "trigger_message": "Bu ay kafe/dışarıda yemeğe toplam 3006 TL harcadın – limitinden 2706 TL fazla! Bu 2706 TL'yi BES'e atarsan %20 devlet katkısıyla anında 3247 TL olur. Ne dersin?",
+    "suggested_action": "bes_transfer"
+  },
+  "U0356": {
+    "coffee_spend": 3407,
+    "trigger_message": "Bu ay kafe/dışarıda yemeğe toplam 3407 TL harcadın – limitinden 3107 TL fazla! Bu 3107 TL'yi BES'e atarsan %20 devlet katkısıyla anında 3728 TL olur. Ne dersin?",
+    "suggested_action": "bes_transfer"
+  },
+  "U0357": {
+    "coffee_spend": 3862,
+    "trigger_message": "Bu ay kafe/dışarıda yemeğe toplam 3862 TL harcadın – limitinden 3562 TL fazla! Bu 3562 TL'yi BES'e atarsan %20 devlet katkısıyla anında 4274 TL olur. Ne dersin?",
+    "suggested_action": "bes_transfer"
+  },
+  "U0358": {
+    "coffee_spend": 2158,
+    "trigger_message": "Bu ay kafe/dışarıda yemeğe toplam 2158 TL harcadın – limitinden 1858 TL fazla! Bu 1858 TL'yi BES'e atarsan %20 devlet katkısıyla anında 2229 TL olur. Ne dersin?",
+    "suggested_action": "bes_transfer"
+  },
+  "U0359": {
+    "coffee_spend": 3033,
+    "trigger_message": "Bu ay kafe/dışarıda yemeğe toplam 3033 TL harcadın – limitinden 2733 TL fazla! Bu 2733 TL'yi BES'e atarsan %20 devlet katkısıyla anında 3279 TL olur. Ne dersin?",
+    "suggested_action": "bes_transfer"
+  },
+  "U0360": {
+    "coffee_spend": 3959,
+    "trigger_message": "Bu ay kafe/dışarıda yemeğe toplam 3959 TL harcadın – limitinden 3659 TL fazla! Bu 3659 TL'yi BES'e atarsan %20 devlet katkısıyla anında 4390 TL olur. Ne dersin?",
+    "suggested_action": "bes_transfer"
+  },
+  "U0361": {
+    "coffee_spend": 3607,
+    "trigger_message": "Bu ay kafe/dışarıda yemeğe toplam 3607 TL harcadın – limitinden 3307 TL fazla! Bu 3307 TL'yi BES'e atarsan %20 devlet katkısıyla anında 3968 TL olur. Ne dersin?",
+    "suggested_action": "bes_transfer"
+  },
+  "U0362": {
+    "coffee_spend": 4749,
+    "trigger_message": "Bu ay kafe/dışarıda yemeğe toplam 4749 TL harcadın – limitinden 4449 TL fazla! Bu 4449 TL'yi BES'e atarsan %20 devlet katkısıyla anında 5338 TL olur. Ne dersin?",
+    "suggested_action": "bes_transfer"
+  },
+  "U0363": {
+    "coffee_spend": 1666,
+    "trigger_message": "Bu ay kafe/dışarıda yemeğe toplam 1666 TL harcadın – limitinden 1366 TL fazla! Bu 1366 TL'yi BES'e atarsan %20 devlet katkısıyla anında 1639 TL olur. Ne dersin?",
+    "suggested_action": "bes_transfer"
+  },
+  "U0364": {
+    "coffee_spend": 2490,
+    "trigger_message": "Bu ay kafe/dışarıda yemeğe toplam 2490 TL harcadın – limitinden 2190 TL fazla! Bu 2190 TL'yi BES'e atarsan %20 devlet katkısıyla anında 2628 TL olur. Ne dersin?",
+    "suggested_action": "bes_transfer"
+  },
+  "U0365": {
+    "coffee_spend": 6002,
+    "trigger_message": "Bu ay kafe/dışarıda yemeğe toplam 6002 TL harcadın – limitinden 5702 TL fazla! Bu 5702 TL'yi BES'e atarsan %20 devlet katkısıyla anında 6842 TL olur. Ne dersin?",
+    "suggested_action": "bes_transfer"
+  },
+  "U0366": {
+    "coffee_spend": 3559,
+    "trigger_message": "Bu ay kafe/dışarıda yemeğe toplam 3559 TL harcadın – limitinden 3259 TL fazla! Bu 3259 TL'yi BES'e atarsan %20 devlet katkısıyla anında 3910 TL olur. Ne dersin?",
+    "suggested_action": "bes_transfer"
+  },
+  "U0367": {
+    "coffee_spend": 2464,
+    "trigger_message": "Bu ay kafe/dışarıda yemeğe toplam 2464 TL harcadın – limitinden 2164 TL fazla! Bu 2164 TL'yi BES'e atarsan %20 devlet katkısıyla anında 2596 TL olur. Ne dersin?",
+    "suggested_action": "bes_transfer"
+  },
+  "U0368": {
+    "coffee_spend": 2281,
+    "trigger_message": "Bu ay kafe/dışarıda yemeğe toplam 2281 TL harcadın – limitinden 1981 TL fazla! Bu 1981 TL'yi BES'e atarsan %20 devlet katkısıyla anında 2377 TL olur. Ne dersin?",
+    "suggested_action": "bes_transfer"
+  },
+  "U0369": {
+    "coffee_spend": 1999,
+    "trigger_message": "Bu ay kafe/dışarıda yemeğe toplam 1999 TL harcadın – limitinden 1699 TL fazla! Bu 1699 TL'yi BES'e atarsan %20 devlet katkısıyla anında 2038 TL olur. Ne dersin?",
+    "suggested_action": "bes_transfer"
+  },
+  "U0370": {
+    "coffee_spend": 3257,
+    "trigger_message": "Bu ay kafe/dışarıda yemeğe toplam 3257 TL harcadın – limitinden 2957 TL fazla! Bu 2957 TL'yi BES'e atarsan %20 devlet katkısıyla anında 3548 TL olur. Ne dersin?",
+    "suggested_action": "bes_transfer"
+  },
+  "U0371": {
+    "coffee_spend": 1676,
+    "trigger_message": "Bu ay kafe/dışarıda yemeğe toplam 1676 TL harcadın – limitinden 1376 TL fazla! Bu 1376 TL'yi BES'e atarsan %20 devlet katkısıyla anında 1651 TL olur. Ne dersin?",
+    "suggested_action": "bes_transfer"
+  },
+  "U0372": {
+    "coffee_spend": 3596,
+    "trigger_message": "Bu ay kafe/dışarıda yemeğe toplam 3596 TL harcadın – limitinden 3296 TL fazla! Bu 3296 TL'yi BES'e atarsan %20 devlet katkısıyla anında 3955 TL olur. Ne dersin?",
+    "suggested_action": "bes_transfer"
+  },
+  "U0373": {
+    "coffee_spend": 2447,
+    "trigger_message": "Bu ay kafe/dışarıda yemeğe toplam 2447 TL harcadın – limitinden 2147 TL fazla! Bu 2147 TL'yi BES'e atarsan %20 devlet katkısıyla anında 2576 TL olur. Ne dersin?",
+    "suggested_action": "bes_transfer"
+  },
+  "U0374": {
+    "coffee_spend": 1347,
+    "trigger_message": "Bu ay kafe/dışarıda yemeğe toplam 1347 TL harcadın – limitinden 1047 TL fazla! Bu 1047 TL'yi BES'e atarsan %20 devlet katkısıyla anında 1256 TL olur. Ne dersin?",
+    "suggested_action": "bes_transfer"
+  },
+  "U0375": {
+    "coffee_spend": 3669,
+    "trigger_message": "Bu ay kafe/dışarıda yemeğe toplam 3669 TL harcadın – limitinden 3369 TL fazla! Bu 3369 TL'yi BES'e atarsan %20 devlet katkısıyla anında 4042 TL olur. Ne dersin?",
+    "suggested_action": "bes_transfer"
+  },
+  "U0376": {
+    "coffee_spend": 5216,
+    "trigger_message": "Bu ay kafe/dışarıda yemeğe toplam 5216 TL harcadın – limitinden 4916 TL fazla! Bu 4916 TL'yi BES'e atarsan %20 devlet katkısıyla anında 5899 TL olur. Ne dersin?",
+    "suggested_action": "bes_transfer"
+  },
+  "U0377": {
+    "coffee_spend": 1782,
+    "trigger_message": "Bu ay kafe/dışarıda yemeğe toplam 1782 TL harcadın – limitinden 1482 TL fazla! Bu 1482 TL'yi BES'e atarsan %20 devlet katkısıyla anında 1778 TL olur. Ne dersin?",
+    "suggested_action": "bes_transfer"
+  },
+  "U0378": {
+    "coffee_spend": 3256,
+    "trigger_message": "Bu ay kafe/dışarıda yemeğe toplam 3256 TL harcadın – limitinden 2956 TL fazla! Bu 2956 TL'yi BES'e atarsan %20 devlet katkısıyla anında 3547 TL olur. Ne dersin?",
+    "suggested_action": "bes_transfer"
+  },
+  "U0379": {
+    "coffee_spend": 4763,
+    "trigger_message": "Bu ay kafe/dışarıda yemeğe toplam 4763 TL harcadın – limitinden 4463 TL fazla! Bu 4463 TL'yi BES'e atarsan %20 devlet katkısıyla anında 5355 TL olur. Ne dersin?",
+    "suggested_action": "bes_transfer"
+  },
+  "U0380": {
+    "coffee_spend": 2475,
+    "trigger_message": "Bu ay kafe/dışarıda yemeğe toplam 2475 TL harcadın – limitinden 2175 TL fazla! Bu 2175 TL'yi BES'e atarsan %20 devlet katkısıyla anında 2610 TL olur. Ne dersin?",
+    "suggested_action": "bes_transfer"
+  },
+  "U0381": {
+    "coffee_spend": 3200,
+    "trigger_message": "Bu ay kafe/dışarıda yemeğe toplam 3200 TL harcadın – limitinden 2900 TL fazla! Bu 2900 TL'yi BES'e atarsan %20 devlet katkısıyla anında 3480 TL olur. Ne dersin?",
+    "suggested_action": "bes_transfer"
+  },
+  "U0382": {
+    "coffee_spend": 4001,
+    "trigger_message": "Bu ay kafe/dışarıda yemeğe toplam 4001 TL harcadın – limitinden 3701 TL fazla! Bu 3701 TL'yi BES'e atarsan %20 devlet katkısıyla anında 4441 TL olur. Ne dersin?",
+    "suggested_action": "bes_transfer"
+  },
+  "U0383": {
+    "coffee_spend": 2800,
+    "trigger_message": "Bu ay kafe/dışarıda yemeğe toplam 2800 TL harcadın – limitinden 2500 TL fazla! Bu 2500 TL'yi BES'e atarsan %20 devlet katkısıyla anında 3000 TL olur. Ne dersin?",
+    "suggested_action": "bes_transfer"
+  },
+  "U0384": {
+    "coffee_spend": 3810,
+    "trigger_message": "Bu ay kafe/dışarıda yemeğe toplam 3810 TL harcadın – limitinden 3510 TL fazla! Bu 3510 TL'yi BES'e atarsan %20 devlet katkısıyla anında 4212 TL olur. Ne dersin?",
+    "suggested_action": "bes_transfer"
+  },
+  "U0385": {
+    "coffee_spend": 4170,
+    "trigger_message": "Bu ay kafe/dışarıda yemeğe toplam 4170 TL harcadın – limitinden 3870 TL fazla! Bu 3870 TL'yi BES'e atarsan %20 devlet katkısıyla anında 4644 TL olur. Ne dersin?",
+    "suggested_action": "bes_transfer"
+  },
+  "U0386": {
+    "coffee_spend": 3205,
+    "trigger_message": "Bu ay kafe/dışarıda yemeğe toplam 3205 TL harcadın – limitinden 2905 TL fazla! Bu 2905 TL'yi BES'e atarsan %20 devlet katkısıyla anında 3486 TL olur. Ne dersin?",
+    "suggested_action": "bes_transfer"
+  },
+  "U0387": {
+    "coffee_spend": 4246,
+    "trigger_message": "Bu ay kafe/dışarıda yemeğe toplam 4246 TL harcadın – limitinden 3946 TL fazla! Bu 3946 TL'yi BES'e atarsan %20 devlet katkısıyla anında 4735 TL olur. Ne dersin?",
+    "suggested_action": "bes_transfer"
+  },
+  "U0388": {
+    "coffee_spend": 6257,
+    "trigger_message": "Bu ay kafe/dışarıda yemeğe toplam 6257 TL harcadın – limitinden 5957 TL fazla! Bu 5957 TL'yi BES'e atarsan %20 devlet katkısıyla anında 7148 TL olur. Ne dersin?",
+    "suggested_action": "bes_transfer"
+  },
+  "U0389": {
+    "coffee_spend": 6435,
+    "trigger_message": "Bu ay kafe/dışarıda yemeğe toplam 6435 TL harcadın – limitinden 6135 TL fazla! Bu 6135 TL'yi BES'e atarsan %20 devlet katkısıyla anında 7362 TL olur. Ne dersin?",
+    "suggested_action": "bes_transfer"
+  },
+  "U0390": {
+    "coffee_spend": 2652,
+    "trigger_message": "Bu ay kafe/dışarıda yemeğe toplam 2652 TL harcadın – limitinden 2352 TL fazla! Bu 2352 TL'yi BES'e atarsan %20 devlet katkısıyla anında 2822 TL olur. Ne dersin?",
+    "suggested_action": "bes_transfer"
+  },
+  "U0391": {
+    "coffee_spend": 3935,
+    "trigger_message": "Bu ay kafe/dışarıda yemeğe toplam 3935 TL harcadın – limitinden 3635 TL fazla! Bu 3635 TL'yi BES'e atarsan %20 devlet katkısıyla anında 4362 TL olur. Ne dersin?",
+    "suggested_action": "bes_transfer"
+  },
+  "U0392": {
+    "coffee_spend": 2094,
+    "trigger_message": "Bu ay kafe/dışarıda yemeğe toplam 2094 TL harcadın – limitinden 1794 TL fazla! Bu 1794 TL'yi BES'e atarsan %20 devlet katkısıyla anında 2152 TL olur. Ne dersin?",
+    "suggested_action": "bes_transfer"
+  },
+  "U0393": {
+    "coffee_spend": 4314,
+    "trigger_message": "Bu ay kafe/dışarıda yemeğe toplam 4314 TL harcadın – limitinden 4014 TL fazla! Bu 4014 TL'yi BES'e atarsan %20 devlet katkısıyla anında 4816 TL olur. Ne dersin?",
+    "suggested_action": "bes_transfer"
+  },
+  "U0394": {
+    "coffee_spend": 2518,
+    "trigger_message": "Bu ay kafe/dışarıda yemeğe toplam 2518 TL harcadın – limitinden 2218 TL fazla! Bu 2218 TL'yi BES'e atarsan %20 devlet katkısıyla anında 2661 TL olur. Ne dersin?",
+    "suggested_action": "bes_transfer"
+  },
+  "U0395": {
+    "coffee_spend": 1470,
+    "trigger_message": "Bu ay kafe/dışarıda yemeğe toplam 1470 TL harcadın – limitinden 1170 TL fazla! Bu 1170 TL'yi BES'e atarsan %20 devlet katkısıyla anında 1404 TL olur. Ne dersin?",
+    "suggested_action": "bes_transfer"
+  },
+  "U0396": {
+    "coffee_spend": 3041,
+    "trigger_message": "Bu ay kafe/dışarıda yemeğe toplam 3041 TL harcadın – limitinden 2741 TL fazla! Bu 2741 TL'yi BES'e atarsan %20 devlet katkısıyla anında 3289 TL olur. Ne dersin?",
+    "suggested_action": "bes_transfer"
+  },
+  "U0397": {
+    "coffee_spend": 3198,
+    "trigger_message": "Bu ay kafe/dışarıda yemeğe toplam 3198 TL harcadın – limitinden 2898 TL fazla! Bu 2898 TL'yi BES'e atarsan %20 devlet katkısıyla anında 3477 TL olur. Ne dersin?",
+    "suggested_action": "bes_transfer"
+  },
+  "U0398": {
+    "coffee_spend": 2966,
+    "trigger_message": "Bu ay kafe/dışarıda yemeğe toplam 2966 TL harcadın – limitinden 2666 TL fazla! Bu 2666 TL'yi BES'e atarsan %20 devlet katkısıyla anında 3199 TL olur. Ne dersin?",
+    "suggested_action": "bes_transfer"
+  },
+  "U0399": {
+    "coffee_spend": 3592,
+    "trigger_message": "Bu ay kafe/dışarıda yemeğe toplam 3592 TL harcadın – limitinden 3292 TL fazla! Bu 3292 TL'yi BES'e atarsan %20 devlet katkısıyla anında 3950 TL olur. Ne dersin?",
+    "suggested_action": "bes_transfer"
+  },
+  "U0400": {
+    "coffee_spend": 2905,
+    "trigger_message": "Bu ay kafe/dışarıda yemeğe toplam 2905 TL harcadın – limitinden 2605 TL fazla! Bu 2605 TL'yi BES'e atarsan %20 devlet katkısıyla anında 3126 TL olur. Ne dersin?",
+    "suggested_action": "bes_transfer"
+  },
+  "U0401": {
+    "coffee_spend": 2345,
+    "trigger_message": "Bu ay kafe/dışarıda yemeğe toplam 2345 TL harcadın – limitinden 2045 TL fazla! Bu 2045 TL'yi BES'e atarsan %20 devlet katkısıyla anında 2454 TL olur. Ne dersin?",
+    "suggested_action": "bes_transfer"
+  },
+  "U0402": {
+    "coffee_spend": 3585,
+    "trigger_message": "Bu ay kafe/dışarıda yemeğe toplam 3585 TL harcadın – limitinden 3285 TL fazla! Bu 3285 TL'yi BES'e atarsan %20 devlet katkısıyla anında 3942 TL olur. Ne dersin?",
+    "suggested_action": "bes_transfer"
+  },
+  "U0403": {
+    "coffee_spend": 2831,
+    "trigger_message": "Bu ay kafe/dışarıda yemeğe toplam 2831 TL harcadın – limitinden 2531 TL fazla! Bu 2531 TL'yi BES'e atarsan %20 devlet katkısıyla anında 3037 TL olur. Ne dersin?",
+    "suggested_action": "bes_transfer"
+  },
+  "U0404": {
+    "coffee_spend": 3102,
+    "trigger_message": "Bu ay kafe/dışarıda yemeğe toplam 3102 TL harcadın – limitinden 2802 TL fazla! Bu 2802 TL'yi BES'e atarsan %20 devlet katkısıyla anında 3362 TL olur. Ne dersin?",
+    "suggested_action": "bes_transfer"
+  },
+  "U0405": {
+    "coffee_spend": 3892,
+    "trigger_message": "Bu ay kafe/dışarıda yemeğe toplam 3892 TL harcadın – limitinden 3592 TL fazla! Bu 3592 TL'yi BES'e atarsan %20 devlet katkısıyla anında 4310 TL olur. Ne dersin?",
+    "suggested_action": "bes_transfer"
+  },
+  "U0406": {
+    "coffee_spend": 4005,
+    "trigger_message": "Bu ay kafe/dışarıda yemeğe toplam 4005 TL harcadın – limitinden 3705 TL fazla! Bu 3705 TL'yi BES'e atarsan %20 devlet katkısıyla anında 4446 TL olur. Ne dersin?",
+    "suggested_action": "bes_transfer"
+  },
+  "U0407": {
+    "coffee_spend": 2022,
+    "trigger_message": "Bu ay kafe/dışarıda yemeğe toplam 2022 TL harcadın – limitinden 1722 TL fazla! Bu 1722 TL'yi BES'e atarsan %20 devlet katkısıyla anında 2066 TL olur. Ne dersin?",
+    "suggested_action": "bes_transfer"
+  },
+  "U0408": {
+    "coffee_spend": 2470,
+    "trigger_message": "Bu ay kafe/dışarıda yemeğe toplam 2470 TL harcadın – limitinden 2170 TL fazla! Bu 2170 TL'yi BES'e atarsan %20 devlet katkısıyla anında 2604 TL olur. Ne dersin?",
+    "suggested_action": "bes_transfer"
+  },
+  "U0409": {
+    "coffee_spend": 2343,
+    "trigger_message": "Bu ay kafe/dışarıda yemeğe toplam 2343 TL harcadın – limitinden 2043 TL fazla! Bu 2043 TL'yi BES'e atarsan %20 devlet katkısıyla anında 2451 TL olur. Ne dersin?",
+    "suggested_action": "bes_transfer"
+  },
+  "U0410": {
+    "coffee_spend": 2552,
+    "trigger_message": "Bu ay kafe/dışarıda yemeğe toplam 2552 TL harcadın – limitinden 2252 TL fazla! Bu 2252 TL'yi BES'e atarsan %20 devlet katkısıyla anında 2702 TL olur. Ne dersin?",
+    "suggested_action": "bes_transfer"
+  },
+  "U0411": {
+    "coffee_spend": 3325,
+    "trigger_message": "Bu ay kafe/dışarıda yemeğe toplam 3325 TL harcadın – limitinden 3025 TL fazla! Bu 3025 TL'yi BES'e atarsan %20 devlet katkısıyla anında 3630 TL olur. Ne dersin?",
+    "suggested_action": "bes_transfer"
+  },
+  "U0412": {
+    "coffee_spend": 3246,
+    "trigger_message": "Bu ay kafe/dışarıda yemeğe toplam 3246 TL harcadın – limitinden 2946 TL fazla! Bu 2946 TL'yi BES'e atarsan %20 devlet katkısıyla anında 3535 TL olur. Ne dersin?",
+    "suggested_action": "bes_transfer"
+  },
+  "U0413": {
+    "coffee_spend": 4100,
+    "trigger_message": "Bu ay kafe/dışarıda yemeğe toplam 4100 TL harcadın – limitinden 3800 TL fazla! Bu 3800 TL'yi BES'e atarsan %20 devlet katkısıyla anında 4560 TL olur. Ne dersin?",
+    "suggested_action": "bes_transfer"
+  },
+  "U0414": {
+    "coffee_spend": 4695,
+    "trigger_message": "Bu ay kafe/dışarıda yemeğe toplam 4695 TL harcadın – limitinden 4395 TL fazla! Bu 4395 TL'yi BES'e atarsan %20 devlet katkısıyla anında 5274 TL olur. Ne dersin?",
+    "suggested_action": "bes_transfer"
+  },
+  "U0415": {
+    "coffee_spend": 566,
+    "trigger_message": "Bu ay kafe/dışarıda yemeğe toplam 566 TL harcadın – limitinden 266 TL fazla! Bu 266 TL'yi BES'e atarsan %20 devlet katkısıyla anında 319 TL olur. Ne dersin?",
+    "suggested_action": "bes_transfer"
+  },
+  "U0416": {
+    "coffee_spend": 3283,
+    "trigger_message": "Bu ay kafe/dışarıda yemeğe toplam 3283 TL harcadın – limitinden 2983 TL fazla! Bu 2983 TL'yi BES'e atarsan %20 devlet katkısıyla anında 3579 TL olur. Ne dersin?",
+    "suggested_action": "bes_transfer"
+  },
+  "U0417": {
+    "coffee_spend": 3062,
+    "trigger_message": "Bu ay kafe/dışarıda yemeğe toplam 3062 TL harcadın – limitinden 2762 TL fazla! Bu 2762 TL'yi BES'e atarsan %20 devlet katkısıyla anında 3314 TL olur. Ne dersin?",
+    "suggested_action": "bes_transfer"
+  },
+  "U0418": {
+    "coffee_spend": 2967,
+    "trigger_message": "Bu ay kafe/dışarıda yemeğe toplam 2967 TL harcadın – limitinden 2667 TL fazla! Bu 2667 TL'yi BES'e atarsan %20 devlet katkısıyla anında 3200 TL olur. Ne dersin?",
+    "suggested_action": "bes_transfer"
+  },
+  "U0419": {
+    "coffee_spend": 2857,
+    "trigger_message": "Bu ay kafe/dışarıda yemeğe toplam 2857 TL harcadın – limitinden 2557 TL fazla! Bu 2557 TL'yi BES'e atarsan %20 devlet katkısıyla anında 3068 TL olur. Ne dersin?",
+    "suggested_action": "bes_transfer"
+  },
+  "U0420": {
+    "coffee_spend": 4443,
+    "trigger_message": "Bu ay kafe/dışarıda yemeğe toplam 4443 TL harcadın – limitinden 4143 TL fazla! Bu 4143 TL'yi BES'e atarsan %20 devlet katkısıyla anında 4971 TL olur. Ne dersin?",
+    "suggested_action": "bes_transfer"
+  },
+  "U0421": {
+    "coffee_spend": 3688,
+    "trigger_message": "Bu ay kafe/dışarıda yemeğe toplam 3688 TL harcadın – limitinden 3388 TL fazla! Bu 3388 TL'yi BES'e atarsan %20 devlet katkısıyla anında 4065 TL olur. Ne dersin?",
+    "suggested_action": "bes_transfer"
+  },
+  "U0422": {
+    "coffee_spend": 2070,
+    "trigger_message": "Bu ay kafe/dışarıda yemeğe toplam 2070 TL harcadın – limitinden 1770 TL fazla! Bu 1770 TL'yi BES'e atarsan %20 devlet katkısıyla anında 2124 TL olur. Ne dersin?",
+    "suggested_action": "bes_transfer"
+  },
+  "U0423": {
+    "coffee_spend": 1433,
+    "trigger_message": "Bu ay kafe/dışarıda yemeğe toplam 1433 TL harcadın – limitinden 1133 TL fazla! Bu 1133 TL'yi BES'e atarsan %20 devlet katkısıyla anında 1359 TL olur. Ne dersin?",
+    "suggested_action": "bes_transfer"
+  },
+  "U0424": {
+    "coffee_spend": 3292,
+    "trigger_message": "Bu ay kafe/dışarıda yemeğe toplam 3292 TL harcadın – limitinden 2992 TL fazla! Bu 2992 TL'yi BES'e atarsan %20 devlet katkısıyla anında 3590 TL olur. Ne dersin?",
+    "suggested_action": "bes_transfer"
+  },
+  "U0425": {
+    "coffee_spend": 4620,
+    "trigger_message": "Bu ay kafe/dışarıda yemeğe toplam 4620 TL harcadın – limitinden 4320 TL fazla! Bu 4320 TL'yi BES'e atarsan %20 devlet katkısıyla anında 5184 TL olur. Ne dersin?",
+    "suggested_action": "bes_transfer"
+  },
+  "U0426": {
+    "coffee_spend": 6967,
+    "trigger_message": "Bu ay kafe/dışarıda yemeğe toplam 6967 TL harcadın – limitinden 6667 TL fazla! Bu 6667 TL'yi BES'e atarsan %20 devlet katkısıyla anında 8000 TL olur. Ne dersin?",
+    "suggested_action": "bes_transfer"
+  },
+  "U0427": {
+    "coffee_spend": 4058,
+    "trigger_message": "Bu ay kafe/dışarıda yemeğe toplam 4058 TL harcadın – limitinden 3758 TL fazla! Bu 3758 TL'yi BES'e atarsan %20 devlet katkısıyla anında 4509 TL olur. Ne dersin?",
+    "suggested_action": "bes_transfer"
+  },
+  "U0428": {
+    "coffee_spend": 6774,
+    "trigger_message": "Bu ay kafe/dışarıda yemeğe toplam 6774 TL harcadın – limitinden 6474 TL fazla! Bu 6474 TL'yi BES'e atarsan %20 devlet katkısıyla anında 7768 TL olur. Ne dersin?",
+    "suggested_action": "bes_transfer"
+  },
+  "U0429": {
+    "coffee_spend": 10220,
+    "trigger_message": "Bu ay kafe/dışarıda yemeğe toplam 10220 TL harcadın – limitinden 9920 TL fazla! Bu 9920 TL'yi BES'e atarsan %20 devlet katkısıyla anında 11904 TL olur. Ne dersin?",
+    "suggested_action": "bes_transfer"
+  },
+  "U0430": {
+    "coffee_spend": 4719,
+    "trigger_message": "Bu ay kafe/dışarıda yemeğe toplam 4719 TL harcadın – limitinden 4419 TL fazla! Bu 4419 TL'yi BES'e atarsan %20 devlet katkısıyla anında 5302 TL olur. Ne dersin?",
+    "suggested_action": "bes_transfer"
+  },
+  "U0431": {
+    "coffee_spend": 7954,
+    "trigger_message": "Bu ay kafe/dışarıda yemeğe toplam 7954 TL harcadın – limitinden 7654 TL fazla! Bu 7654 TL'yi BES'e atarsan %20 devlet katkısıyla anında 9184 TL olur. Ne dersin?",
+    "suggested_action": "bes_transfer"
+  },
+  "U0432": {
+    "coffee_spend": 5819,
+    "trigger_message": "Bu ay kafe/dışarıda yemeğe toplam 5819 TL harcadın – limitinden 5519 TL fazla! Bu 5519 TL'yi BES'e atarsan %20 devlet katkısıyla anında 6622 TL olur. Ne dersin?",
+    "suggested_action": "bes_transfer"
+  },
+  "U0433": {
+    "coffee_spend": 7097,
+    "trigger_message": "Bu ay kafe/dışarıda yemeğe toplam 7097 TL harcadın – limitinden 6797 TL fazla! Bu 6797 TL'yi BES'e atarsan %20 devlet katkısıyla anında 8156 TL olur. Ne dersin?",
+    "suggested_action": "bes_transfer"
+  },
+  "U0434": {
+    "coffee_spend": 3611,
+    "trigger_message": "Bu ay kafe/dışarıda yemeğe toplam 3611 TL harcadın – limitinden 3311 TL fazla! Bu 3311 TL'yi BES'e atarsan %20 devlet katkısıyla anında 3973 TL olur. Ne dersin?",
+    "suggested_action": "bes_transfer"
+  },
+  "U0435": {
+    "coffee_spend": 7149,
+    "trigger_message": "Bu ay kafe/dışarıda yemeğe toplam 7149 TL harcadın – limitinden 6849 TL fazla! Bu 6849 TL'yi BES'e atarsan %20 devlet katkısıyla anında 8218 TL olur. Ne dersin?",
+    "suggested_action": "bes_transfer"
+  },
+  "U0436": {
+    "coffee_spend": 3379,
+    "trigger_message": "Bu ay kafe/dışarıda yemeğe toplam 3379 TL harcadın – limitinden 3079 TL fazla! Bu 3079 TL'yi BES'e atarsan %20 devlet katkısıyla anında 3694 TL olur. Ne dersin?",
+    "suggested_action": "bes_transfer"
+  },
+  "U0437": {
+    "coffee_spend": 5748,
+    "trigger_message": "Bu ay kafe/dışarıda yemeğe toplam 5748 TL harcadın – limitinden 5448 TL fazla! Bu 5448 TL'yi BES'e atarsan %20 devlet katkısıyla anında 6537 TL olur. Ne dersin?",
+    "suggested_action": "bes_transfer"
+  },
+  "U0438": {
+    "coffee_spend": 6972,
+    "trigger_message": "Bu ay kafe/dışarıda yemeğe toplam 6972 TL harcadın – limitinden 6672 TL fazla! Bu 6672 TL'yi BES'e atarsan %20 devlet katkısıyla anında 8006 TL olur. Ne dersin?",
+    "suggested_action": "bes_transfer"
+  },
+  "U0439": {
+    "coffee_spend": 3730,
+    "trigger_message": "Bu ay kafe/dışarıda yemeğe toplam 3730 TL harcadın – limitinden 3430 TL fazla! Bu 3430 TL'yi BES'e atarsan %20 devlet katkısıyla anında 4116 TL olur. Ne dersin?",
+    "suggested_action": "bes_transfer"
+  },
+  "U0440": {
+    "coffee_spend": 4910,
+    "trigger_message": "Bu ay kafe/dışarıda yemeğe toplam 4910 TL harcadın – limitinden 4610 TL fazla! Bu 4610 TL'yi BES'e atarsan %20 devlet katkısıyla anında 5532 TL olur. Ne dersin?",
+    "suggested_action": "bes_transfer"
+  },
+  "U0441": {
+    "coffee_spend": 6226,
+    "trigger_message": "Bu ay kafe/dışarıda yemeğe toplam 6226 TL harcadın – limitinden 5926 TL fazla! Bu 5926 TL'yi BES'e atarsan %20 devlet katkısıyla anında 7111 TL olur. Ne dersin?",
+    "suggested_action": "bes_transfer"
+  },
+  "U0442": {
+    "coffee_spend": 6189,
+    "trigger_message": "Bu ay kafe/dışarıda yemeğe toplam 6189 TL harcadın – limitinden 5889 TL fazla! Bu 5889 TL'yi BES'e atarsan %20 devlet katkısıyla anında 7066 TL olur. Ne dersin?",
+    "suggested_action": "bes_transfer"
+  },
+  "U0443": {
+    "coffee_spend": 4803,
+    "trigger_message": "Bu ay kafe/dışarıda yemeğe toplam 4803 TL harcadın – limitinden 4503 TL fazla! Bu 4503 TL'yi BES'e atarsan %20 devlet katkısıyla anında 5403 TL olur. Ne dersin?",
+    "suggested_action": "bes_transfer"
+  },
+  "U0444": {
+    "coffee_spend": 5058,
+    "trigger_message": "Bu ay kafe/dışarıda yemeğe toplam 5058 TL harcadın – limitinden 4758 TL fazla! Bu 4758 TL'yi BES'e atarsan %20 devlet katkısıyla anında 5709 TL olur. Ne dersin?",
+    "suggested_action": "bes_transfer"
+  },
+  "U0445": {
+    "coffee_spend": 2940,
+    "trigger_message": "Bu ay kafe/dışarıda yemeğe toplam 2940 TL harcadın – limitinden 2640 TL fazla! Bu 2640 TL'yi BES'e atarsan %20 devlet katkısıyla anında 3168 TL olur. Ne dersin?",
+    "suggested_action": "bes_transfer"
+  },
+  "U0446": {
+    "coffee_spend": 3487,
+    "trigger_message": "Bu ay kafe/dışarıda yemeğe toplam 3487 TL harcadın – limitinden 3187 TL fazla! Bu 3187 TL'yi BES'e atarsan %20 devlet katkısıyla anında 3824 TL olur. Ne dersin?",
+    "suggested_action": "bes_transfer"
+  },
+  "U0447": {
+    "coffee_spend": 4680,
+    "trigger_message": "Bu ay kafe/dışarıda yemeğe toplam 4680 TL harcadın – limitinden 4380 TL fazla! Bu 4380 TL'yi BES'e atarsan %20 devlet katkısıyla anında 5256 TL olur. Ne dersin?",
+    "suggested_action": "bes_transfer"
+  },
+  "U0448": {
+    "coffee_spend": 4161,
+    "trigger_message": "Bu ay kafe/dışarıda yemeğe toplam 4161 TL harcadın – limitinden 3861 TL fazla! Bu 3861 TL'yi BES'e atarsan %20 devlet katkısıyla anında 4633 TL olur. Ne dersin?",
+    "suggested_action": "bes_transfer"
+  },
+  "U0449": {
+    "coffee_spend": 3332,
+    "trigger_message": "Bu ay kafe/dışarıda yemeğe toplam 3332 TL harcadın – limitinden 3032 TL fazla! Bu 3032 TL'yi BES'e atarsan %20 devlet katkısıyla anında 3638 TL olur. Ne dersin?",
+    "suggested_action": "bes_transfer"
+  },
+  "U0450": {
+    "coffee_spend": 5475,
+    "trigger_message": "Bu ay kafe/dışarıda yemeğe toplam 5475 TL harcadın – limitinden 5175 TL fazla! Bu 5175 TL'yi BES'e atarsan %20 devlet katkısıyla anında 6210 TL olur. Ne dersin?",
+    "suggested_action": "bes_transfer"
+  },
+  "U0451": {
+    "coffee_spend": 6283,
+    "trigger_message": "Bu ay kafe/dışarıda yemeğe toplam 6283 TL harcadın – limitinden 5983 TL fazla! Bu 5983 TL'yi BES'e atarsan %20 devlet katkısıyla anında 7179 TL olur. Ne dersin?",
+    "suggested_action": "bes_transfer"
+  },
+  "U0452": {
+    "coffee_spend": 6333,
+    "trigger_message": "Bu ay kafe/dışarıda yemeğe toplam 6333 TL harcadın – limitinden 6033 TL fazla! Bu 6033 TL'yi BES'e atarsan %20 devlet katkısıyla anında 7239 TL olur. Ne dersin?",
+    "suggested_action": "bes_transfer"
+  },
+  "U0453": {
+    "coffee_spend": 5042,
+    "trigger_message": "Bu ay kafe/dışarıda yemeğe toplam 5042 TL harcadın – limitinden 4742 TL fazla! Bu 4742 TL'yi BES'e atarsan %20 devlet katkısıyla anında 5690 TL olur. Ne dersin?",
+    "suggested_action": "bes_transfer"
+  },
+  "U0454": {
+    "coffee_spend": 8700,
+    "trigger_message": "Bu ay kafe/dışarıda yemeğe toplam 8700 TL harcadın – limitinden 8400 TL fazla! Bu 8400 TL'yi BES'e atarsan %20 devlet katkısıyla anında 10080 TL olur. Ne dersin?",
+    "suggested_action": "bes_transfer"
+  },
+  "U0455": {
+    "coffee_spend": 6193,
+    "trigger_message": "Bu ay kafe/dışarıda yemeğe toplam 6193 TL harcadın – limitinden 5893 TL fazla! Bu 5893 TL'yi BES'e atarsan %20 devlet katkısıyla anında 7071 TL olur. Ne dersin?",
+    "suggested_action": "bes_transfer"
+  },
+  "U0456": {
+    "coffee_spend": 4951,
+    "trigger_message": "Bu ay kafe/dışarıda yemeğe toplam 4951 TL harcadın – limitinden 4651 TL fazla! Bu 4651 TL'yi BES'e atarsan %20 devlet katkısıyla anında 5581 TL olur. Ne dersin?",
+    "suggested_action": "bes_transfer"
+  },
+  "U0457": {
+    "coffee_spend": 6247,
+    "trigger_message": "Bu ay kafe/dışarıda yemeğe toplam 6247 TL harcadın – limitinden 5947 TL fazla! Bu 5947 TL'yi BES'e atarsan %20 devlet katkısıyla anında 7136 TL olur. Ne dersin?",
+    "suggested_action": "bes_transfer"
+  },
+  "U0458": {
+    "coffee_spend": 4983,
+    "trigger_message": "Bu ay kafe/dışarıda yemeğe toplam 4983 TL harcadın – limitinden 4683 TL fazla! Bu 4683 TL'yi BES'e atarsan %20 devlet katkısıyla anında 5619 TL olur. Ne dersin?",
+    "suggested_action": "bes_transfer"
+  },
+  "U0459": {
+    "coffee_spend": 4789,
+    "trigger_message": "Bu ay kafe/dışarıda yemeğe toplam 4789 TL harcadın – limitinden 4489 TL fazla! Bu 4489 TL'yi BES'e atarsan %20 devlet katkısıyla anında 5386 TL olur. Ne dersin?",
+    "suggested_action": "bes_transfer"
+  },
+  "U0460": {
+    "coffee_spend": 5521,
+    "trigger_message": "Bu ay kafe/dışarıda yemeğe toplam 5521 TL harcadın – limitinden 5221 TL fazla! Bu 5221 TL'yi BES'e atarsan %20 devlet katkısıyla anında 6265 TL olur. Ne dersin?",
+    "suggested_action": "bes_transfer"
+  },
+  "U0461": {
+    "coffee_spend": 5517,
+    "trigger_message": "Bu ay kafe/dışarıda yemeğe toplam 5517 TL harcadın – limitinden 5217 TL fazla! Bu 5217 TL'yi BES'e atarsan %20 devlet katkısıyla anında 6260 TL olur. Ne dersin?",
+    "suggested_action": "bes_transfer"
+  },
+  "U0462": {
+    "coffee_spend": 7334,
+    "trigger_message": "Bu ay kafe/dışarıda yemeğe toplam 7334 TL harcadın – limitinden 7034 TL fazla! Bu 7034 TL'yi BES'e atarsan %20 devlet katkısıyla anında 8440 TL olur. Ne dersin?",
+    "suggested_action": "bes_transfer"
+  },
+  "U0463": {
+    "coffee_spend": 4570,
+    "trigger_message": "Bu ay kafe/dışarıda yemeğe toplam 4570 TL harcadın – limitinden 4270 TL fazla! Bu 4270 TL'yi BES'e atarsan %20 devlet katkısıyla anında 5124 TL olur. Ne dersin?",
+    "suggested_action": "bes_transfer"
+  },
+  "U0464": {
+    "coffee_spend": 5595,
+    "trigger_message": "Bu ay kafe/dışarıda yemeğe toplam 5595 TL harcadın – limitinden 5295 TL fazla! Bu 5295 TL'yi BES'e atarsan %20 devlet katkısıyla anında 6354 TL olur. Ne dersin?",
+    "suggested_action": "bes_transfer"
+  },
+  "U0465": {
+    "coffee_spend": 5861,
+    "trigger_message": "Bu ay kafe/dışarıda yemeğe toplam 5861 TL harcadın – limitinden 5561 TL fazla! Bu 5561 TL'yi BES'e atarsan %20 devlet katkısıyla anında 6673 TL olur. Ne dersin?",
+    "suggested_action": "bes_transfer"
+  },
+  "U0466": {
+    "coffee_spend": 4664,
+    "trigger_message": "Bu ay kafe/dışarıda yemeğe toplam 4664 TL harcadın – limitinden 4364 TL fazla! Bu 4364 TL'yi BES'e atarsan %20 devlet katkısıyla anında 5236 TL olur. Ne dersin?",
+    "suggested_action": "bes_transfer"
+  },
+  "U0467": {
+    "coffee_spend": 7421,
+    "trigger_message": "Bu ay kafe/dışarıda yemeğe toplam 7421 TL harcadın – limitinden 7121 TL fazla! Bu 7121 TL'yi BES'e atarsan %20 devlet katkısıyla anında 8545 TL olur. Ne dersin?",
+    "suggested_action": "bes_transfer"
+  },
+  "U0468": {
+    "coffee_spend": 4535,
+    "trigger_message": "Bu ay kafe/dışarıda yemeğe toplam 4535 TL harcadın – limitinden 4235 TL fazla! Bu 4235 TL'yi BES'e atarsan %20 devlet katkısıyla anında 5082 TL olur. Ne dersin?",
+    "suggested_action": "bes_transfer"
+  },
+  "U0469": {
+    "coffee_spend": 5262,
+    "trigger_message": "Bu ay kafe/dışarıda yemeğe toplam 5262 TL harcadın – limitinden 4962 TL fazla! Bu 4962 TL'yi BES'e atarsan %20 devlet katkısıyla anında 5954 TL olur. Ne dersin?",
+    "suggested_action": "bes_transfer"
+  },
+  "U0470": {
+    "coffee_spend": 4382,
+    "trigger_message": "Bu ay kafe/dışarıda yemeğe toplam 4382 TL harcadın – limitinden 4082 TL fazla! Bu 4082 TL'yi BES'e atarsan %20 devlet katkısıyla anında 4898 TL olur. Ne dersin?",
+    "suggested_action": "bes_transfer"
+  },
+  "U0471": {
+    "coffee_spend": 6172,
+    "trigger_message": "Bu ay kafe/dışarıda yemeğe toplam 6172 TL harcadın – limitinden 5872 TL fazla! Bu 5872 TL'yi BES'e atarsan %20 devlet katkısıyla anında 7046 TL olur. Ne dersin?",
+    "suggested_action": "bes_transfer"
+  },
+  "U0472": {
+    "coffee_spend": 6665,
+    "trigger_message": "Bu ay kafe/dışarıda yemeğe toplam 6665 TL harcadın – limitinden 6365 TL fazla! Bu 6365 TL'yi BES'e atarsan %20 devlet katkısıyla anında 7638 TL olur. Ne dersin?",
+    "suggested_action": "bes_transfer"
+  },
+  "U0473": {
+    "coffee_spend": 6600,
+    "trigger_message": "Bu ay kafe/dışarıda yemeğe toplam 6600 TL harcadın – limitinden 6300 TL fazla! Bu 6300 TL'yi BES'e atarsan %20 devlet katkısıyla anında 7560 TL olur. Ne dersin?",
+    "suggested_action": "bes_transfer"
+  },
+  "U0474": {
+    "coffee_spend": 8226,
+    "trigger_message": "Bu ay kafe/dışarıda yemeğe toplam 8226 TL harcadın – limitinden 7926 TL fazla! Bu 7926 TL'yi BES'e atarsan %20 devlet katkısıyla anında 9511 TL olur. Ne dersin?",
+    "suggested_action": "bes_transfer"
+  },
+  "U0475": {
+    "coffee_spend": 6340,
+    "trigger_message": "Bu ay kafe/dışarıda yemeğe toplam 6340 TL harcadın – limitinden 6040 TL fazla! Bu 6040 TL'yi BES'e atarsan %20 devlet katkısıyla anında 7248 TL olur. Ne dersin?",
+    "suggested_action": "bes_transfer"
+  },
+  "U0476": {
+    "coffee_spend": 5799,
+    "trigger_message": "Bu ay kafe/dışarıda yemeğe toplam 5799 TL harcadın – limitinden 5499 TL fazla! Bu 5499 TL'yi BES'e atarsan %20 devlet katkısıyla anında 6598 TL olur. Ne dersin?",
+    "suggested_action": "bes_transfer"
+  },
+  "U0477": {
+    "coffee_spend": 5340,
+    "trigger_message": "Bu ay kafe/dışarıda yemeğe toplam 5340 TL harcadın – limitinden 5040 TL fazla! Bu 5040 TL'yi BES'e atarsan %20 devlet katkısıyla anında 6048 TL olur. Ne dersin?",
+    "suggested_action": "bes_transfer"
+  },
+  "U0478": {
+    "coffee_spend": 6915,
+    "trigger_message": "Bu ay kafe/dışarıda yemeğe toplam 6915 TL harcadın – limitinden 6615 TL fazla! Bu 6615 TL'yi BES'e atarsan %20 devlet katkısıyla anında 7938 TL olur. Ne dersin?",
+    "suggested_action": "bes_transfer"
+  },
+  "U0479": {
+    "coffee_spend": 4779,
+    "trigger_message": "Bu ay kafe/dışarıda yemeğe toplam 4779 TL harcadın – limitinden 4479 TL fazla! Bu 4479 TL'yi BES'e atarsan %20 devlet katkısıyla anında 5374 TL olur. Ne dersin?",
+    "suggested_action": "bes_transfer"
+  },
+  "U0480": {
+    "coffee_spend": 6298,
+    "trigger_message": "Bu ay kafe/dışarıda yemeğe toplam 6298 TL harcadın – limitinden 5998 TL fazla! Bu 5998 TL'yi BES'e atarsan %20 devlet katkısıyla anında 7197 TL olur. Ne dersin?",
+    "suggested_action": "bes_transfer"
+  },
+  "U0481": {
+    "coffee_spend": 5471,
+    "trigger_message": "Bu ay kafe/dışarıda yemeğe toplam 5471 TL harcadın – limitinden 5171 TL fazla! Bu 5171 TL'yi BES'e atarsan %20 devlet katkısıyla anında 6205 TL olur. Ne dersin?",
+    "suggested_action": "bes_transfer"
+  },
+  "U0482": {
+    "coffee_spend": 4143,
+    "trigger_message": "Bu ay kafe/dışarıda yemeğe toplam 4143 TL harcadın – limitinden 3843 TL fazla! Bu 3843 TL'yi BES'e atarsan %20 devlet katkısıyla anında 4611 TL olur. Ne dersin?",
+    "suggested_action": "bes_transfer"
+  },
+  "U0483": {
+    "coffee_spend": 5813,
+    "trigger_message": "Bu ay kafe/dışarıda yemeğe toplam 5813 TL harcadın – limitinden 5513 TL fazla! Bu 5513 TL'yi BES'e atarsan %20 devlet katkısıyla anında 6615 TL olur. Ne dersin?",
+    "suggested_action": "bes_transfer"
+  },
+  "U0484": {
+    "coffee_spend": 6665,
+    "trigger_message": "Bu ay kafe/dışarıda yemeğe toplam 6665 TL harcadın – limitinden 6365 TL fazla! Bu 6365 TL'yi BES'e atarsan %20 devlet katkısıyla anında 7638 TL olur. Ne dersin?",
+    "suggested_action": "bes_transfer"
+  },
+  "U0485": {
+    "coffee_spend": 5333,
+    "trigger_message": "Bu ay kafe/dışarıda yemeğe toplam 5333 TL harcadın – limitinden 5033 TL fazla! Bu 5033 TL'yi BES'e atarsan %20 devlet katkısıyla anında 6039 TL olur. Ne dersin?",
+    "suggested_action": "bes_transfer"
+  },
+  "U0486": {
+    "coffee_spend": 7182,
+    "trigger_message": "Bu ay kafe/dışarıda yemeğe toplam 7182 TL harcadın – limitinden 6882 TL fazla! Bu 6882 TL'yi BES'e atarsan %20 devlet katkısıyla anında 8258 TL olur. Ne dersin?",
+    "suggested_action": "bes_transfer"
+  },
+  "U0487": {
+    "coffee_spend": 4025,
+    "trigger_message": "Bu ay kafe/dışarıda yemeğe toplam 4025 TL harcadın – limitinden 3725 TL fazla! Bu 3725 TL'yi BES'e atarsan %20 devlet katkısıyla anında 4470 TL olur. Ne dersin?",
+    "suggested_action": "bes_transfer"
+  },
+  "U0488": {
+    "coffee_spend": 5708,
+    "trigger_message": "Bu ay kafe/dışarıda yemeğe toplam 5708 TL harcadın – limitinden 5408 TL fazla! Bu 5408 TL'yi BES'e atarsan %20 devlet katkısıyla anında 6489 TL olur. Ne dersin?",
+    "suggested_action": "bes_transfer"
+  },
+  "U0489": {
+    "coffee_spend": 4439,
+    "trigger_message": "Bu ay kafe/dışarıda yemeğe toplam 4439 TL harcadın – limitinden 4139 TL fazla! Bu 4139 TL'yi BES'e atarsan %20 devlet katkısıyla anında 4966 TL olur. Ne dersin?",
+    "suggested_action": "bes_transfer"
+  },
+  "U0490": {
+    "coffee_spend": 5554,
+    "trigger_message": "Bu ay kafe/dışarıda yemeğe toplam 5554 TL harcadın – limitinden 5254 TL fazla! Bu 5254 TL'yi BES'e atarsan %20 devlet katkısıyla anında 6304 TL olur. Ne dersin?",
+    "suggested_action": "bes_transfer"
+  },
+  "U0491": {
+    "coffee_spend": 5684,
+    "trigger_message": "Bu ay kafe/dışarıda yemeğe toplam 5684 TL harcadın – limitinden 5384 TL fazla! Bu 5384 TL'yi BES'e atarsan %20 devlet katkısıyla anında 6460 TL olur. Ne dersin?",
+    "suggested_action": "bes_transfer"
+  },
+  "U0492": {
+    "coffee_spend": 6202,
+    "trigger_message": "Bu ay kafe/dışarıda yemeğe toplam 6202 TL harcadın – limitinden 5902 TL fazla! Bu 5902 TL'yi BES'e atarsan %20 devlet katkısıyla anında 7082 TL olur. Ne dersin?",
+    "suggested_action": "bes_transfer"
+  },
+  "U0493": {
+    "coffee_spend": 2883,
+    "trigger_message": "Bu ay kafe/dışarıda yemeğe toplam 2883 TL harcadın – limitinden 2583 TL fazla! Bu 2583 TL'yi BES'e atarsan %20 devlet katkısıyla anında 3099 TL olur. Ne dersin?",
+    "suggested_action": "bes_transfer"
+  },
+  "U0494": {
+    "coffee_spend": 8912,
+    "trigger_message": "Bu ay kafe/dışarıda yemeğe toplam 8912 TL harcadın – limitinden 8612 TL fazla! Bu 8612 TL'yi BES'e atarsan %20 devlet katkısıyla anında 10334 TL olur. Ne dersin?",
+    "suggested_action": "bes_transfer"
+  },
+  "U0495": {
+    "coffee_spend": 3258,
+    "trigger_message": "Bu ay kafe/dışarıda yemeğe toplam 3258 TL harcadın – limitinden 2958 TL fazla! Bu 2958 TL'yi BES'e atarsan %20 devlet katkısıyla anında 3549 TL olur. Ne dersin?",
+    "suggested_action": "bes_transfer"
+  },
+  "U0496": {
+    "coffee_spend": 6178,
+    "trigger_message": "Bu ay kafe/dışarıda yemeğe toplam 6178 TL harcadın – limitinden 5878 TL fazla! Bu 5878 TL'yi BES'e atarsan %20 devlet katkısıyla anında 7053 TL olur. Ne dersin?",
+    "suggested_action": "bes_transfer"
+  },
+  "U0497": {
+    "coffee_spend": 4000,
+    "trigger_message": "Bu ay kafe/dışarıda yemeğe toplam 4000 TL harcadın – limitinden 3700 TL fazla! Bu 3700 TL'yi BES'e atarsan %20 devlet katkısıyla anında 4440 TL olur. Ne dersin?",
+    "suggested_action": "bes_transfer"
+  },
+  "U0498": {
+    "coffee_spend": 6515,
+    "trigger_message": "Bu ay kafe/dışarıda yemeğe toplam 6515 TL harcadın – limitinden 6215 TL fazla! Bu 6215 TL'yi BES'e atarsan %20 devlet katkısıyla anında 7458 TL olur. Ne dersin?",
+    "suggested_action": "bes_transfer"
+  },
+  "U0499": {
+    "coffee_spend": 3834,
+    "trigger_message": "Bu ay kafe/dışarıda yemeğe toplam 3834 TL harcadın – limitinden 3534 TL fazla! Bu 3534 TL'yi BES'e atarsan %20 devlet katkısıyla anında 4240 TL olur. Ne dersin?",
+    "suggested_action": "bes_transfer"
+  },
+  "U0500": {
+    "coffee_spend": 5101,
+    "trigger_message": "Bu ay kafe/dışarıda yemeğe toplam 5101 TL harcadın – limitinden 4801 TL fazla! Bu 4801 TL'yi BES'e atarsan %20 devlet katkısıyla anında 5761 TL olur. Ne dersin?",
+    "suggested_action": "bes_transfer"
+  }
+}

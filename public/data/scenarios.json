@@ -1,0 +1,66 @@
+[
+  {
+    "id": "S001",
+    "title": "Fırsat mı, Risk mi?",
+    "description": "Bir arkadaşın sana 'Şu hisseler şu an çok ucuz, hemen alalım, 3 ayda 2 katına çıkar!' diyor. Ne yaparsın?",
+    "swipe_right_label": "Alırım — fırsatı kaçırmam!",
+    "swipe_left_label": "Düşünürüm — acele etmem.",
+    "right_adds_risk": true
+  },
+  {
+    "id": "S002",
+    "title": "Piyasa Çakıldı!",
+    "description": "Tüm piyasalar %20 düştü. Yatırım hesabında 10.000 TL vardı, şimdi 8.000 TL. Ne hissediyorsun?",
+    "swipe_right_label": "Bu normaldir, tutarım.",
+    "swipe_left_label": "Satıp çıkarım, daha fazla kaybetmeyeyim.",
+    "right_adds_risk": true
+  },
+  {
+    "id": "S003",
+    "title": "Garantili mi, Potansiyelli mi?",
+    "description": "Aylık %2 garantili getiri mi, yoksa yıllık %50 potansiyelli ama garantisiz getiri mi tercih edersin?",
+    "swipe_right_label": "%50 potansiyelli — yüksek hedef!",
+    "swipe_left_label": "%2 garantili — güven önemli.",
+    "right_adds_risk": true
+  },
+  {
+    "id": "S004",
+    "title": "Birikimin Nerede Dursun?",
+    "description": "5 yıl boyunca dokunmayacağın 50.000 TL'yi nereye koyarsın?",
+    "swipe_right_label": "Hisse senedi fonuna — büyüsün!",
+    "swipe_left_label": "Mevduat hesabına — güvende kalsın.",
+    "right_adds_risk": true
+  },
+  {
+    "id": "S005",
+    "title": "Yeni Girişim Teklifi",
+    "description": "Tanıdık biri girişimine ortak olmak için senden 20.000 TL istiyor. Şirket henüz kâr etmiyor ama potansiyeli var. Ne yaparsın?",
+    "swipe_right_label": "Yatırım yaparım — büyük fırsatlar risk ister.",
+    "swipe_left_label": "Hayır derim — çok belirsiz.",
+    "right_adds_risk": true
+  },
+  {
+    "id": "S006",
+    "title": "Erken Emeklilik Hesabı",
+    "description": "BES'e her ay 1.000 TL yatırıyorsun. Fon bu ay %15 düştü. Ne yaparsın?",
+    "swipe_right_label": "Fırsattır, bu aydan biraz daha yatırırım.",
+    "swipe_left_label": "Duruyorum, toparlanmasını beklerim.",
+    "right_adds_risk": true
+  },
+  {
+    "id": "S007",
+    "title": "Tatil mi, Birikim mi?",
+    "description": "Bu ay maaşından 3.000 TL arttı. Ne yaparsın?",
+    "swipe_right_label": "Tatile giderim — hayat bir kez yaşanır.",
+    "swipe_left_label": "Birikimime eklerim — hedefe yaklaşayım.",
+    "right_adds_risk": false
+  },
+  {
+    "id": "S008",
+    "title": "Kripto Para Fırsatı",
+    "description": "Popüler bir kripto para 1 haftada %40 arttı. Arkadaşların alıyor. Sen ne yaparsın?",
+    "swipe_right_label": "Ben de alırım — geç kalmak istemiyorum.",
+    "swipe_left_label": "Almam — spekülatif buluyorum.",
+    "right_adds_risk": true
+  }
+]

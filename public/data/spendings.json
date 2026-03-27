@@ -1,0 +1,184 @@
+{
+  "U0001": [
+    {
+      "id": "SP001",
+      "date": "2026-03-24",
+      "description": "Migros market alışverişi",
+      "amount": 847,
+      "category": "Market",
+      "type": "essential",
+      "rounded_to": 850,
+      "rounding_diff": 3
+    },
+    {
+      "id": "SP002",
+      "date": "2026-03-24",
+      "description": "Starbucks kahve",
+      "amount": 124,
+      "category": "Kafe & Restoran",
+      "type": "discretionary",
+      "rounded_to": 130,
+      "rounding_diff": 6
+    },
+    {
+      "id": "SP003",
+      "date": "2026-03-23",
+      "description": "Netflix aboneliği",
+      "amount": 199,
+      "category": "Abonelik",
+      "type": "discretionary",
+      "rounded_to": 200,
+      "rounding_diff": 1
+    },
+    {
+      "id": "SP004",
+      "date": "2026-03-23",
+      "description": "Akaryakıt",
+      "amount": 1250,
+      "category": "Ulaşım",
+      "type": "essential",
+      "rounded_to": 1250,
+      "rounding_diff": 0
+    },
+    {
+      "id": "SP005",
+      "date": "2026-03-22",
+      "description": "Yemeksepeti sipariş",
+      "amount": 312,
+      "category": "Kafe & Restoran",
+      "type": "discretionary",
+      "rounded_to": 320,
+      "rounding_diff": 8
+    },
+    {
+      "id": "SP006",
+      "date": "2026-03-22",
+      "description": "Elektrik faturası",
+      "amount": 734,
+      "category": "Fatura",
+      "type": "essential",
+      "rounded_to": 740,
+      "rounding_diff": 6
+    },
+    {
+      "id": "SP007",
+      "date": "2026-03-21",
+      "description": "Zara kıyafet alışverişi",
+      "amount": 1890,
+      "category": "Giyim",
+      "type": "discretionary",
+      "rounded_to": 1890,
+      "rounding_diff": 0
+    },
+    {
+      "id": "SP008",
+      "date": "2026-03-21",
+      "description": "Spotify Premium",
+      "amount": 74,
+      "category": "Abonelik",
+      "type": "discretionary",
+      "rounded_to": 80,
+      "rounding_diff": 6
+    },
+    {
+      "id": "SP009",
+      "date": "2026-03-20",
+      "description": "Eczane",
+      "amount": 287,
+      "category": "Sağlık",
+      "type": "essential",
+      "rounded_to": 290,
+      "rounding_diff": 3
+    },
+    {
+      "id": "SP010",
+      "date": "2026-03-20",
+      "description": "Amazon alışveriş",
+      "amount": 456,
+      "category": "Alışveriş",
+      "type": "discretionary",
+      "rounded_to": 460,
+      "rounding_diff": 4
+    },
+    {
+      "id": "SP011",
+      "date": "2026-03-19",
+      "description": "İnternet faturası",
+      "amount": 390,
+      "category": "Fatura",
+      "type": "essential",
+      "rounded_to": 390,
+      "rounding_diff": 0
+    },
+    {
+      "id": "SP012",
+      "date": "2026-03-19",
+      "description": "Sinema & eğlence",
+      "amount": 268,
+      "category": "Eğlence",
+      "type": "discretionary",
+      "rounded_to": 270,
+      "rounding_diff": 2
+    },
+    {
+      "id": "SP013",
+      "date": "2026-03-18",
+      "description": "Kira ödemesi",
+      "amount": 12000,
+      "category": "Kira",
+      "type": "essential",
+      "rounded_to": 12000,
+      "rounding_diff": 0
+    },
+    {
+      "id": "SP014",
+      "date": "2026-03-18",
+      "description": "Restoran yemeği",
+      "amount": 534,
+      "category": "Kafe & Restoran",
+      "type": "discretionary",
+      "rounded_to": 540,
+      "rounding_diff": 6
+    },
+    {
+      "id": "SP015",
+      "date": "2026-03-17",
+      "description": "iPhone 17 Pro Max",
+      "amount": 89990,
+      "category": "Elektronik",
+      "type": "discretionary",
+      "rounded_to": 90000,
+      "rounding_diff": 10
+    },
+    {
+      "id": "SP016",
+      "date": "2026-03-17",
+      "description": "Taksi / Uber",
+      "amount": 187,
+      "category": "Ulaşım",
+      "type": "essential",
+      "rounded_to": 190,
+      "rounding_diff": 3
+    },
+    {
+      "id": "SP017",
+      "date": "2026-03-16",
+      "description": "Kitap alışverişi",
+      "amount": 346,
+      "category": "Eğitim & Kitap",
+      "type": "discretionary",
+      "rounded_to": 350,
+      "rounding_diff": 4
+    },
+    {
+      "id": "SP018",
+      "date": "2026-03-16",
+      "description": "Su & boğaz faturası",
+      "amount": 125,
+      "category": "Fatura",
+      "type": "essential",
+      "rounded_to": 130,
+      "rounding_diff": 5
+    }
+  ]
+}
